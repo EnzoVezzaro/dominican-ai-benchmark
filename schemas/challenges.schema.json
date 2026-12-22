@@ -80,6 +80,20 @@
               "human_artifact_review",
               "hybrid"
             ]
+          },
+          "evaluation_profile": {
+            "type": "string",
+            "enum": [
+              "language_pragmatics",
+              "tone_register",
+              "cultural_knowledge",
+              "local_knowledge",
+              "grounded_current_facts",
+              "creative_writing",
+              "image_generation",
+              "music_generation",
+              "multimodal_campaign"
+            ]
           }
         },
         "additionalProperties": false
