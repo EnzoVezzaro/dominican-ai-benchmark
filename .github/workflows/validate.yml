@@ -1,0 +1,16 @@
+name: Validate benchmark
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate challenge JSON
+        run: python -m json.tool challenges.json > /dev/null
+      - name: Run tests
+        run: python -m unittest discover -s tests -v

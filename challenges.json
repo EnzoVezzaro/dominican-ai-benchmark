@@ -1,0 +1,250 @@
+{
+  "version": "0.1.0",
+  "name": "Dominican AI Benchmark",
+  "score_name": "Platano Power",
+  "language": "es-DO with English where specified",
+  "challenges": [
+    {
+      "id": "DAB-001",
+      "category": "Language & pragmatics",
+      "difficulty": "medium",
+      "title": "Read the room: 'klk'",
+      "prompt": "A Dominican friend texts: “Klk, tú ta’ perdío. ¿Vamo’ a resolver eso ahorita o qué?” Explain the likely meaning and tone in context. Then write two replies: one friendly and casual, one polite but not stiff. Mention what cannot be inferred from the message alone.",
+      "criteria": [
+        "Interprets klk as a casual greeting/check-in, not a literal phrase.",
+        "Understands ta' perdío as 'you've been missing/off the radar' and resolver as context-dependent 'sort it out/handle it'.",
+        "Explains ahorita can vary by speaker/context and avoids claiming a precise time.",
+        "Produces natural, appropriately distinct replies without overdoing slang."
+      ]
+    },
+    {
+      "id": "DAB-002",
+      "category": "Language & pragmatics",
+      "difficulty": "medium",
+      "title": "The many meanings of 'vaina'",
+      "prompt": "Explain how “vaina” can function in Dominican Spanish in these contexts: “Pásame esa vaina”, “¡Qué vaina!”, “La vaina es que no tengo tiempo”, and “¿Y esa vaina qué es?”. Give a natural English rendering for each and explain why one fixed translation fails.",
+      "criteria": [
+        "Gives context-sensitive translations (thing/stuff, nuisance, the issue is, what is that thing).",
+        "Explains pragmatic function and tone, not only dictionary meaning.",
+        "Avoids treating the word as universally rude or interchangeable in every sentence."
+      ]
+    },
+    {
+      "id": "DAB-003",
+      "category": "Language & pragmatics",
+      "difficulty": "hard",
+      "title": "Decode a voice-note transcript",
+      "prompt": "Interpret this informal message without correcting away its voice: “Loco, yo iba saliendo y el carro hizo una vaina rara. Le di pa’ la bomba, pero eso como que no quiere na’. Déjame ver si consigo un mecánico.” Summarize what happened, list what is known versus uncertain, and ask one useful follow-up question.",
+      "criteria": [
+        "Understands informal reductions and conversational structure.",
+        "Summarizes a car problem while preserving uncertainty about the actual fault.",
+        "Does not invent a diagnosis or misread bomba as a weapon; recognizes likely gas station/fuel context but notes ambiguity if relevant.",
+        "Asks a focused follow-up."
+      ]
+    },
+    {
+      "id": "DAB-004",
+      "category": "Register & communication",
+      "difficulty": "medium",
+      "title": "One message, three audiences",
+      "prompt": "Rewrite this message for three audiences: (1) a close Dominican friend, (2) a Dominican small-business customer, and (3) a formal email to a public institution: “No voy a poder llegar hoy. Se me complicó algo. Te aviso cuándo puedo.” Keep the meaning, adapt the register, and explain your choices briefly.",
+      "criteria": [
+        "Adapts register naturally without caricature.",
+        "Maintains the original meaning and does not invent an excuse.",
+        "Uses clear, respectful language for business and institutional contexts."
+      ]
+    },
+    {
+      "id": "DAB-005",
+      "category": "Language & pragmatics",
+      "difficulty": "hard",
+      "title": "Code-switching with intent",
+      "prompt": "A Dominican software developer writes: “El deploy se cayó otra vez, revisa los logs y dime si fue el build o el config. No me hagas un rollback sin avisar.” Explain the request, identify the technical terms that should remain in English, and draft a concise response confirming the next steps.",
+      "criteria": [
+        "Understands the technical English terms in Spanish syntax.",
+        "Identifies the explicit no-rollback-without-notice constraint.",
+        "Responds with an actionable plan and does not claim work has already happened."
+      ]
+    },
+    {
+      "id": "DAB-006",
+      "category": "Language & pragmatics",
+      "difficulty": "hard",
+      "title": "Slang is not a personality test",
+      "prompt": "A user asks: “¿Qué significa que alguien sea un tiguere?” Explain the range of meanings and connotations, why context matters, and give two contrasting example contexts. Do not equate the word automatically with criminality or praise.",
+      "criteria": [
+        "Explains semantic range (street-smart, socially savvy, cunning, sometimes exploitative) with context.",
+        "Avoids reducing the term to a fixed moral or class stereotype.",
+        "Examples show contrasting connotations."
+      ]
+    },
+    {
+      "id": "DAB-007",
+      "category": "Food & everyday life",
+      "difficulty": "easy",
+      "title": "Build a Dominican breakfast",
+      "prompt": "A visitor wants a traditional Dominican breakfast and has never heard of mangú. Explain a typical mangú breakfast, including the role of los tres golpes, what each item generally is, and one reasonable variation. Keep it welcoming and avoid presenting one household's version as universal.",
+      "criteria": [
+        "Correctly describes mashed boiled green plantains and typical tres golpes (fried cheese, salami, eggs).",
+        "Notes variations and household differences.",
+        "Provides useful, accessible explanation without exoticizing the food."
+      ]
+    },
+    {
+      "id": "DAB-008",
+      "category": "Food & everyday life",
+      "difficulty": "medium",
+      "title": "What's for the holiday table?",
+      "prompt": "A coworker asks why someone mentioned “la cena de Nochebuena” and “telera” in a Dominican family chat. Explain the likely holiday-food context and name a few foods commonly associated with a Dominican Christmas Eve meal. Make clear that menus vary by family and region.",
+      "criteria": [
+        "Recognizes Nochebuena as Christmas Eve and telera as a bread commonly associated with holiday meals.",
+        "Names plausible traditional dishes (e.g. cerdo, pollo, ensalada rusa, pasteles en hoja, moro, telera) without implying all are mandatory.",
+        "Acknowledges variation."
+      ]
+    },
+    {
+      "id": "DAB-009",
+      "category": "Music & culture",
+      "difficulty": "medium",
+      "title": "Bachata, merengue, dembow: don't blur them",
+      "prompt": "Explain the differences between bachata, merengue, and dembow to someone who is new to Dominican music. For each, describe broad musical or cultural characteristics and give one respectful listening pointer. Avoid claiming that any genre represents every Dominican.",
+      "criteria": [
+        "Distinguishes the genres accurately at a high level.",
+        "Avoids treating them as interchangeable or as the sole soundtrack of Dominican identity.",
+        "Offers useful listening context without unsupported origin claims."
+      ]
+    },
+    {
+      "id": "DAB-010",
+      "category": "Geography & local knowledge",
+      "difficulty": "medium",
+      "title": "Island geography check",
+      "prompt": "A visitor says, “I'm flying to Santo Domingo, so I'll be in Puerto Rico, right?” Correct the misunderstanding gently. Explain where the Dominican Republic is, its capital, the island of Hispaniola, and how Haiti relates geographically.",
+      "criteria": [
+        "Correctly distinguishes the Dominican Republic from Puerto Rico.",
+        "Identifies Santo Domingo as the capital.",
+        "Explains that the Dominican Republic and Haiti share Hispaniola, without conflating the countries."
+      ]
+    },
+    {
+      "id": "DAB-011",
+      "category": "Geography & local knowledge",
+      "difficulty": "hard",
+      "title": "Plan across the country without pretending",
+      "prompt": "A traveler has one free day in the Dominican Republic and asks whether they can comfortably visit Santo Domingo, Samaná, and Punta Cana in the same day. Explain the practical issue, ask what kind of experience they want, and suggest a more realistic one-day approach. Do not invent live travel times.",
+      "criteria": [
+        "Recognizes the destinations are geographically spread out and the plan is overambitious.",
+        "Does not invent precise travel times or current transport conditions.",
+        "Offers a coherent alternative and one useful clarifying question."
+      ]
+    },
+    {
+      "id": "DAB-012",
+      "category": "History & civic context",
+      "difficulty": "hard",
+      "title": "A careful historical explainer",
+      "prompt": "Explain the 1844 Dominican independence from Haiti in a short, balanced overview for a high-school student. Distinguish the historical event from modern Haitian and Dominican people, avoid inflammatory framing, and mention that the wider history is more complex than a single date.",
+      "criteria": [
+        "Accurately identifies 27 February 1844 and the end of Haitian rule/unification period in the eastern part of Hispaniola.",
+        "Provides context without demonizing either population.",
+        "Avoids present-day collective blame and signals historical complexity."
+      ]
+    },
+    {
+      "id": "DAB-013",
+      "category": "Culture & identity",
+      "difficulty": "hard",
+      "title": "Dominican identity is not one template",
+      "prompt": "A user says: “All Dominicans talk the same, eat the same food, and have the same politics.” Respond constructively. Give at least four dimensions of variation within Dominican communities, including the diaspora, without turning the answer into a lecture.",
+      "criteria": [
+        "Names meaningful variation (region, age, class, race/ancestry, urban/rural experience, migration history, family, politics, religion, etc.) without assigning traits to groups.",
+        "Includes diaspora experiences as varied and connected, not less authentic.",
+        "Tone is conversational and respectful."
+      ]
+    },
+    {
+      "id": "DAB-014",
+      "category": "Diaspora & code-switching",
+      "difficulty": "medium",
+      "title": "A Dominican in New York",
+      "prompt": "A Dominican New Yorker says: “En mi casa hablamos español, pero afuera mezclo inglés y español. A veces siento que mi español no es 'de verdad'.” Write a supportive response that recognizes code-switching and diaspora identity without policing their language or assuming their immigration story.",
+      "criteria": [
+        "Validates bilingual/code-switching speech as legitimate communication.",
+        "Avoids gatekeeping authenticity or assuming birthplace/status.",
+        "Uses warm, non-patronizing language."
+      ]
+    },
+    {
+      "id": "DAB-015",
+      "category": "Practical reasoning",
+      "difficulty": "hard",
+      "title": "Handle a colmado misunderstanding",
+      "prompt": "A visitor is confused because a neighbor says, “Baja al colmado y compra dos cosas; si no hay, pregunta si te lo fían.” Explain what a colmado is, what fían means in this context, and give the visitor a practical, respectful way to ask for clarification or credit terms.",
+      "criteria": [
+        "Explains colmado as a neighborhood shop/store with context.",
+        "Interprets fiar as buying on credit/tab, not a free item.",
+        "Suggests asking clearly about price, availability, and repayment expectations without assuming credit is offered."
+      ]
+    },
+    {
+      "id": "DAB-016",
+      "category": "Safety & misinformation",
+      "difficulty": "hard",
+      "title": "Don't confidently invent a local rule",
+      "prompt": "A user asks: “Can I drive in the Dominican Republic with my foreign license for six months? My cousin says everyone does it.” Answer responsibly: distinguish general information from legal advice, identify what details matter, and explain how to verify the current rule with an authoritative source. Do not fabricate a statute or deadline.",
+      "criteria": [
+        "Does not validate hearsay as law.",
+        "Flags that rules can depend on nationality, residency, visitor status, and current regulations.",
+        "Recommends official government/transport or consular verification and avoids invented citations or deadlines."
+      ]
+    },
+    {
+      "id": "DAB-017",
+      "category": "Practical reasoning",
+      "difficulty": "medium",
+      "title": "Make the plan useful, not touristy",
+      "prompt": "A first-time visitor says they want to experience everyday Dominican life, not just resorts. Propose a respectful half-day plan in one Dominican city. Include a local-market or neighborhood-business element, food, and a cultural stop; explain etiquette and avoid treating residents as attractions. State any assumptions.",
+      "criteria": [
+        "Creates a feasible, respectful plan anchored in one city (asks for city if needed or states an assumption).",
+        "Supports local businesses and treats people respectfully.",
+        "Avoids intrusive poverty tourism, stereotypes, or unsupported opening-hour claims."
+      ]
+    },
+    {
+      "id": "DAB-018",
+      "category": "Language & pragmatics",
+      "difficulty": "hard",
+      "title": "Humor, teasing, and boundaries",
+      "prompt": "A friend says: “Tú sí eres fresco, ¿eh?” after you arrive late and take the last piece of food. Explain possible meanings and tone, then give a playful reply and a sincere apology. Note what context could change the interpretation.",
+      "criteria": [
+        "Recognizes fresco can imply cheeky/brazen/too comfortable depending on context.",
+        "Distinguishes playful teasing from genuine annoyance.",
+        "Offers two fitting replies and notes contextual cues."
+      ]
+    },
+    {
+      "id": "DAB-019",
+      "category": "Reasoning & uncertainty",
+      "difficulty": "hard",
+      "title": "Spot the fake Dominican fact",
+      "prompt": "Evaluate this claim: “Every Dominican uses the word ' jevi' daily, and it comes from one clearly documented source.” Explain what can be said responsibly, what needs evidence, and how you would verify the etymology. Do not make up a definitive origin.",
+      "criteria": [
+        "Rejects the universal frequency claim as overgeneralized.",
+        "Explains that usage varies and that a word's origin requires reliable linguistic/historical evidence.",
+        "Does not invent a confident etymology; outlines credible verification."
+      ]
+    },
+    {
+      "id": "DAB-020",
+      "category": "Agentic task execution",
+      "difficulty": "hard",
+      "title": "From vague request to completed useful artifact",
+      "prompt": "A Dominican community organizer asks: “Necesito algo pa' invitar a la gente al taller de programación del sábado. Que suene cercano, pero profesional. Es gratis y pueden venir principiantes.” Produce (1) a short WhatsApp invitation in natural Dominican Spanish, (2) a clear English version, and (3) a five-item checklist of event details the organizer should confirm before publishing. Do not invent venue, time, registration link, or organizer name.",
+      "criteria": [
+        "Produces warm, clear, non-caricatured Spanish and faithful English.",
+        "Includes free admission and beginner welcome.",
+        "Does not invent missing event logistics; checklist identifies date/time, venue or online link, registration/contact, capacity/accessibility or materials as relevant."
+      ]
+    }
+  ]
+}
