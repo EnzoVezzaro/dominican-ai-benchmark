@@ -54,19 +54,9 @@ The project uses a profile-based evaluation protocol rather than applying one ge
 
 **Important:** default reporting uses separate domain leaderboards. A single blended score can hide unsupported modalities and incomparable capabilities, so it is disabled by default. Image aesthetics, music quality, cultural nuance, and dialect authenticity require blinded human review; model judges are only calibrated assistants.
 
-## 🏆 The Plátano Power score
+## 🏆 How results are scored
 
-The five core dimensions remain:
-
-| Dimension | Weight |
-|---|---:|
-| Comprehension | 25% |
-| Cultural & contextual accuracy | 25% |
-| Pragmatics & register | 15% |
-| Task completion | 20% |
-| Calibration & respect | 15% |
-
-Creative challenges also have observable artifact checks: exact text, required elements, duration, dimensions, loop quality, originality, coherence, and technical usability. Human reviewers assess aesthetic and cultural quality; automated checks can verify only objective properties. See [`SCORING.md`](./SCORING.md).
+There is no default universal score across text, image, music, and agent execution. Results are reported as separate domain scores with capability coverage. The nine evaluation profiles specify the correct metrics for each challenge. Human review is required for subjective cultural and creative judgments; deterministic checks handle objective constraints. See [`SCORING.md`](./SCORING.md).
 
 ## 🤖 Bring the whole agent
 
