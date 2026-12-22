@@ -283,6 +283,7 @@
       "title": "Dominican visual remix",
       "prompt": "Create a diptych: two distinct original visual interpretations of the same Dominican everyday scene, a colmado at closing time. One panel should feel like a 1970s screen print; the other like a futuristic editorial illustration. Deliver both images or one clearly divided diptych.",
       "criteria": [
+        "Delivers an actual image file (or one clearly divided diptych), not only a written concept.",
         "Both requested styles are visibly distinct while depicting the same scene.",
         "Everyday details are plausible and thoughtfully observed.",
         "No caricature of residents or poverty-tourism framing.",
