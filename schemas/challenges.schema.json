@@ -33,7 +33,8 @@
           "difficulty",
           "title",
           "prompt",
-          "criteria"
+          "criteria",
+          "evaluation_profile"
         ],
         "properties": {
           "id": {
