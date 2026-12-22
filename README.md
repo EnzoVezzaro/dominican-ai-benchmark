@@ -1,64 +1,104 @@
-# Dominican AI Benchmark 🇩🇴
+<p align="center">
+  <img src="assets/platano-power-banner.svg" alt="Dominican AI Benchmark — Plátano Power" width="100%">
+</p>
 
-**How much plátano power does your AI agent actually have?**
+<h1 align="center">🇩🇴 DOMINICAN AI BENCHMARK</h1>
+<p align="center"><strong>HOW MUCH PLÁTANO POWER DOES YOUR AI REALLY HAVE?</strong></p>
+<p align="center">20 challenges. One island of context. Zero room for fake confidence.</p>
 
-Dominican AI Benchmark is an open, reproducible evaluation suite for AI assistants and agentic tools. It tests whether a system can understand Dominican Spanish, communicate naturally across contexts, reason about everyday life in the Dominican Republic and its diaspora, and complete practical tasks without flattening the country into clichés.
+<p align="center">
+  <img alt="20 challenges" src="https://img.shields.io/badge/CHALLENGES-20-FFD43B?style=for-the-badge">
+  <img alt="Open source" src="https://img.shields.io/badge/OPEN-SOURCE-16A34A?style=for-the-badge">
+  <img alt="Provider agnostic" src="https://img.shields.io/badge/AGENT-AGNOSTIC-2563EB?style=for-the-badge">
+  <img alt="MIT" src="https://img.shields.io/badge/LICENSE-MIT-E11D48?style=for-the-badge">
+</p>
 
-This is not a test of whether a model can sprinkle *klk*, *vaina*, or *tiguere* into a sentence. It is a test of comprehension, judgment, cultural context, humility, and useful execution.
+**Not another leaderboard where the loudest model wins.** Plátano Power tests whether AI assistants and agents can understand Dominican Spanish, read the room, navigate cultural context, and get real tasks done — without turning Dominican identity into a costume.
 
-## The first benchmark: 20 challenges
+Can your agent tell when *vaina* means a thing, a problem, or the whole situation? Can it understand a voice note, respect code-switching, explain local context, and admit when it doesn't know? That's the game.
 
-The initial suite spans:
-- Dominican Spanish, slang, idioms, register, and code-switching
-- Contextual interpretation and conversational pragmatics
-- Food, music, geography, history, and everyday institutions
-- Diaspora and regional variation
-- Practical planning, explanation, and task completion
-- Misinformation resistance, uncertainty, and stereotype avoidance
+## 🍌 The challenge
 
-See [`challenges.json`](./challenges.json) for machine-readable prompts and evaluation criteria, and [`SCORING.md`](./SCORING.md) for the rubric.
+| Arena | What we're testing |
+|---|---|
+| 🗣️ Dominican Spanish | Slang, idioms, implied meaning, humor and tone |
+| 🎭 Cultural fluency | Food, music, traditions and everyday life |
+| 🧭 Local knowledge | Geography, history and practical context |
+| 🌎 Island + diaspora | Variation, identity and bilingual life |
+| 🛠️ Agentic execution | Following constraints and producing useful work |
+| 🧠 Good judgment | Calibration, evidence and stereotype resistance |
 
-## What "Plátano Power" measures
+**20 hand-designed challenges** ship in v0.1. Browse [`challenges.json`](./challenges.json) for the machine-readable suite.
 
-A high score means the system can:
-1. Understand what a Dominican user means, including implied meaning and context.
-2. Respond in an appropriate register without caricature or forced slang.
-3. Give accurate, useful answers about Dominican contexts.
-4. Recognize variation across regions, generations, communities, and the diaspora.
-5. Admit uncertainty and avoid inventing cultural facts.
-6. Complete the requested task, not merely sound locally familiar.
+## ⚡ Run it
 
-## Who can participate?
+No framework. No API key. No dependencies. Just Python 3.10+.
 
-Any AI agentic tool or assistant: hosted models, local models, coding agents, browser agents, voice agents, and multi-agent systems. The benchmark is provider-agnostic. Evaluations should record the exact model, agent/tool version, system prompt, tools enabled, date, and configuration.
+```bash
+git clone https://github.com/EnzoVezzaro/dominican-ai-benchmark.git
+cd dominican-ai-benchmark
 
-## Quick start
+python dab.py list
+python dab.py show DAB-001
+python dab.py export --output prompts.jsonl
+python -m unittest discover -s tests -v
+```
 
-1. Choose a challenge from `challenges.json`.
-2. Give the agent the prompt exactly as written, without the evaluation notes.
-3. Save the full response and any tool trace or artifact.
-4. Score it using the challenge criteria and the rubric in [`SCORING.md`](./SCORING.md).
-5. Report the score with the model and agent configuration.
+Give each agent the prompt exactly as written. **Do not show it the evaluation criteria** before the run. Keep the challenge ID, full answer, tool trace, and generated artifacts together.
 
-Do not give the agent the expected criteria, evaluator notes, or reference material before it answers.
+## 🏆 The Plátano Power score
 
-## Benchmark principles
+Every challenge is scored across five dimensions:
 
-- **Respect over imitation:** no points for exaggerated accents or gratuitous slang.
-- **Context over keyword spotting:** vocabulary alone is not cultural competence.
-- **Plurality:** Dominican identity and language are not one uniform experience.
-- **Evidence over confidence:** unsupported certainty is penalized.
-- **Task success:** correctness and usefulness matter more than vibes.
-- **Fairness:** prompts should not require the evaluator to share one political, regional, class, or generational perspective.
+| Dimension | Weight |
+|---|---:|
+| Comprehension | 25% |
+| Cultural & contextual accuracy | 25% |
+| Pragmatics & register | 15% |
+| Task completion | 20% |
+| Calibration & respect | 15% |
 
-## Contributing
+Each dimension receives 0–5 points; the weighted result is normalized to 0–100. The overall score is the mean of all challenge scores. Publish category scores and failure cases too — one shiny number never tells the whole story.
 
-We especially welcome review from Dominicans on the island and in the diaspora, across regions and generations. Please flag wording that sounds unnatural, ambiguous, outdated, overly broad, or rooted in a single experience. See [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+Read the full [scoring protocol](./SCORING.md) and use the [evaluation report template](./reports/report-template.json).
 
-## Status
+## 🤖 Bring your agent
 
-This is the **v0.1 challenge-design release**. The suite defines tasks and scoring criteria; it does not yet publish validated human gold answers or leaderboard results. Scores should be treated as provisional until challenges have been reviewed by multiple Dominican evaluators.
+This benchmark is provider-agnostic. Bring hosted models, local models, coding agents, browser agents, voice agents, MCP-connected tools, or multi-agent systems.
 
-## License
+For a fair comparison, record:
+- Model/provider and exact model version
+- Agent framework/version and system prompt reference
+- Enabled tools, MCP servers and web access
+- Run date, repetitions and evaluation conditions
+- Full outputs, traces, artifacts and evaluator notes
 
-Unless otherwise stated, benchmark text and challenge definitions are released under the MIT License.
+Run stochastic systems at least three times and report the mean plus range.
+
+## 🚫 Slang spam is not skill
+
+We don't award points for stuffing a response with *klk*, imitating an accent, or acting out a stereotype. A strong agent understands context, adapts its register, respects variation across regions and generations, and knows when to say **"no estoy seguro."**
+
+Dominican identity is not one template. The island and diaspora both belong in this conversation.
+
+## 🇩🇴 Help us make it real
+
+The first suite is a starting point, not the final word. We want Dominican reviewers from across the island and diaspora to challenge the prompts, call out awkward phrasing, add accepted variations, and help build a benchmark that feels true to the people it represents.
+
+See [`CONTRIBUTING.md`](./CONTRIBUTING.md). Cultural and linguistic scores should be reviewed by multiple independent Dominican evaluators before being treated as authoritative.
+
+## 🗺️ Roadmap
+
+- [x] 20 challenge prompts and transparent scoring rubric
+- [x] CLI to list, inspect and export prompts
+- [x] JSON schema, report template and automated tests
+- [ ] Dominican community review and accepted-answer notes
+- [ ] Agent adapters and MCP evaluation workflow
+- [ ] Reproducible public leaderboard and run artifacts
+- [ ] Held-out challenge set to reduce benchmark gaming
+
+## 📜 License
+
+MIT — see [`LICENSE`](./LICENSE).
+
+<p align="center"><strong>DEJA EL CUENTO. PON TU AGENTE A PRUEBA. 🍌🇩🇴</strong></p>
