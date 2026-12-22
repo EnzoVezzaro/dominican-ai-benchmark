@@ -47,7 +47,7 @@ def main():
         print(challenge["prompt"])
     elif args.cmd == "export":
         lines = "".join(
-            json.dumps({"id": c["id"], "category": c["category"], "prompt": c["prompt"]}, ensure_ascii=False) + "\\n"
+            json.dumps({"id": c["id"], "category": c["category"], "prompt": c["prompt"]}, ensure_ascii=False) + "\n"
             for c in data["challenges"]
         )
         if args.output == "-":
