@@ -1,6 +1,6 @@
 {
   "benchmark": "Dominican AI Benchmark",
-  "benchmark_version": "0.1.0",
+  "benchmark_version": "0.2.0",
   "agent": {
     "name": "",
     "provider": "",
@@ -30,10 +30,43 @@
     }
   ],
   "overall_platano_power": 0,
-  "category_scores": {},
+  "category_scores": {
+    "language_slang": null,
+    "culture_general_knowledge": null,
+    "local_knowledge": null,
+    "tone_register": null,
+    "visual_art": null,
+    "music_audio": null,
+    "multimodal": null
+  },
   "evaluator": {
     "count": 0,
     "method": "human|automated|mixed",
+    "creative_reviewers": {
+      "visual": 0,
+      "music_audio": 0,
+      "dominican_cultural": 0
+    },
     "notes": ""
+  },
+  "modalities": {
+    "text": {
+      "score": null
+    },
+    "image": {
+      "score": null,
+      "supported": null,
+      "artifact_refs": []
+    },
+    "audio": {
+      "score": null,
+      "supported": null,
+      "artifact_refs": []
+    },
+    "multimodal": {
+      "score": null,
+      "supported": null,
+      "artifact_refs": []
+    }
   }
 }

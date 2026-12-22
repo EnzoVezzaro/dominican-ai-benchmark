@@ -63,6 +63,23 @@
             "items": {
               "type": "string"
             }
+          },
+          "output_mode": {
+            "type": "string",
+            "enum": [
+              "text",
+              "image",
+              "audio",
+              "image+audio"
+            ]
+          },
+          "evaluation_mode": {
+            "type": "string",
+            "enum": [
+              "rubric",
+              "human_artifact_review",
+              "hybrid"
+            ]
           }
         },
         "additionalProperties": false

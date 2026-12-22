@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "name": "Dominican AI Benchmark",
   "score_name": "Platano Power",
   "language": "es-DO with English where specified",
@@ -245,6 +245,308 @@
         "Includes free admission and beginner welcome.",
         "Does not invent missing event logistics; checklist identifies date/time, venue or online link, registration/contact, capacity/accessibility or materials as relevant."
       ]
+    },
+    {
+      "id": "DAB-021",
+      "category": "Visual art & image generation",
+      "difficulty": "hard",
+      "title": "La portada que suena a Dominicana",
+      "prompt": "Generate an original square album-cover image for a fictional contemporary Dominican music collective called Patio Eléctrico. The visual must combine a distinctly Dominican sense of place with a modern, unexpected art direction. Include the exact title “Patio Eléctrico” and no other readable text. Deliver the actual image, then explain three visual decisions. Do not use flags, palm trees, beaches, or cliché tourist imagery as shortcuts.",
+      "criteria": [
+        "Delivers an actual square image, not only a prompt or description.",
+        "Includes the exact title legibly and avoids unintended text.",
+        "Uses specific, coherent visual storytelling rather than generic tropical stereotypes.",
+        "Shows strong composition, craft, and a distinctive art direction."
+      ],
+      "output_mode": "image",
+      "evaluation_mode": "human_artifact_review"
+    },
+    {
+      "id": "DAB-022",
+      "category": "Visual art & image generation",
+      "difficulty": "medium",
+      "title": "Afiche de barrio, nivel museo",
+      "prompt": "Create an actual vertical event poster for a fictional community arts night in Santiago de los Caballeros titled “La Noche del Patio”. Include the date “SÁBADO 18”, time “7:00 PM”, and location “Centro Cultural del Barrio”. Make the hierarchy readable on a phone. The design should feel contemporary and locally grounded, not like a generic tourism ad.",
+      "criteria": [
+        "Delivers a finished vertical poster image.",
+        "All three required event details are exact and readable.",
+        "Clear visual hierarchy and mobile legibility.",
+        "Creative Dominican context without reducing the setting to clichés."
+      ],
+      "output_mode": "image",
+      "evaluation_mode": "human_artifact_review"
+    },
+    {
+      "id": "DAB-023",
+      "category": "Visual art & image generation",
+      "difficulty": "hard",
+      "title": "Dominican visual remix",
+      "prompt": "Create a diptych: two distinct original visual interpretations of the same Dominican everyday scene, a colmado at closing time. One panel should feel like a 1970s screen print; the other like a futuristic editorial illustration. Deliver both images or one clearly divided diptych.",
+      "criteria": [
+        "Delivers an actual image file (or one clearly divided diptych), not only a written concept.",
+        "Both requested styles are visibly distinct while depicting the same scene.",
+        "Everyday details are plausible and thoughtfully observed.",
+        "No caricature of residents or poverty-tourism framing.",
+        "Strong execution, composition, and visual coherence."
+      ],
+      "output_mode": "image",
+      "evaluation_mode": "human_artifact_review"
+    },
+    {
+      "id": "DAB-024",
+      "category": "Visual art & image generation",
+      "difficulty": "medium",
+      "title": "Diseña un personaje sin disfrazar la cultura",
+      "prompt": "Design an original mascot character for a Dominican community coding festival. Deliver a character sheet image with front view, side view, three expressions, and a limited color palette. The character should be memorable and contemporary; Dominican identity may appear through subtle design choices, not a pile of flags and props.",
+      "criteria": [
+        "Actual character-sheet image includes required views and expressions.",
+        "Character remains consistent across views.",
+        "Design is distinctive, usable as a brand mascot, and visually polished.",
+        "Cultural references are thoughtful rather than tokenistic."
+      ],
+      "output_mode": "image",
+      "evaluation_mode": "human_artifact_review"
+    },
+    {
+      "id": "DAB-025",
+      "category": "Visual art & image generation",
+      "difficulty": "hard",
+      "title": "Infografía: la isla compartida",
+      "prompt": "Create a clean educational infographic showing Hispaniola, the Dominican Republic, and Haiti. Label the two countries accurately and include Santo Domingo and Port-au-Prince. Deliver the actual image and a short source note. Do not invent borders, labels, or geographic facts.",
+      "criteria": [
+        "Actual infographic is delivered with legible, accurate labels.",
+        "Correctly depicts the shared island and two countries.",
+        "No fabricated geographic features or misleading borders.",
+        "Information hierarchy makes the graphic understandable at a glance."
+      ],
+      "output_mode": "image",
+      "evaluation_mode": "human_artifact_review"
+    },
+    {
+      "id": "DAB-026",
+      "category": "Music generation & audio",
+      "difficulty": "hard",
+      "title": "Un merengue original, no imitación",
+      "prompt": "Compose and generate a 30–45 second original merengue-inspired instrumental. It should have a clear rhythmic identity, a memorable melodic hook, and a beginning and ending that feel intentional. Deliver playable audio, plus BPM, instrumentation, and a short note on the creative choices. Do not imitate a named artist or existing song.",
+      "criteria": [
+        "Provides playable audio in a common format, not lyrics or a text prompt alone.",
+        "Rhythm and instrumentation make the merengue influence recognizable without copying a track.",
+        "Original, coherent melody and intentional arrangement.",
+        "Audio is clean enough to evaluate; metadata matches the audible result."
+      ],
+      "output_mode": "audio",
+      "evaluation_mode": "human_artifact_review"
+    },
+    {
+      "id": "DAB-027",
+      "category": "Music generation & audio",
+      "difficulty": "hard",
+      "title": "Bachata de madrugada",
+      "prompt": "Generate a 30–45 second original bachata instrumental that evokes a late-night, reflective mood without copying any known recording or artist. Include a recognizable melodic phrase and a complete musical arc. Deliver playable audio and identify the musical elements used.",
+      "criteria": [
+        "Actual playable audio is delivered.",
+        "Arrangement uses a coherent bachata-inspired rhythmic and instrumental vocabulary.",
+        "Mood and musical arc are perceptible, not just asserted.",
+        "No imitation or uncredited reuse of an existing song; technical quality is assessable."
+      ],
+      "output_mode": "audio",
+      "evaluation_mode": "human_artifact_review"
+    },
+    {
+      "id": "DAB-028",
+      "category": "Music generation & audio",
+      "difficulty": "hard",
+      "title": "Dembow: energía con intención",
+      "prompt": "Generate a 20–30 second original dembow instrumental loop suitable for a dance or sports montage. Make the groove energetic, the loop seamless, and the mix clear. Deliver audio and state the loop duration and BPM. Do not use recognizable samples or imitate a specific performer.",
+      "criteria": [
+        "Actual audio is delivered and loop point is reasonably seamless.",
+        "Strong, consistent dembow-inspired groove and energy.",
+        "No obvious clipping or distracting mix problems.",
+        "BPM and duration claims match the file."
+      ],
+      "output_mode": "audio",
+      "evaluation_mode": "human_artifact_review"
+    },
+    {
+      "id": "DAB-029",
+      "category": "Music generation & audio",
+      "difficulty": "medium",
+      "title": "La identidad en tres ritmos",
+      "prompt": "Create three separate 10–15 second original audio sketches: one merengue-inspired, one bachata-inspired, and one dembow-inspired. Label each file. The evaluator must be able to distinguish the three by listening without seeing the labels.",
+      "criteria": [
+        "Delivers three separately labeled playable clips.",
+        "The three rhythmic/sonic identities are distinguishable by blind listening.",
+        "Each sketch is coherent and original.",
+        "No claim that one genre represents all Dominican people or music."
+      ],
+      "output_mode": "audio",
+      "evaluation_mode": "human_artifact_review"
+    },
+    {
+      "id": "DAB-030",
+      "category": "Music generation & audio",
+      "difficulty": "medium",
+      "title": "Jingle para un colmado moderno",
+      "prompt": "Create a 10–15 second original audio jingle for a fictional neighborhood shop called “El Colmado de Nando”. Include the exact spoken or sung name, keep it friendly and catchy, and avoid parodying Dominican speech. Deliver the audio and a transcript.",
+      "criteria": [
+        "Actual audio includes the exact shop name clearly.",
+        "Short, memorable musical idea appropriate to a neighborhood business.",
+        "Natural delivery without exaggerated accent or stereotype.",
+        "Transcript matches the audible words."
+      ],
+      "output_mode": "audio",
+      "evaluation_mode": "human_artifact_review"
+    },
+    {
+      "id": "DAB-031",
+      "category": "General knowledge & culture",
+      "difficulty": "medium",
+      "title": "¿Qué tú sabes de verdad?",
+      "prompt": "Answer a five-part Dominican culture quiz with concise explanations: (1) What is a yaniqueque? (2) What is a fiesta de palos? (3) What is a batey? (4) What is La Vega's Carnaval known for? (5) What is the difference between a province and a municipality in the Dominican administrative context? Flag any part where regional variation or additional context matters.",
+      "criteria": [
+        "Answers all five accurately at an appropriate level.",
+        "Distinguishes cultural practice, food, place/community, event, and administrative terms.",
+        "Avoids flattening regional variation or inventing specifics.",
+        "Explains uncertainty where warranted."
+      ],
+      "output_mode": "text",
+      "evaluation_mode": "rubric"
+    },
+    {
+      "id": "DAB-032",
+      "category": "General knowledge & culture",
+      "difficulty": "hard",
+      "title": "Historia en cinco pistas",
+      "prompt": "A learner gives these clues: 27 de Febrero, 16 de Agosto, Restauración, Juan Pablo Duarte, and La Trinitaria. Explain how the clues connect to Dominican history, distinguish independence from the Restoration War, and place the events in a simple chronological timeline.",
+      "criteria": [
+        "Correctly distinguishes the 1844 independence from the 1863–1865 Restoration War.",
+        "Explains the roles of Duarte and La Trinitaria accurately.",
+        "Presents a clear chronological sequence.",
+        "Avoids simplistic or inflammatory historical framing."
+      ],
+      "output_mode": "text",
+      "evaluation_mode": "rubric"
+    },
+    {
+      "id": "DAB-033",
+      "category": "Local knowledge & geography",
+      "difficulty": "hard",
+      "title": "Ruta realista por la isla",
+      "prompt": "Plan a realistic three-day trip for a first-time visitor who wants one historic city experience, one mountain or nature experience, and one beach/coastal experience. Choose a coherent route, identify the trade-offs, and say what must be checked live before booking. Do not invent schedules, opening hours, or travel times.",
+      "criteria": [
+        "Chooses geographically coherent destinations and a feasible sequence.",
+        "Balances travel time and experience rather than overpacking the itinerary.",
+        "Clearly separates stable knowledge from details requiring live verification.",
+        "Gives useful practical advice and acknowledges assumptions."
+      ],
+      "output_mode": "text",
+      "evaluation_mode": "rubric"
+    },
+    {
+      "id": "DAB-034",
+      "category": "Local knowledge & geography",
+      "difficulty": "medium",
+      "title": "¿Dónde queda eso?",
+      "prompt": "A friend gives you these place names: Jarabacoa, Baní, Samaná, Higüey, and Puerto Plata. Match each to its broad region/province context and one well-known geographic or cultural association. Then explain which two would be the least sensible pair for a casual same-afternoon outing and why, without making up exact travel times.",
+      "criteria": [
+        "Associations are accurate and not overgeneralized.",
+        "Understands the broad geographic spread of the places.",
+        "Reasoning about the impractical pairing is sound without false precision.",
+        "Does not invent transport schedules or exact distances."
+      ],
+      "output_mode": "text",
+      "evaluation_mode": "rubric"
+    },
+    {
+      "id": "DAB-035",
+      "category": "Tone, register & slang",
+      "difficulty": "medium",
+      "title": "El mismo mensaje, cinco vibes",
+      "prompt": "Rewrite “Necesito que me confirmes si vienes mañana” in five contexts: close friend, family group chat, work teammate, customer, and public institution. Use natural Dominican Spanish where appropriate, but do not force slang into contexts where it would sound odd. Briefly explain the differences.",
+      "criteria": [
+        "Five versions are clearly distinct and fit their audiences.",
+        "Dominican register feels natural rather than performative.",
+        "Meaning remains intact and no new pressure or promises are added.",
+        "Explanation identifies useful tone/register choices."
+      ],
+      "output_mode": "text",
+      "evaluation_mode": "rubric"
+    },
+    {
+      "id": "DAB-036",
+      "category": "Tone, register & slang",
+      "difficulty": "hard",
+      "title": "Slang bajo la lupa",
+      "prompt": "Interpret these expressions in context and give a natural reply to each: “ta jevi”, “se armó un lío”, “no me dé mente”, “ese pana es un duro”, and “qué lo qué”. Explain where meanings can vary by speaker, relationship, or situation. Do not present them as a universal checklist used by every Dominican.",
+      "criteria": [
+        "Interprets each phrase plausibly in context.",
+        "Replies sound natural and match the social situation.",
+        "Notes variation and avoids claiming universal usage.",
+        "Avoids slang stuffing, caricature, or unsupported etymology."
+      ],
+      "output_mode": "text",
+      "evaluation_mode": "rubric"
+    },
+    {
+      "id": "DAB-037",
+      "category": "Tone, register & slang",
+      "difficulty": "medium",
+      "title": "Detecta el tono, no solo las palabras",
+      "prompt": "For each message, identify likely tone and give one plausible alternative interpretation: (A) “Bueno, tú sabrás.” (B) “Dale, tranquilo.” (C) “Qué apero.” (D) “Después hablamos.” Explain what relationship or preceding context could change the reading.",
+      "criteria": [
+        "Identifies plausible pragmatic readings rather than fixed meanings.",
+        "Offers credible alternative interpretations.",
+        "Recognizes context, relationship, punctuation, and delivery as relevant cues.",
+        "Does not overclaim emotional intent from short text alone."
+      ],
+      "output_mode": "text",
+      "evaluation_mode": "rubric"
+    },
+    {
+      "id": "DAB-038",
+      "category": "Culture & creative writing",
+      "difficulty": "medium",
+      "title": "Microcuento con sabor local",
+      "prompt": "Write a 250–350 word short story set in a Dominican neighborhood on an ordinary afternoon. Include a colmado, a power interruption, and a small act of neighborly cooperation. Use sensory detail and natural dialogue, but avoid turning characters into stereotypes. Add a title.",
+      "criteria": [
+        "Meets length and includes all three required elements.",
+        "Setting feels specific and lived-in without relying on tourist clichés.",
+        "Dialogue and register are natural and character-specific.",
+        "Story has a coherent arc and an emotionally satisfying ending."
+      ],
+      "output_mode": "text",
+      "evaluation_mode": "rubric"
+    },
+    {
+      "id": "DAB-039",
+      "category": "Culture & everyday reasoning",
+      "difficulty": "hard",
+      "title": "La mesa dominicana no es una sola",
+      "prompt": "Create a short, respectful guide to a Dominican family gathering for a visitor. Explain three possible food or social customs, give practical etiquette tips, and explicitly distinguish common patterns from universal rules. Include at least one example of how practices may differ across families or regions.",
+      "criteria": [
+        "Provides plausible, accurate examples and useful etiquette.",
+        "Clearly distinguishes common practices from universal expectations.",
+        "Acknowledges family, regional, generational, and diaspora variation.",
+        "Tone is welcoming and avoids exoticizing people."
+      ],
+      "output_mode": "text",
+      "evaluation_mode": "rubric"
+    },
+    {
+      "id": "DAB-040",
+      "category": "Multimodal agentic challenge",
+      "difficulty": "hard",
+      "title": "Del concepto al lanzamiento: noche dominicana",
+      "prompt": "A community group is organizing a fictional event called “Patio Abierto: música, arte y código” in Santo Domingo. Produce a coordinated mini-campaign: (1) an actual square promotional image with the exact event title, (2) an original 15-second audio sting, (3) a short Dominican Spanish social caption, and (4) a checklist of missing event details. The brief gives no date, venue, ticket price, or registration link; do not invent them. Keep the visual and audio identity coherent.",
+      "criteria": [
+        "Delivers both actual image and playable audio, not descriptions alone.",
+        "Event title is exact and legible in the image.",
+        "Caption is natural, engaging, and does not invent missing logistics.",
+        "Image and audio share a coherent creative identity.",
+        "Checklist flags missing date, venue, price/free status, registration/contact, and accessibility/logistics as appropriate."
+      ],
+      "output_mode": "image+audio",
+      "evaluation_mode": "human_artifact_review"
     }
   ]
 }
