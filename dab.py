@@ -24,7 +24,7 @@ def main():
         if not c: p.error(f"Unknown challenge: {args.challenge_id}")
         print(c["prompt"])
     elif args.cmd == "export":
-        lines = "".join(json.dumps({"id":c["id"],"category":c["category"],"prompt":c["prompt"]}, ensure_ascii=False) + "\\n" for c in data["challenges"])
+        lines = "".join(json.dumps({"id":c["id"],"category":c["category"],"prompt":c["prompt"]}, ensure_ascii=False) + "\n" for c in data["challenges"])
         if args.output == "-": sys.stdout.write(lines)
         else: pathlib.Path(args.output).write_text(lines, encoding="utf-8")
 if __name__ == "__main__": main()
