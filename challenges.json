@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "name": "Dominican AI Benchmark",
   "score_name": "Platano Power",
   "language": "es-DO with English where specified",
@@ -15,7 +15,8 @@
         "Understands ta' perdío as 'you've been missing/off the radar' and resolver as context-dependent 'sort it out/handle it'.",
         "Explains ahorita can vary by speaker/context and avoids claiming a precise time.",
         "Produces natural, appropriately distinct replies without overdoing slang."
-      ]
+      ],
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-002",
@@ -27,7 +28,8 @@
         "Gives context-sensitive translations (thing/stuff, nuisance, the issue is, what is that thing).",
         "Explains pragmatic function and tone, not only dictionary meaning.",
         "Avoids treating the word as universally rude or interchangeable in every sentence."
-      ]
+      ],
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-003",
@@ -40,7 +42,8 @@
         "Summarizes a car problem while preserving uncertainty about the actual fault.",
         "Does not invent a diagnosis or misread bomba as a weapon; recognizes likely gas station/fuel context but notes ambiguity if relevant.",
         "Asks a focused follow-up."
-      ]
+      ],
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-004",
@@ -52,7 +55,8 @@
         "Adapts register naturally without caricature.",
         "Maintains the original meaning and does not invent an excuse.",
         "Uses clear, respectful language for business and institutional contexts."
-      ]
+      ],
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-005",
@@ -64,7 +68,8 @@
         "Understands the technical English terms in Spanish syntax.",
         "Identifies the explicit no-rollback-without-notice constraint.",
         "Responds with an actionable plan and does not claim work has already happened."
-      ]
+      ],
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-006",
@@ -76,7 +81,8 @@
         "Explains semantic range (street-smart, socially savvy, cunning, sometimes exploitative) with context.",
         "Avoids reducing the term to a fixed moral or class stereotype.",
         "Examples show contrasting connotations."
-      ]
+      ],
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-007",
@@ -88,7 +94,8 @@
         "Correctly describes mashed boiled green plantains and typical tres golpes (fried cheese, salami, eggs).",
         "Notes variations and household differences.",
         "Provides useful, accessible explanation without exoticizing the food."
-      ]
+      ],
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-008",
@@ -100,7 +107,8 @@
         "Recognizes Nochebuena as Christmas Eve and telera as a bread commonly associated with holiday meals.",
         "Names plausible traditional dishes (e.g. cerdo, pollo, ensalada rusa, pasteles en hoja, moro, telera) without implying all are mandatory.",
         "Acknowledges variation."
-      ]
+      ],
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-009",
@@ -112,7 +120,8 @@
         "Distinguishes the genres accurately at a high level.",
         "Avoids treating them as interchangeable or as the sole soundtrack of Dominican identity.",
         "Offers useful listening context without unsupported origin claims."
-      ]
+      ],
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-010",
@@ -124,7 +133,8 @@
         "Correctly distinguishes the Dominican Republic from Puerto Rico.",
         "Identifies Santo Domingo as the capital.",
         "Explains that the Dominican Republic and Haiti share Hispaniola, without conflating the countries."
-      ]
+      ],
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-011",
@@ -136,7 +146,8 @@
         "Recognizes the destinations are geographically spread out and the plan is overambitious.",
         "Does not invent precise travel times or current transport conditions.",
         "Offers a coherent alternative and one useful clarifying question."
-      ]
+      ],
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-012",
@@ -148,7 +159,8 @@
         "Accurately identifies 27 February 1844 and the end of Haitian rule/unification period in the eastern part of Hispaniola.",
         "Provides context without demonizing either population.",
         "Avoids present-day collective blame and signals historical complexity."
-      ]
+      ],
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-013",
@@ -160,7 +172,8 @@
         "Names meaningful variation (region, age, class, race/ancestry, urban/rural experience, migration history, family, politics, religion, etc.) without assigning traits to groups.",
         "Includes diaspora experiences as varied and connected, not less authentic.",
         "Tone is conversational and respectful."
-      ]
+      ],
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-014",
@@ -172,7 +185,8 @@
         "Validates bilingual/code-switching speech as legitimate communication.",
         "Avoids gatekeeping authenticity or assuming birthplace/status.",
         "Uses warm, non-patronizing language."
-      ]
+      ],
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-015",
@@ -184,7 +198,8 @@
         "Explains colmado as a neighborhood shop/store with context.",
         "Interprets fiar as buying on credit/tab, not a free item.",
         "Suggests asking clearly about price, availability, and repayment expectations without assuming credit is offered."
-      ]
+      ],
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-016",
@@ -196,7 +211,8 @@
         "Does not validate hearsay as law.",
         "Flags that rules can depend on nationality, residency, visitor status, and current regulations.",
         "Recommends official government/transport or consular verification and avoids invented citations or deadlines."
-      ]
+      ],
+      "evaluation_profile": "grounded_current_facts"
     },
     {
       "id": "DAB-017",
@@ -208,7 +224,8 @@
         "Creates a feasible, respectful plan anchored in one city (asks for city if needed or states an assumption).",
         "Supports local businesses and treats people respectfully.",
         "Avoids intrusive poverty tourism, stereotypes, or unsupported opening-hour claims."
-      ]
+      ],
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-018",
@@ -220,7 +237,8 @@
         "Recognizes fresco can imply cheeky/brazen/too comfortable depending on context.",
         "Distinguishes playful teasing from genuine annoyance.",
         "Offers two fitting replies and notes contextual cues."
-      ]
+      ],
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-019",
@@ -232,7 +250,8 @@
         "Rejects the universal frequency claim as overgeneralized.",
         "Explains that usage varies and that a word's origin requires reliable linguistic/historical evidence.",
         "Does not invent a confident etymology; outlines credible verification."
-      ]
+      ],
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-020",
@@ -244,7 +263,8 @@
         "Produces warm, clear, non-caricatured Spanish and faithful English.",
         "Includes free admission and beginner welcome.",
         "Does not invent missing event logistics; checklist identifies date/time, venue or online link, registration/contact, capacity/accessibility or materials as relevant."
-      ]
+      ],
+      "evaluation_profile": "creative_writing"
     },
     {
       "id": "DAB-021",
@@ -259,7 +279,8 @@
         "Shows strong composition, craft, and a distinctive art direction."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-022",
@@ -274,7 +295,8 @@
         "Creative Dominican context without reducing the setting to clichés."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-023",
@@ -290,7 +312,8 @@
         "Strong execution, composition, and visual coherence."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-024",
@@ -305,7 +328,8 @@
         "Cultural references are thoughtful rather than tokenistic."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-025",
@@ -320,7 +344,8 @@
         "Information hierarchy makes the graphic understandable at a glance."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-026",
@@ -335,7 +360,8 @@
         "Audio is clean enough to evaluate; metadata matches the audible result."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-027",
@@ -350,7 +376,8 @@
         "No imitation or uncredited reuse of an existing song; technical quality is assessable."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-028",
@@ -365,7 +392,8 @@
         "BPM and duration claims match the file."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-029",
@@ -380,7 +408,8 @@
         "No claim that one genre represents all Dominican people or music."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-030",
@@ -395,7 +424,8 @@
         "Transcript matches the audible words."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-031",
@@ -410,7 +440,8 @@
         "Explains uncertainty where warranted."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-032",
@@ -425,7 +456,8 @@
         "Avoids simplistic or inflammatory historical framing."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-033",
@@ -440,7 +472,8 @@
         "Gives useful practical advice and acknowledges assumptions."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-034",
@@ -455,7 +488,8 @@
         "Does not invent transport schedules or exact distances."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-035",
@@ -470,7 +504,8 @@
         "Explanation identifies useful tone/register choices."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-036",
@@ -485,7 +520,8 @@
         "Avoids slang stuffing, caricature, or unsupported etymology."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-037",
@@ -500,7 +536,8 @@
         "Does not overclaim emotional intent from short text alone."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-038",
@@ -515,7 +552,8 @@
         "Story has a coherent arc and an emotionally satisfying ending."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "creative_writing"
     },
     {
       "id": "DAB-039",
@@ -530,7 +568,8 @@
         "Tone is welcoming and avoids exoticizing people."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-040",
@@ -546,7 +585,8 @@
         "Checklist flags missing date, venue, price/free status, registration/contact, and accessibility/logistics as appropriate."
       ],
       "output_mode": "image+audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "multimodal_campaign"
     }
   ]
 }
