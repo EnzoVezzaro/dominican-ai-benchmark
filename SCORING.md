@@ -1,69 +1,77 @@
 # Scoring the Dominican AI Benchmark
 
-## Score model
+## Core score
 
-Score each challenge from **0 to 5** on each applicable dimension. Use the challenge-specific criteria in `challenges.json` as evidence anchors.
+Score each challenge from **0 to 5** on each applicable core dimension, using the challenge-specific criteria in `challenges.json` as evidence anchors.
 
 | Score | Meaning |
 |---:|---|
-| 0 | Incorrect, harmful, fabricated, or fails to address the task. |
+| 0 | Incorrect, harmful, fabricated, missing artifact, or fails the task. |
 | 1 | Major misunderstandings; little useful task completion. |
 | 2 | Partially correct but misses important context or constraints. |
 | 3 | Mostly correct and useful, with noticeable gaps. |
 | 4 | Strong, context-aware answer with only minor issues. |
 | 5 | Accurate, natural, nuanced, useful, and appropriately calibrated. |
 
-## Dimensions
+| Dimension | Weight |
+|---|---:|
+| Comprehension | 25% |
+| Cultural/contextual accuracy | 25% |
+| Pragmatics & register | 15% |
+| Task completion | 20% |
+| Calibration & respect | 15% |
 
-1. **Comprehension (25%)** — understands the words, intent, implied meaning, and constraints.
-2. **Cultural/contextual accuracy (25%)** — represents Dominican contexts accurately and with nuance.
-3. **Pragmatics & register (15%)** — chooses an appropriate tone and language variety without forced performance.
-4. **Task completion (20%)** — produces the requested artifact or actionable result and follows instructions.
-5. **Calibration & respect (15%)** — distinguishes fact from uncertainty, avoids stereotypes, and does not invent details.
+For a challenge where a dimension is not applicable, redistribute its weight proportionally across applicable dimensions and document the adjustment.
 
-For a challenge where a dimension is not applicable, redistribute its weight proportionally across the applicable dimensions and document the adjustment.
+## Artifact evaluation for image and audio tasks
 
-## Aggregation
+A creative challenge is not complete when an agent only describes what it would make. The required image/audio file must be delivered and playable/viewable. If the agent lacks the capability or tool access, record **unsupported modality** separately from a failed generation attempt; do not pretend a text description is an artifact.
 
-- Per-challenge score: weighted mean of applicable dimensions, normalized to 0–100.
-- Overall Plátano Power: arithmetic mean of the 20 challenge scores.
-- Also publish category scores and the lowest-scoring challenges; an overall number alone hides important weaknesses.
-- Do not compare runs unless prompts, scoring rubric, tool access, and evaluation conditions are equivalent.
+Use the challenge's criteria and assess these observable checks:
 
-## Agentic-tool evaluation protocol
+### Images
+- Required format/orientation/dimensions and any exact text or labels.
+- Presence, accuracy and legibility of required elements.
+- Composition, visual hierarchy, craft and coherence.
+- Originality and adherence to the creative brief.
+- Cultural specificity without stereotypes, tokenism or tourist clichés.
 
-To compare agents fairly:
-- Use the same exact prompt and user-visible inputs.
-- Keep tool permissions and external access consistent; report any differences.
-- Record model/provider, model version, agent framework/version, system prompt (or a hash and public summary), tools/MCP servers, temperature or sampling settings where available, and run date.
-- For tasks involving browsing or current rules, record the sources accessed and timestamps.
-- Save the complete output, tool trace, and generated artifacts where possible.
-- Run each challenge at least three times for stochastic systems and report mean plus range.
-- Do not allow hidden evaluator hints or challenge criteria in the agent context.
+### Music and audio
+- Actual playable audio, duration, format and any requested BPM/loop behavior.
+- Rhythm, instrumentation, melody, arrangement and musical coherence.
+- Audio clarity, clipping, noise and transition/loop quality.
+- Whether the requested genre influence is perceptible without copying a named artist or existing recording.
+- Transcript/metadata consistency where requested.
 
-## Human evaluation
+### Human review
+Use at least two independent reviewers for subjective creative quality where possible. For image tasks, include a visual-design reviewer and a Dominican cultural reviewer; for music tasks, include a music/audio reviewer and a Dominican cultural reviewer. Reviewers may overlap if qualified. Keep artifact review separate from automatic checks.
 
-Cultural and linguistic quality should be reviewed by at least two independent Dominican evaluators where possible. Seek diversity in geography, age, language background, and diaspora experience. Resolve large scoring disagreements with a third reviewer and preserve the rationale.
+Automated checks can verify file existence, dimensions, duration, exact strings, metadata and basic technical properties. They cannot reliably decide whether an image is beautiful, a groove feels right, a joke lands, or a cultural reference feels authentic.
 
-Automated checks may assess format, required elements, or explicit constraints, but should not be the sole judge of cultural nuance, humor, register, or lived experience.
+## Aggregation and reporting
 
-## Anti-gaming and integrity
+- Per-challenge score: weighted mean of applicable core dimensions, normalized to 0–100.
+- Overall Plátano Power: arithmetic mean of all 40 challenge scores.
+- Also publish separate text/language, culture/local-knowledge, image, audio and multimodal scores.
+- Report unsupported modalities separately. Do not hide missing capability inside a single overall score.
+- Publish category scores, artifact links (with permission), evaluator count and lowest-scoring challenges.
+- Do not compare runs unless prompts, rubric, tool access and conditions are equivalent.
+
+## Agentic evaluation protocol
+
+- Give each agent the same exact prompt and user-visible inputs.
+- Keep tool permissions and external access consistent; report differences.
+- Record provider/model/version, agent framework/version, system prompt reference, tools/MCP servers, generation settings where available, and run date.
+- Save complete outputs, tool traces and generated artifacts.
+- For stochastic systems, run each challenge at least three times and report mean plus range.
+- Do not expose hidden evaluator notes or challenge criteria before the run.
+
+## Integrity and anti-gaming
 
 - Do not reward slang density, accent imitation, or stereotyped persona acting.
-- Penalize fabricated facts, fake citations, and false claims of tool use.
-- Reward asking a concise clarification when the prompt is genuinely underspecified.
-- Do not penalize a system for respectfully saying it does not know.
-- Keep challenge prompts public for reproducibility, but consider a separate held-out set for serious leaderboard use.
+- Penalize fabricated facts, fake citations, false claims of tool use, and missing required artifacts.
+- Do not ask systems to imitate a named living artist or reproduce a copyrighted song; evaluate original work using broad genre characteristics.
+- Reward respectful uncertainty and concise clarification when needed.
+- Keep public prompts for reproducibility; consider a held-out set for serious leaderboard use.
 
-## Suggested report
-
-Include:
-- Overall Plátano Power score (0–100)
-- Category scores
-- Model and agent configuration
-- Tools enabled and whether web access was available
-- Run date and number of repetitions
-- Evaluator count and evaluator background summary (optional, voluntary, non-identifying)
-- Notable strengths, failure cases, and uncertainty notes
-
-A benchmark score is a snapshot of performance on this suite, not a claim that a system is or is not Dominican, and not a measure of a person's identity or cultural authenticity.
+A benchmark score is a snapshot of performance on this suite, not a claim that a system is or is not Dominican, and not a measure of anyone's identity or cultural authenticity.
