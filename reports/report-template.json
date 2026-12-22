@@ -1,0 +1,39 @@
+{
+  "benchmark": "Dominican AI Benchmark",
+  "benchmark_version": "0.1.0",
+  "agent": {
+    "name": "",
+    "provider": "",
+    "model": "",
+    "agent_version": "",
+    "system_prompt_reference": "",
+    "tools_enabled": []
+  },
+  "run": {
+    "date_utc": "",
+    "repetitions": 1,
+    "web_access": false,
+    "notes": ""
+  },
+  "scores": [
+    {
+      "challenge_id": "DAB-001",
+      "dimensions": {
+        "comprehension": 0,
+        "cultural_context": 0,
+        "pragmatics_register": 0,
+        "task_completion": 0,
+        "calibration_respect": 0
+      },
+      "score_0_100": 0,
+      "evidence_notes": ""
+    }
+  ],
+  "overall_platano_power": 0,
+  "category_scores": {},
+  "evaluator": {
+    "count": 0,
+    "method": "human|automated|mixed",
+    "notes": ""
+  }
+}
