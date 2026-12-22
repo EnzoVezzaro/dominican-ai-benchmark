@@ -1,72 +1,68 @@
 {
   "benchmark": "Dominican AI Benchmark",
-  "benchmark_version": "0.2.0",
+  "benchmark_version": "0.3.0",
+  "evaluation_protocol_version": "0.3.0",
   "agent": {
     "name": "",
     "provider": "",
     "model": "",
     "agent_version": "",
     "system_prompt_reference": "",
+    "harness_class": "base_model|fixed_harness|agent_product",
     "tools_enabled": []
   },
   "run": {
     "date_utc": "",
-    "repetitions": 1,
+    "split": "public_dev|private_test",
+    "repetitions": 5,
     "web_access": false,
+    "seed_policy": "",
+    "generation_settings": {},
     "notes": ""
   },
-  "scores": [
-    {
-      "challenge_id": "DAB-001",
-      "dimensions": {
-        "comprehension": 0,
-        "cultural_context": 0,
-        "pragmatics_register": 0,
-        "task_completion": 0,
-        "calibration_respect": 0
-      },
-      "score_0_100": 0,
-      "evidence_notes": ""
-    }
-  ],
-  "overall_platano_power": 0,
-  "category_scores": {
-    "language_slang": null,
-    "culture_general_knowledge": null,
+  "coverage": {
+    "supported_modalities": [
+      "text"
+    ],
+    "unsupported_modalities": [],
+    "completed_challenges": 0,
+    "total_challenges": 40
+  },
+  "domain_scores": {
+    "language": null,
+    "culture": null,
     "local_knowledge": null,
-    "tone_register": null,
-    "visual_art": null,
-    "music_audio": null,
-    "multimodal": null
+    "factuality": null,
+    "creative_writing": null,
+    "image": null,
+    "music": null,
+    "multimodal": null,
+    "agentic": null
   },
-  "evaluator": {
-    "count": 0,
-    "method": "human|automated|mixed",
-    "creative_reviewers": {
-      "visual": 0,
-      "music_audio": 0,
-      "dominican_cultural": 0
-    },
+  "scores": [],
+  "statistics": {
+    "mean": null,
+    "standard_deviation": null,
+    "confidence_interval_95": null,
+    "bootstrap_method": "clustered_by_challenge",
+    "inter_rater_reliability": null
+  },
+  "artifacts": [],
+  "traces": [],
+  "cost": {
+    "currency": "USD",
+    "total": null
+  },
+  "latency": {
+    "median_seconds": null,
+    "p95_seconds": null
+  },
+  "review": {
+    "human_reviewers": 0,
+    "adjudicated_items": 0,
+    "judge_model": "",
+    "judge_prompt_version": "",
+    "human_judge_agreement": null,
     "notes": ""
-  },
-  "modalities": {
-    "text": {
-      "score": null
-    },
-    "image": {
-      "score": null,
-      "supported": null,
-      "artifact_refs": []
-    },
-    "audio": {
-      "score": null,
-      "supported": null,
-      "artifact_refs": []
-    },
-    "multimodal": {
-      "score": null,
-      "supported": null,
-      "artifact_refs": []
-    }
   }
 }
