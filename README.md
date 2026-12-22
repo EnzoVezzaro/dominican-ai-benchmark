@@ -41,10 +41,18 @@ cd dominican-ai-benchmark
 python dab.py list
 python dab.py show DAB-026
 python dab.py export --output prompts.jsonl
+python dab.py profiles
+python dab.py validate
 python -m unittest discover -s tests -v
 ```
 
 For image and audio challenges, a text description is not a completed submission. The agent must deliver the actual image or playable audio artifact. Record the file, format, dimensions or duration, and the exact prompt/tool configuration. If an agent cannot generate a modality, record it as unsupported — do not silently substitute a description.
+
+## 🧪 Evaluation framework v0.3
+
+The project uses a profile-based evaluation protocol rather than applying one generic rubric to every task. Each challenge is mapped to a measurement family in [`benchmarks/evaluation_profiles.json`](./benchmarks/evaluation_profiles.json). Read [`EVALUATION_RESEARCH.md`](./EVALUATION_RESEARCH.md) for the research foundations and [`SCORING.md`](./SCORING.md) for the protocol. The recommended execution engine is [Inspect AI](https://inspect.aisi.org.uk/); challenge data remains provider-neutral.
+
+**Important:** default reporting uses separate domain leaderboards. A single blended score can hide unsupported modalities and incomparable capabilities, so it is disabled by default. Image aesthetics, music quality, cultural nuance, and dialect authenticity require blinded human review; model judges are only calibrated assistants.
 
 ## 🏆 The Plátano Power score
 
