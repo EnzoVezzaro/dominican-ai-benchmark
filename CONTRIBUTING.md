@@ -1,0 +1,38 @@
+# Contributing
+
+We want this benchmark to be useful, funny where appropriate, rigorous, and respectful. Dominican reviewers and contributors from the island and diaspora are especially welcome.
+
+## What to contribute
+
+- New challenge proposals with a clear task and observable evaluation criteria.
+- Corrections to language, regional usage, history, food, music, geography, and civic context.
+- Alternative valid answers or notes on regional/generational variation.
+- Evaluation scripts, reproducibility tooling, and agent adapters.
+- Reports showing where a benchmark prompt is ambiguous or rewards the wrong behavior.
+
+## Challenge proposal checklist
+
+A good challenge:
+1. Tests a real capability, not trivia alone.
+2. Has a self-contained prompt and clear success criteria.
+3. Avoids treating one Dominican experience as universal.
+4. Does not require the agent to imitate an accent or perform an identity.
+5. Separates facts from opinion and uncertainty.
+6. Can be evaluated consistently by independent reviewers.
+7. Does not depend on undisclosed private information.
+
+## Review expectations
+
+- Be specific when proposing a correction; explain the context or provide a reliable source when possible.
+- For claims about language, prefer reputable dictionaries, linguistic research, or multiple independent Dominican reviewers.
+- For current legal or administrative claims, cite an authoritative, current source.
+- Disagreement is expected. Record variation rather than forcing false consensus.
+- Do not submit personal data or private conversations without informed permission.
+
+## Tone
+
+“Plátano Power” is playful branding for a serious evaluation. The goal is to test whether AI tools can understand and help Dominican people across contexts—not to gatekeep identity or turn culture into a stereotype.
+
+## Pull requests
+
+Keep changes focused. Update challenge IDs and scoring notes when changing the suite. Explain the motivation, evidence, and any known limitations in the PR description.
