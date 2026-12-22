@@ -21,6 +21,10 @@ A good challenge:
 6. Can be evaluated consistently by independent reviewers.
 7. Does not depend on undisclosed private information.
 
+## Creative and multimodal contributions
+
+For image and audio challenges, specify the artifact the agent must deliver, objective checks (such as exact text, aspect ratio, duration, file format, loop behavior, or required elements), and subjective qualities that need human review. Never score a text-only description as a generated image or audio file. Avoid requests to imitate a named artist or reproduce copyrighted recordings. Seek reviewers with relevant visual-design or music/audio experience as well as Dominican cultural knowledge.
+
 ## Review expectations
 
 - Be specific when proposing a correction; explain the context or provide a reliable source when possible.
