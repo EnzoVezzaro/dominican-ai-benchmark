@@ -1,0 +1,15 @@
+{
+  "name":"transport-fixture-only",
+  "provider":"none",
+  "model":"not-a-model",
+  "harness":"deterministic-cli-fixture",
+  "harness_version":"1",
+  "track":"model_only",
+  "adapter":"command",
+  "capabilities":["text"],
+  "command":["python3","../adapters/demo.py"],
+  "system_prompt_reference":"none",
+  "network_access":false,
+  "tools":[],
+  "timeout_seconds":10
+}

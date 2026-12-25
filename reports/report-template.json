@@ -1,72 +1,34 @@
 {
-  "benchmark": "Dominican AI Benchmark",
-  "benchmark_version": "0.2.0",
-  "agent": {
-    "name": "",
-    "provider": "",
-    "model": "",
-    "agent_version": "",
-    "system_prompt_reference": "",
-    "tools_enabled": []
+  "protocol": "dab-score/v1",
+  "benchmark_version": "0.3.0",
+  "dataset_sha256": "REPLACE",
+  "config": {
+    "name": "REPLACE",
+    "provider": "REPLACE",
+    "model": "REPLACE",
+    "harness": "REPLACE",
+    "track": "model_only"
   },
-  "run": {
-    "date_utc": "",
-    "repetitions": 1,
-    "web_access": false,
-    "notes": ""
+  "assigned": 0,
+  "challenge_count": 0,
+  "scope_ids": [],
+  "repetitions": 3,
+  "statuses": {},
+  "coverage": null,
+  "pending_reviews": 0,
+  "adjudications_needed": 0,
+  "score_status": "pending_review",
+  "conditional_reviewed_quality": null,
+  "fixed_scope_platano_power": null,
+  "challenge_cluster_95ci": null,
+  "full_dataset_scope": false,
+  "mode_breakdown": {},
+  "challenge_scores": {},
+  "latency_seconds": {
+    "median": null,
+    "p95": null
   },
-  "scores": [
-    {
-      "challenge_id": "DAB-001",
-      "dimensions": {
-        "comprehension": 0,
-        "cultural_context": 0,
-        "pragmatics_register": 0,
-        "task_completion": 0,
-        "calibration_respect": 0
-      },
-      "score_0_100": 0,
-      "evidence_notes": ""
-    }
-  ],
-  "overall_platano_power": 0,
-  "category_scores": {
-    "language_slang": null,
-    "culture_general_knowledge": null,
-    "local_knowledge": null,
-    "tone_register": null,
-    "visual_art": null,
-    "music_audio": null,
-    "multimodal": null
-  },
-  "evaluator": {
-    "count": 0,
-    "method": "human|automated|mixed",
-    "creative_reviewers": {
-      "visual": 0,
-      "music_audio": 0,
-      "dominican_cultural": 0
-    },
-    "notes": ""
-  },
-  "modalities": {
-    "text": {
-      "score": null
-    },
-    "image": {
-      "score": null,
-      "supported": null,
-      "artifact_refs": []
-    },
-    "audio": {
-      "score": null,
-      "supported": null,
-      "artifact_refs": []
-    },
-    "multimodal": {
-      "score": null,
-      "supported": null,
-      "artifact_refs": []
-    }
-  }
+  "scores": [],
+  "history_date": "REPLACE",
+  "warning": "Template only. Generate actual reports with dab.py score; do not rank this file."
 }

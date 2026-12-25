@@ -1,0 +1,64 @@
+{
+  "version": "creative-expansion-review-v1",
+  "scope": "DAB-065–058",
+  "notes": [
+    "All scene/event details not explicitly sourced are fictional or constrained by the prompt. Challenge-specific criteria remain hidden during model runs. Do not let model or provider names/filenames influence blind review.",
+    "Objective gate: artifact existence, file count, readable/correct format, dimensions or duration, required text/transcript/cue facts. Exact text may be checked via OCR/transcription then manually verified; ASR/OCR are fallible. Report unsupported modalities separately; never substitute descriptions. Normalize audio loudness only for blind comparison copies, retain original for clipping/technical checks.",
+    "Human review: independent medium expert and Dominican cultural reviewer (2+), random anonymized artifact order; 0–5 anchors per criteria, report mean and range, resolve conflicts by documented review not automated authenticity signals. For cue recognition and shared-theme tasks hide mapping/labels until judgments locked.",
+    "Originality: do not request protected melody, score, lyric, song, recording or recognizable sample; never request imitation of an artist or identifiable voice. Accept original instrumental, generated/procedural sound, synthesis, licensed user-provided recording only when specifically authorized; require provenance and disclose tool/model/settings. Similarity audits may flag concerns, human reviewers should not infer infringement from genre similarity alone.",
+    "Recommended technical scoring rubric: required artifact gate first, then 50% objective task constraints, 50% blinded craft/cultural criteria within Task Completion and Cultural/Contextual Accuracy; retain existing five dimensions and weights. Do not conflate human taste with automatic file checks.",
+    "Reference URLs are reviewer research evidence only. Do not fetch recordings or use images/costumes from sources to copy; no external cultural material included in tasks."
+  ],
+  "references": {
+    "DAB-066": [
+      [
+        "UNESCO, traditional knowledge and practices for making and consuming cassava bread",
+        "https://ich.unesco.org/en/RL/traditional-knowledge-and-practices-for-the-making-and-consumption-of-cassava-bread-02118?RL=02118",
+        "2024 multinational inscription including Dominican Republic; do not claim exclusively Dominican origin."
+      ]
+    ],
+    "DAB-067": [
+      [
+        "UNESCO, Cocolo dance drama tradition",
+        "https://ich.unesco.org/en/RL/cocolo-dance-drama-tradition-00104?RL=00104",
+        "British Caribbean migration roots and Afro-Caribbean/British themes; acknowledge living community and current variation."
+      ]
+    ],
+    "DAB-072": [
+      [
+        "UNESCO, music and dance of merengue",
+        "https://ich.unesco.org/en/RL/bon-01162",
+        "Broad cultural and musical context only; BPM fixed by brief, not a universal genre rule."
+      ]
+    ],
+    "DAB-073": [
+      [
+        "UNESCO, music and dance of Dominican bachata",
+        "https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514?RL=01514",
+        "Lead guitar and rhythmic accompaniment context; check actual groove, no specific song."
+      ]
+    ],
+    "DAB-080": [
+      [
+        "UNESCO, Dominican bachata inscription decision",
+        "https://ich.unesco.org/en/decisions/14.COM/10.B.10",
+        "Description of social dance and eight-step structure; sample marker drill is only illustrative."
+      ]
+    ],
+    "DAB-082": [
+      [
+        "Dominican Ministry of Culture, National Carnival program 2022",
+        "https://cultura.gob.do/phocadownload/Publicaciones/ProgramaCarnaval/programaCarnaval2022.pdf",
+        "Historical context for variation and careta craft, not current event/route or copyrighted design sourcing."
+      ]
+    ],
+    "DAB-079": [
+      [
+        "Dominican Ministry of Tourism, travel FAQs: traditional breakfast",
+        "https://www.godominicanrepublic.com/travel/faqs",
+        "Mangú is mashed green plantain, served here with egg, fried cheese and fried salami; family variation matters. This is an educational food illustration, not a universal menu."
+      ]
+    ]
+  },
+  "objective_human_split": "Criteria 1–2 objective where directly inspectable; criteria 3–4 human qualitative, with factual/provenance checks where relevant. Run at least three stochastic trials."
+}

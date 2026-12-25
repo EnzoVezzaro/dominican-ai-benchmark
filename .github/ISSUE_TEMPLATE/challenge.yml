@@ -1,0 +1,33 @@
+name: 🇩🇴 Propose a challenge
+description: Add an original Dominican culture, language, multimodal or practical task.
+title: "[Reto] "
+labels: []
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Challenge prompt (original)
+      description: The exact prompt a model will receive; keep answers and reviewer hints out.
+    validations:
+      required: true
+  - type: dropdown
+    id: arena
+    attributes:
+      label: Arena
+      options: [Language and slang, Culture and knowledge, Local and practical, Tone and communication, Visual art, Music and audio, Multimodal or agentic]
+    validations:
+      required: true
+  - type: textarea
+    id: rubric
+    attributes:
+      label: Accepted answers / mandatory artifact checks
+      description: Objective criteria, acceptable variants, culturally informed evaluation; cite primary sources when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Rights and inputs
+      description: Original or consented media, license/source and SHA-256 if applicable. No protected music, artist imitation, personal data or stereotypes.
+    validations:
+      required: true

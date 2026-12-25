@@ -40,3 +40,7 @@ For image and audio challenges, specify the artifact the agent must deliver, obj
 ## Pull requests
 
 Keep changes focused. Update challenge IDs and scoring notes when changing the suite. Explain the motivation, evidence, and any known limitations in the PR description.
+
+## Submit a run or challenge
+
+Use the GitHub issue templates and pull request checklist. Read [RUNBOOK.md](docs/RUNBOOK.md) and [REFERENCES.md](docs/REFERENCES.md). Keep original media consent and licenses explicit, public-dev and future held-out splits separate. Use schema validation with stable IDs. No variants designed merely to ridicule a speaker or infer national identity. Any Dominican regional or diaspora variety is welcome. Reviewed report files must match the dataset hash and include exact scope, independent reviewers and evidence; pending outputs go into pilot history, not the ranked leaderboard. Earn contributor credit for adding useful challenges, harness adapters, fixes and reviews; scores are strictly evidence-derived.

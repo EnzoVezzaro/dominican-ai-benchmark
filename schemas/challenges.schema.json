@@ -70,7 +70,8 @@
               "text",
               "image",
               "audio",
-              "image+audio"
+              "image+audio",
+              "document"
             ]
           },
           "evaluation_mode": {
@@ -80,6 +81,36 @@
               "human_artifact_review",
               "hybrid"
             ]
+          },
+          "inputs": {
+            "type": "array",
+            "maxItems": 5,
+            "items": {
+              "type": "object",
+              "required": [
+                "kind",
+                "path",
+                "sha256"
+              ],
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "image",
+                    "audio",
+                    "document"
+                  ]
+                },
+                "path": {
+                  "type": "string",
+                  "pattern": "^fixtures/[A-Za-z0-9_.-]+$"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "additionalProperties": false
+            }
           }
         },
         "additionalProperties": false

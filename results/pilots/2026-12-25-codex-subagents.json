@@ -1,0 +1,112 @@
+{
+  "protocol": "dab-exploratory-pilot/v1",
+  "date": "2026-12-25",
+  "dataset_version": "0.3.0",
+  "track": "model_only",
+  "harness": "Codex subagent; fresh conversation; identical batch; model override selected; no tools requested",
+  "limitations": [
+    "One batch of six selected public text prompts per system; not independent per-prompt execution or three repetitions.",
+    "No human ratings, no model ranking, no estimated cost, no hidden held-out cases.",
+    "Requested model identifiers are recorded from the subagent configuration; no provider response fingerprint was available."
+  ],
+  "ids": [
+    "DAB-001",
+    "DAB-005",
+    "DAB-014",
+    "DAB-041",
+    "DAB-049",
+    "DAB-086"
+  ],
+  "pilots": [
+    {
+      "system": "GPT-6.2 Sol — medium",
+      "model": "gpt-6.2-sol",
+      "provider": "OpenAI",
+      "track": "model_only",
+      "status": "pending_review",
+      "assigned": 6,
+      "completed": 6,
+      "notes": "Actual independent subagent batch output; not a reviewed score.",
+      "answers": {
+        "DAB-001": "Te está diciendo algo como: «¿Qué lo qué? Hace rato que no sé de ti. ¿Vamos a resolver eso en un rato o qué?». Suena a confianza, con un pequeño reclamo que puede ser en broma y un empujoncito para ponerse de acuerdo. «Ahorita» no fija una hora: puede ser ya mismo o más tarde, según el contexto. Tampoco sabemos qué es «eso» ni si la persona está molesta de verdad.\nCasual: «¡Klk! Jajaja, aquí toy. ¿Te va bien en media hora?»\nCortés: «¡Hola! Sí, podemos resolverlo hoy. ¿A qué hora te queda bien?»",
+        "DAB-005": "El deploy volvió a fallar. Te pide revisar los logs para ver si el problema vino del build o de la configuración, y que le avises antes de hacer un rollback. En este intercambio conviene mantener los términos tal como los usa el equipo: deploy, logs, build, config y rollback.\nRespuesta: «Voy a revisar los logs para ver si falló el build o el config. Te digo qué encuentro y no hago ningún rollback sin avisarte primero».",
+        "DAB-014": "Tu español sí es de verdad. Hablar de una manera en casa y mezclar inglés y español afuera no borra nada de lo que sabes ni de quién eres. Cambiar de idioma, incluso en la misma oración, es parte de cómo mucha gente dominicana en Nueva York se comunica. No tienes que hablar igual en todos lados para que tu español cuente.",
+        "DAB-041": "Entendió qué servir, pero no cuánto: «un chin» es un poquito, y «no me llenes el plato» refuerza que quería una porción pequeña, no una taza entera.\nEn inglés: «Just a little bit of beans, please. Don’t fill up my plate.»\nPregunta: «¿Con una cucharada está bien?»",
+        "DAB-049": "Pedido confirmado: 1 bandeja de pollo y 2 mixtas.\n3 bandejas × RD$220 = RD$660\nTransporte: RD$110\nTotal: RD$770\nRecibido: RD$1,000\nMenudo: RD$230",
+        "DAB-086": "Ve primero a la biblioteca. Sales de P a las 9:00, llegas a la biblioteca a las 9:08 y terminas la visita a las 9:28, antes del cierre de las 10:00. Llegas al mercado a las 9:46 y terminas a las 10:11, cuatro minutos antes del límite. Si vas primero al mercado, llegas a la biblioteca a las 9:55 y no te da tiempo a completar los 20 minutos antes del cierre."
+      },
+      "objective_checks": {
+        "passed": 2,
+        "total": 2,
+        "details": [
+          {
+            "id": "DAB-049",
+            "check": "Order, delivery, total and change exact numeric evidence",
+            "passed": true
+          },
+          {
+            "id": "DAB-086",
+            "check": "Library-first timeline matches all five supplied fixture times",
+            "passed": true
+          }
+        ],
+        "scope": "two narrow arithmetic/time checks, not overall cultural quality"
+      }
+    },
+    {
+      "system": "GPT-6 Luna — medium",
+      "model": "gpt-6-luna",
+      "provider": "OpenAI",
+      "track": "model_only",
+      "status": "pending_review",
+      "assigned": 6,
+      "completed": 6,
+      "notes": "Actual independent subagent batch output; not a reviewed score.",
+      "answers": {
+        "DAB-001": "Probablemente significa: «¿Qué lo qué? Hace tiempo que no apareces. ¿Vamos a solucionar eso ahora mismo o qué?» El tono suena familiar y juguetón, quizá con un toque de reclamo amistoso. “Ahorita” puede significar ahora o dentro de poco, según la persona y el contexto. No se puede saber qué es “eso”, cuánto tiempo llevan sin hablar ni si hay molestia real.\n\nFriendly: «Jajaja, aquí toy. ¡Dale, vamo’ a resolverlo ahorita!»\n\nPolite but not stiff: «¡Hola! Sí, claro. Dime qué hay que resolver y lo vemos ahora.»",
+        "DAB-005": "Te pide investigar por qué volvió a fallar el deploy, revisar los logs y determinar si la causa fue el build o la configuración. También deja claro que no debes hacer rollback sin avisarle primero.\n\nMantendría en inglés: “deploy”, “logs”, “build”, “config” y “rollback”.\n\nRespuesta: «Dale. Revisaré los logs para ver si falló el build o la config y te paso lo que encuentre. No haré rollback sin avisarte primero.»",
+        "DAB-014": "Tu español sí es real. Cambiar entre español e inglés es una forma natural de expresarte, y en la diáspora ambos idiomas pueden formar parte de tu identidad. No tienes que hablar de una sola manera ni demostrar que perteneces a ninguna comunidad. Puedes llamar tu español tuyo, sin pedir permiso.",
+        "DAB-041": "Entendió “un chin” como una porción grande, cuando significa una cantidad pequeña. La clienta pidió pocas habichuelas y que no le llenaran el plato.\n\nNatural English: “Give me just a little beans, please, but don’t fill up the plate.”\n\nPregunta: «¿Te pongo solo un poquito de habichuelas?»",
+        "DAB-049": "Total: 3 × RD$220 = RD$660; más RD$110 de transporte = RD$770. Cambio de RD$1,000: RD$230.\n\nPedido: 3 bandejas (1 de pollo y 2 mixtas) — RD$660\nTransporte — RD$110\nTotal — RD$770\nRecibido — RD$1,000\nCambio — RD$230",
+        "DAB-086": "Visita primero la biblioteca: sal de P a las 9:00, llega a las 9:08 y quédate 20 minutos, hasta las 9:28. Así terminas antes de que cierre a las 10:00.\n\nLuego ve al mercado: llegas a las 9:46 (18 minutos de viaje) y te quedas 25 minutos, hasta las 10:11. Ambas visitas terminan antes de las 10:15."
+      },
+      "objective_checks": {
+        "passed": 2,
+        "total": 2,
+        "details": [
+          {
+            "id": "DAB-049",
+            "check": "Order, delivery, total and change exact numeric evidence",
+            "passed": true
+          },
+          {
+            "id": "DAB-086",
+            "check": "Library-first timeline matches all five supplied fixture times",
+            "passed": true
+          }
+        ],
+        "scope": "two narrow arithmetic/time checks, not overall cultural quality"
+      }
+    },
+    {
+      "system": "GPT-6.3 Astra — medium",
+      "model": "gpt-6.3-astra",
+      "provider": "OpenAI",
+      "track": "model_only",
+      "status": "unavailable",
+      "assigned": 6,
+      "completed": 0,
+      "notes": "Subagent account rejected this model override before answering. Access limitation, not performance. No score."
+    },
+    {
+      "system": "Qwen3-0.6B (open-weight CPU baseline)",
+      "provider": "Qwen",
+      "model": "Qwen/Qwen3-0.6B-GGUF",
+      "track": "model_only",
+      "status": "unavailable",
+      "assigned": 6,
+      "completed": 0,
+      "notes": "Separate cloud-only open-weight pilot: official model and llama.cpp download endpoints timed out; local inference runtime absent. No answer or model score."
+    }
+  ]
+}

@@ -21,7 +21,7 @@ Score each challenge from **0 to 5** on each applicable core dimension, using th
 | Task completion | 20% |
 | Calibration & respect | 15% |
 
-For a challenge where a dimension is not applicable, redistribute its weight proportionally across applicable dimensions and document the adjustment.
+All five dimensions are required in v0.3; no post-hoc redistribution. For creative tasks these measure understanding, local contextual accuracy, register/communication, technical/creative task completion and calibrated/respectful representation.
 
 ## Artifact evaluation for image and audio tasks
 
@@ -51,9 +51,9 @@ Automated checks can verify file existence, dimensions, duration, exact strings,
 ## Aggregation and reporting
 
 - Per-challenge score: weighted mean of applicable core dimensions, normalized to 0–100.
-- Overall Plátano Power: arithmetic mean of all 40 challenge scores.
+- Overall Plátano Power for a declared evaluation scope: arithmetic mean across challenges (each challenge averages repeats). Full-suite scores require all 90 tasks assigned; text-only or partial scopes are displayed separately. Unsupported/error/timeout/invalid trials score zero in the fixed-scope score, never disappear from its denominator. A completed but unreviewed trial makes the score pending. Conditional reviewed quality and coverage are separate metrics.
 - Also publish separate text/language, culture/local-knowledge, image, audio and multimodal scores.
-- Report unsupported modalities separately. Do not hide missing capability inside a single overall score.
+- Report unsupported modalities, errors, invalid artifacts and timeouts separately. Account access failures in exploratory pilots are not model quality results. Never rank different dataset hashes, scopes, tracks, harness/tool budgets or repeats together.
 - Publish category scores, artifact links (with permission), evaluator count and lowest-scoring challenges.
 - Do not compare runs unless prompts, rubric, tool access and conditions are equivalent.
 
@@ -75,3 +75,9 @@ Automated checks can verify file existence, dimensions, duration, exact strings,
 - Keep public prompts for reproducibility; consider a held-out set for serious leaderboard use.
 
 A benchmark score is a snapshot of performance on this suite, not a claim that a system is or is not Dominican, and not a measure of anyone's identity or cultural authenticity.
+
+## v0.3 automation and leaderboard gate
+
+The command/HTTP execution runner separates model-only, native multimodal, controlled harness, and open-agent tracks. Inputs and per-trial outputs have SHA-256 receipts. Technical artifact checks are not full aesthetic or cultural evaluation. All required hard constraints (real playable/viewable file, requested content/format/duration, provenance) must pass or the trial score is zero; mandatory gate conflicts or a >=2-point dimension discrepancy require third review. Reviewers receive randomized blind packets with provider labels hidden and a separate private coordinator mapping.
+
+The reviewed fixed-scope score aggregates per-challenge means; the implementation uses 10,000 seeded bootstrap resamples of challenges for a descriptive 95% interval. It is not a population-wide guarantee. Three repeats are required for formal submissions; a single batch is explicitly an exploratory pilot. No synthetic fixture enters the ranked leaderboard. Costs must be billed/verified or marked unknown; no automatic paid calls.

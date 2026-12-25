@@ -1,0 +1,171 @@
+{
+  "catalog_checked": "2026-12-25",
+  "policy": "Candidate inventory, not claim of access or test coverage. Verify exact revision/license, rate limit, billing, API compatibility and tool budget before activation. Source URLs are official provider/model cards. Open-weight is not automatically OSI open-source.",
+  "models": [
+    {
+      "provider": "OpenAI",
+      "model": "gpt-6.3-astra",
+      "openness": "closed_weights",
+      "source": "https://developers.openai.com/api/docs/models",
+      "status": "unavailable_in_pilot"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "openness": "closed_weights",
+      "source": "https://developers.openai.com/api/docs/models",
+      "status": "pilot_pending_review"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-6.1-terra",
+      "openness": "closed_weights",
+      "source": "https://developers.openai.com/api/docs/models",
+      "status": "queued"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-6-luna",
+      "openness": "closed_weights",
+      "source": "https://developers.openai.com/api/docs/models",
+      "status": "pilot_pending_review"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Fable 5.2",
+      "openness": "closed_weights",
+      "source": "https://platform.claude.com/docs/en/models/overview",
+      "status": "queued"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "openness": "closed_weights",
+      "source": "https://platform.claude.com/docs/en/models/overview",
+      "status": "queued"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Sonnet 5.6",
+      "openness": "closed_weights",
+      "source": "https://platform.claude.com/docs/en/models/overview",
+      "status": "queued"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Haiku 5.5",
+      "openness": "closed_weights",
+      "source": "https://platform.claude.com/docs/en/models/overview",
+      "status": "queued"
+    },
+    {
+      "provider": "Google",
+      "model": "gemini-4-carbon",
+      "openness": "closed_weights",
+      "source": "https://aistudio.google.com/docs/models",
+      "status": "queued"
+    },
+    {
+      "provider": "Google",
+      "model": "gemini-4-neon",
+      "openness": "closed_weights",
+      "source": "https://aistudio.google.com/docs/models",
+      "status": "queued"
+    },
+    {
+      "provider": "xAI",
+      "model": "grok-4.7",
+      "openness": "closed_weights",
+      "source": "https://docs.grok.com/developers/models",
+      "status": "queued"
+    },
+    {
+      "provider": "DeepSeek",
+      "model": "deepseek-flash",
+      "revision": "DeepSeek-V4.1-Flash-1214",
+      "openness": "verify_release_license",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "status": "queued"
+    },
+    {
+      "provider": "DeepSeek",
+      "model": "deepseek-v4-pro",
+      "revision": "DeepSeek-V4-Pro-0813",
+      "openness": "verify_release_license",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "status": "queued"
+    },
+    {
+      "provider": "Moonshot",
+      "model": "Kimi K3.1 Pro",
+      "openness": "verify_release_license",
+      "source": "https://platform.kimi.ai/docs/get-your-api-key",
+      "status": "queued"
+    },
+    {
+      "provider": "Moonshot",
+      "model": "Kimi K3.2 Flash",
+      "openness": "verify_release_license",
+      "source": "https://platform.kimi.ai/docs/get-your-api-key",
+      "status": "queued"
+    },
+    {
+      "provider": "Qwen",
+      "model": "Qwen/Qwen4-35B-A3B",
+      "openness": "open_weights",
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "status": "queued"
+    },
+    {
+      "provider": "Qwen",
+      "model": "Qwen/Qwen3.6-27B",
+      "openness": "open_weights",
+      "source": "https://huggingface.co/Qwen/Qwen3.6-27B",
+      "status": "queued"
+    },
+    {
+      "provider": "Mistral",
+      "model": "mistral-5-nano",
+      "openness": "open_weights",
+      "source": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "status": "queued"
+    },
+    {
+      "provider": "Mistral",
+      "model": "mistral-5-flash",
+      "openness": "open_weights",
+      "source": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "status": "queued"
+    },
+    {
+      "provider": "Qwen",
+      "model": "Qwen/Qwen3-0.6B-GGUF",
+      "openness": "open_weights",
+      "source": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF",
+      "status": "unavailable_in_pilot"
+    }
+  ],
+  "harnesses": [
+    "Direct API",
+    "Codex CLI",
+    "Claude Code",
+    "Gemini CLI",
+    "Kimi Code",
+    "OpenCode",
+    "Cline",
+    "OpenClaw",
+    "Hermes Agent",
+    "Agentix",
+    "Ollama",
+    "LM Studio",
+    "vLLM",
+    "llama.cpp",
+    "MLX",
+    "MCP tool adapters"
+  ],
+  "schedule_policy": {
+    "scheduled_inference_enabled": false,
+    "default_budget_usd": 0,
+    "paid_or_unverified_remote_calls_require_owner_approval": true
+  }
+}
