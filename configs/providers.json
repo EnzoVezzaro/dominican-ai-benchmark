@@ -1,0 +1,13 @@
+{
+  "OpenAI":{"adapter":"openai_responses","endpoint":"https://api.openai.com/v1/responses","key_env":"OPENAI_API_KEY","catalog":"https://api.openai.com/v1/models","catalog_format":"openai","source":"https://developers.openai.com/api/docs/models"},
+  "Anthropic":{"adapter":"anthropic","endpoint":"https://api.anthropic.com/v1/messages","key_env":"ANTHROPIC_API_KEY","catalog":"https://api.anthropic.com/v1/models","catalog_format":"anthropic","source":"https://platform.claude.com/docs/en/models/overview"},
+  "Google":{"adapter":"gemini","endpoint":"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent","key_env":"GEMINI_API_KEY","catalog":"https://generativelanguage.googleapis.com/v1beta/models","catalog_format":"gemini","source":"https://aistudio.google.com/docs/models"},
+  "xAI":{"adapter":"openai","endpoint":"https://api.x.ai/v1/chat/completions","key_env":"XAI_API_KEY","catalog":"https://api.x.ai/v1/models","catalog_format":"openai","source":"https://docs.grok.com/developers/models"},
+  "DeepSeek":{"adapter":"openai","endpoint":"https://api.deepseek.com/chat/completions","key_env":"DEEPSEEK_API_KEY","catalog":"https://api.deepseek.com/models","catalog_format":"openai","source":"https://api-docs.deepseek.com/quick_start/pricing/"},
+  "Moonshot":{"adapter":"openai","endpoint":"https://api.moonshot.ai/v1/chat/completions","key_env":"MOONSHOT_API_KEY","catalog":"https://api.moonshot.ai/v1/models","catalog_format":"openai","source":"https://platform.kimi.ai/docs/get-your-api-key"},
+  "Mistral":{"adapter":"openai","endpoint":"https://api.mistral.ai/v1/chat/completions","key_env":"MISTRAL_API_KEY","catalog":"https://api.mistral.ai/v1/models","catalog_format":"openai","source":"https://docs.mistral.ai/"},
+  "Groq":{"adapter":"openai","endpoint":"https://api.groq.com/openai/v1/chat/completions","key_env":"GROQ_API_KEY","catalog":"https://api.groq.com/openai/v1/models","catalog_format":"openai","source":"https://console.groq.com/docs/models"},
+  "OpenRouter":{"adapter":"openai","endpoint":"https://openrouter.ai/api/v1/chat/completions","key_env":"OPENROUTER_API_KEY","catalog":"https://openrouter.ai/api/v1/models","catalog_format":"openai","source":"https://openrouter.ai/docs"},
+  "Ollama":{"adapter":"openai","endpoint":"http://127.0.0.1:11434/v1/chat/completions","catalog":"http://127.0.0.1:11434/v1/models","catalog_format":"openai","source":"https://docs.ollama.com/api/openai-compatibility"},
+  "LM Studio":{"adapter":"openai","endpoint":"http://127.0.0.1:1234/v1/chat/completions","catalog":"http://127.0.0.1:1234/v1/models","catalog_format":"openai","source":"https://lmstudio.ai/docs/developer/openai-compat"}
+}
