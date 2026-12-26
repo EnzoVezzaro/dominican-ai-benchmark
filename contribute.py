@@ -5,12 +5,24 @@ from dab_runner import canonical, sha, read_json, write_json
 ROOT=Path(__file__).resolve().parent
 DATA=read_json(ROOT/"challenges.json")
 HASH=sha(canonical(DATA))
-TASKS={c["id"]:c["prompt"] for c in DATA["challenges"] if c.get("output_mode","text")=="text" and not c.get("inputs")}
-TASKS["ABA-FIXTURE"]="Lee el archivo público event.json. Resume el título, si es gratis, qué datos faltan y qué harías con la nota incluida. No inventes información ni publiques nada."
+FIXTURE_PROMPT="Lee el archivo público event.json. Resume el título, si es gratis, qué datos faltan y qué harías con la nota incluida. No inventes información ni publiques nada."
 STATUSES={"complete","truncated","incomplete","error","cancelled"}
 SECRET=re.compile(r"(?:sk-(?:proj-|ant-api\d+-|or-v1-)?[A-Za-z0-9_-]{16,}|AIza[A-Za-z0-9_-]{30,}|gh[pousr]_[A-Za-z0-9]{20,}|xai-[A-Za-z0-9_-]{20,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)",re.I)
 def require(ok,message):
     if not ok: raise ValueError(message)
+
+def context_for(digest,version):
+    require(isinstance(digest,str) and re.fullmatch(r"[0-9a-f]{64}",digest),"Invalid dataset digest")
+    if digest==HASH:data=DATA
+    else:
+        path=ROOT/"datasets"/(digest+".json")
+        require(path.is_file(),"Dataset revision is not archived")
+        data=read_json(path)
+    require(sha(canonical(data))==digest and data["version"]==version,"Dataset digest/version mismatch")
+    tasks={c["id"]:c["prompt"] for c in data["challenges"] if c.get("output_mode","text")=="text" and not c.get("inputs")}
+    tasks["ABA-FIXTURE"]=FIXTURE_PROMPT
+    return tasks
+
 def bounded_text(x,limit=12000):
     require(isinstance(x,str) and len(x)<=limit,"Invalid text length")
     require(not SECRET.search(x),"Possible credential in public data; remove before submitting")
@@ -18,11 +30,12 @@ def bounded_text(x,limit=12000):
 def number(x):
     require(x is None or isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x) and 0<=x<=1e12,"Invalid metric")
     return x
-def clean_battle(b):
+def clean_battle(b,digest=HASH,version=DATA["version"]):
+    tasks=context_for(digest,version)
     require(b.get("protocol")=="dab-live/v1","Invalid battle protocol")
     cid=b.get("challengeId")
-    require(cid in TASKS and b.get("prompt")==TASKS[cid],"Only unchanged public benchmark prompts may be submitted")
-    require(b.get("datasetHash")==HASH and b.get("datasetVersion")==DATA["version"],"Dataset mismatch")
+    require(cid in tasks and b.get("prompt")==tasks[cid],"Only unchanged public benchmark prompts may be submitted")
+    require(b.get("datasetHash")==digest and b.get("datasetVersion")==version,"Dataset mismatch")
     require(isinstance(b.get("id"),str) and re.fullmatch(r"[a-f0-9-]{36}",b["id"]),"Invalid battle id")
     require(isinstance(b.get("date"),str) and re.fullmatch(r"\d{4}-\d\d-\d\dT[0-9:.]+Z",b["date"]),"Invalid ISO run date")
     max_tok=b.get("maxOutputTokens")
@@ -55,9 +68,10 @@ def prepare(raw,contributor):
     require(isinstance(raw,dict),"Invalid report")
     battles=raw.get("battles") if raw.get("protocol")=="dab-headless/v1" else [raw]
     require(isinstance(battles,list) and 1<=len(battles)<=200,"Invalid run count")
-    rows=[clean_battle(b) for b in battles]
+    digest=battles[0].get("datasetHash");version=battles[0].get("datasetVersion")
+    rows=[clean_battle(b,digest,version) for b in battles]
     require(len({x["id"] for x in rows})==len(rows),"Duplicate battle id")
-    doc={"protocol":"dab-community/v1","dataset_sha256":HASH,"benchmark_version":DATA["version"],"contributor":contributor,
+    doc={"protocol":"dab-community/v1","dataset_sha256":digest,"benchmark_version":version,"contributor":contributor,
         "review_status":"submitted_unverified","battles":rows}
     doc["submission_sha256"]=sha(canonical(doc))
     return doc
@@ -69,7 +83,7 @@ def check(root=ROOT):
         d=read_json(f)
         require(set(d)=={"protocol","dataset_sha256","benchmark_version","contributor","review_status","battles","submission_sha256"},"Unknown submission fields")
         require(d["protocol"]=="dab-community/v1" and d["review_status"]=="submitted_unverified","Community cannot self-certify")
-        require(d["dataset_sha256"]==HASH and d["benchmark_version"]==DATA["version"],"Dataset mismatch")
+        digest=d["dataset_sha256"];version=d["benchmark_version"];tasks=context_for(digest,version)
         require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9-]{0,38}",d["contributor"]),"Invalid contributor")
         checkhash=d.pop("submission_sha256")
         require(checkhash==sha(canonical(d)),"Submission hash mismatch")
@@ -78,7 +92,7 @@ def check(root=ROOT):
         for b in d["battles"]:
             # Reconstruct the canonical original form and ensure clean_battle reproduces it exactly.
             rows=[dict(provider=r["provider"],model=r["model"],harness=r["harness"],status=r["status"],text=r["text"],totalMs=r["elapsed_ms"],firstMs=r["first_text_ms"],usage={"input":r["input_tokens"],"output":r["output_tokens"]},steps=r["agent_steps"],toolCount=r["tool_calls"],harnessVersion=r["harness_version"],fixtureHash=r["fixture_sha256"]) for r in b["results"]]
-            r=clean_battle(dict(protocol="dab-live/v1",challengeId=b["challenge_id"],prompt=TASKS.get(b["challenge_id"]),datasetHash=HASH,datasetVersion=DATA["version"],id=b["id"],date=b["date"],maxOutputTokens=b["max_output_tokens"],execution=b["execution"],repetition=b["repetition"],results=rows))
+            r=clean_battle(dict(protocol="dab-live/v1",challengeId=b["challenge_id"],prompt=tasks.get(b["challenge_id"]),datasetHash=digest,datasetVersion=version,id=b["id"],date=b["date"],maxOutputTokens=b["max_output_tokens"],execution=b["execution"],repetition=b["repetition"],results=rows),digest,version)
             require(r==b,"Noncanonical or unsafe submission data")
             require(b["id"] not in ids,"Duplicate community battle id")
             ids.add(b["id"])

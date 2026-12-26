@@ -2,7 +2,8 @@
 // Headless arena. Same transport as the web view; no browser or running UI.
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
-import {randomUUID,createHash} from 'node:crypto';
+import {randomUUID} from 'node:crypto';
+import {platform,arch,totalmem,cpus} from 'node:os';
 import {createRequire} from 'node:module';
 import {providers,streamBattle} from './site/arena/transport.mjs';
 const require=createRequire(import.meta.url),{runAgent}=require('./harnesses/aba/harness.cjs');
@@ -39,7 +40,7 @@ async function battleOne(c,prompt,signal,notice){
  return {text:r.output,status:r.status,steps:r.steps,toolCount:r.toolCount,usage:r.usage,totalMs:r.timeMs,firstMs,cost:0,trace,harnessVersion:r.version,fixtureHash:r.fixture_sha256};
  }catch{return {text,status:signal.aborted?'cancelled':'error',totalMs:performance.now()-t,firstMs,cost:0,trace,usage:{input:null,output:null}};}
 }
-const doc={protocol:'dab-headless/v1',startedAt:start,datasetVersion:data.version,datasetHash:dashboard.dataset_sha256,execution:opts.parallel?'parallel':'sequential',repetitions:opts.reps,maxOutputTokens:opts.max,contenders:opts.contenders.map(safe),battles:results};
+const doc={protocol:'dab-headless/v1',startedAt:start,environment:{os:platform(),arch:arch(),runtime:process.version,logicalCpus:cpus().length,memoryBytes:totalmem()},datasetVersion:data.version,datasetHash:dashboard.dataset_sha256,execution:opts.parallel?'parallel':'sequential',repetitions:opts.reps,maxOutputTokens:opts.max,contenders:opts.contenders.map(safe),battles:results};
 function save(){mkdirSync(dirname(output),{recursive:true});writeFileSync(output,JSON.stringify(doc,null,2)+'\n');}
 for(const task of tasks)for(let repetition=1;repetition<=opts.reps;repetition++){
  const battle={protocol:'dab-live/v1',id:randomUUID(),date:new Date().toISOString(),challengeId:task.id,datasetVersion:data.version,datasetHash:dashboard.dataset_sha256,prompt:task.prompt,maxOutputTokens:opts.max,repetition,execution:doc.execution,blind:true,revealed:false,vote:null,source:'headless-run',score_status:'unreviewed',results:[]};
