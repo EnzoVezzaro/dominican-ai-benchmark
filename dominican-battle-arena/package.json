@@ -1,0 +1,42 @@
+{
+  "name": "dominican-ai-battle-arena",
+  "version": "0.3.6",
+  "description": "Dominican AI Battle Arena — side-by-side model benchmarks on Dominican AI Benchmark challenges. Personalizada para retos y comparaciones de modelos del benchmark dominicano.",
+  "license": "MIT",
+  "main": "src/index.cjs",
+  "bin": {
+    "dab-arena": "./src/index.cjs"
+  },
+  "files": [
+    "src",
+    "ui/dist",
+    "ui/package.json",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node src/index.cjs",
+    "ui": "node src/index.cjs",
+    "build:ui": "npm --prefix ui install && npm --prefix ui run build",
+    "dev:ui": "npm --prefix ui run dev"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "keywords": [
+    "dominican",
+    "benchmark",
+    "battle-arena",
+    "ai",
+    "llm",
+    "evaluation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EnzoVezzaro/dominican-ai-benchmark.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EnzoVezzaro/dominican-ai-benchmark/issues"
+  },
+  "homepage": "https://github.com/EnzoVezzaro/dominican-ai-benchmark#readme"
+}
