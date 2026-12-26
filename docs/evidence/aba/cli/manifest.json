@@ -1,0 +1,48 @@
+{
+  "protocol": "dab-run/v1",
+  "benchmark_version": "0.3.0",
+  "dataset_sha256": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+  "config": {
+    "name": "llama32-aba-readonly-local",
+    "provider": "Ollama",
+    "model": "llama3.2:3b",
+    "harness": "ABA DAB Readonly",
+    "harness_version": "aba-dab-readonly/1",
+    "track": "controlled_harness",
+    "adapter": "command",
+    "capabilities": [
+      "text"
+    ],
+    "input_capabilities": [
+      "text"
+    ],
+    "system_prompt_reference": "harnesses/aba/harness.cjs@aba-dab-readonly/1",
+    "network_access": true,
+    "tools": [
+      "list_files:public fixture",
+      "read_file:public fixture"
+    ],
+    "settings": {
+      "max_tokens": 512,
+      "temperature": 0
+    },
+    "timeout_seconds": 135
+  },
+  "config_sha256": "c94b9fb69a6e7c2a5fdf902d91ef419b089a6397d28da23bea82f50c082e284b",
+  "started_utc": "2026-12-26T00:14:40.691457+00:00",
+  "repetitions": 1,
+  "ids": [
+    "DAB-049"
+  ],
+  "seed": 42,
+  "records": [
+    {
+      "challenge_id": "DAB-049",
+      "repetition": 1,
+      "status": "completed",
+      "record_path": "DAB-049/r01/result.json",
+      "record_sha256": "803fcd4b27c178969c7d424e1985ef215c2f478b750a8e636b255b7ad880d556"
+    }
+  ],
+  "finished_utc": "2026-12-26T00:14:51.131431+00:00"
+}
