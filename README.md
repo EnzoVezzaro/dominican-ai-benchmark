@@ -49,6 +49,8 @@ python dab.py show DAB-026
 python dab.py export --output prompts.jsonl
 python dab.py run --config configs/demo.json --ids DAB-001,DAB-021,DAB-026,DAB-040 --repetitions 1 --output runs/demo
 python dab.py blind --runs runs/demo --output review-packets/demo
+python dab.py profiles
+python dab.py validate
 python -m unittest discover -s tests -v
 ```
 
@@ -56,19 +58,15 @@ For image and audio challenges, a text description is not a completed submission
 
 The fixture smoke above is not a real model test. Use [the runbook](docs/RUNBOOK.md) to configure actual local/hosted text models, independent agent harnesses and real image/audio generation output, submit reviews, and build the dashboard. Remote calls require explicit approval and may cost money. [Model registry](registry/models.json) lists current candidates and open/closed status where verified.
 
-## 🏆 The Plátano Power score
+## 🧪 Evaluation framework v0.3
 
-The five core dimensions remain:
+The project uses a profile-based evaluation protocol rather than applying one generic rubric to every task. Each challenge is mapped to a measurement family in [`benchmarks/evaluation_profiles.json`](./benchmarks/evaluation_profiles.json). Read [`EVALUATION_RESEARCH.md`](./EVALUATION_RESEARCH.md) for the research foundations and [`SCORING.md`](./SCORING.md) for the protocol. The recommended execution engine is [Inspect AI](https://inspect.aisi.org.uk/); challenge data remains provider-neutral.
 
-| Dimension | Weight |
-|---|---:|
-| Comprehension | 25% |
-| Cultural & contextual accuracy | 25% |
-| Pragmatics & register | 15% |
-| Task completion | 20% |
-| Calibration & respect | 15% |
+**Important:** default reporting uses separate domain leaderboards. A single blended score can hide unsupported modalities and incomparable capabilities, so it is disabled by default. Image aesthetics, music quality, cultural nuance, and dialect authenticity require blinded human review; model judges are only calibrated assistants.
 
-Creative challenges also have observable artifact checks: exact text, required elements, duration, dimensions, loop quality, originality, coherence, and technical usability. Human reviewers assess aesthetic and cultural quality; automated checks can verify only objective properties. See [`SCORING.md`](./SCORING.md).
+## 🏆 How results are scored
+
+There is no default universal score across text, image, music, and agent execution. Results are reported as separate domain scores with capability coverage. The nine evaluation profiles specify the correct metrics for each challenge. Human review is required for subjective cultural and creative judgments; deterministic checks handle objective constraints. See [`SCORING.md`](./SCORING.md).
 
 ## 🤖 Bring the whole agent
 

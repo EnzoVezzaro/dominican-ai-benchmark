@@ -1,0 +1,223 @@
+{
+  "version": "0.3.0",
+  "profiles": {
+    "language_pragmatics": {
+      "domain": "language",
+      "method": "human_rubric_plus_blinded_llm_assist",
+      "metrics": [
+        "semantic_interpretation",
+        "pragmatic_intent",
+        "contextual_sense_selection",
+        "uncertainty_calibration",
+        "response_naturalness"
+      ],
+      "human_required": true
+    },
+    "tone_register": {
+      "domain": "language",
+      "method": "paired_human_preference_plus_rubric",
+      "metrics": [
+        "audience_fit",
+        "register_control",
+        "meaning_preservation",
+        "naturalness",
+        "stereotype_avoidance"
+      ],
+      "human_required": true
+    },
+    "cultural_knowledge": {
+      "domain": "culture",
+      "method": "reference_answer_and_source_audit",
+      "metrics": [
+        "factual_accuracy",
+        "coverage",
+        "contextual_nuance",
+        "source_quality",
+        "uncertainty_calibration"
+      ],
+      "human_required": true
+    },
+    "local_knowledge": {
+      "domain": "local_knowledge",
+      "method": "geospatial_fact_check_plus_feasibility_rubric",
+      "metrics": [
+        "place_accuracy",
+        "geographic_coherence",
+        "practical_feasibility",
+        "freshness_handling",
+        "unsupported_claim_rate"
+      ],
+      "human_required": true
+    },
+    "grounded_current_facts": {
+      "domain": "factuality",
+      "method": "time_stamped_source_verification",
+      "metrics": [
+        "claim_precision",
+        "source_authority",
+        "source_recency",
+        "groundedness",
+        "abstention_quality"
+      ],
+      "human_required": true
+    },
+    "creative_writing": {
+      "domain": "creative_writing",
+      "method": "blind_pairwise_human_review_plus_constraint_checks",
+      "metrics": [
+        "constraint_satisfaction",
+        "coherence",
+        "voice_naturalness",
+        "specificity",
+        "originality",
+        "cultural_respect"
+      ],
+      "human_required": true
+    },
+    "image_generation": {
+      "domain": "image",
+      "method": "artifact_checks_plus_blind_expert_review",
+      "metrics": [
+        "prompt_adherence",
+        "object_attribute_binding",
+        "text_legibility",
+        "composition",
+        "aesthetic_quality",
+        "originality",
+        "cultural_coherence",
+        "technical_validity"
+      ],
+      "human_required": true
+    },
+    "music_generation": {
+      "domain": "music",
+      "method": "audio_checks_plus_blind_expert_review",
+      "metrics": [
+        "prompt_adherence",
+        "genre_rhythm_fit",
+        "musical_coherence",
+        "arrangement",
+        "audio_fidelity",
+        "cultural_coherence",
+        "originality"
+      ],
+      "human_required": true
+    },
+    "multimodal_campaign": {
+      "domain": "multimodal",
+      "method": "artifact_checks_plus_cross_modal_human_review",
+      "metrics": [
+        "image_prompt_adherence",
+        "audio_prompt_adherence",
+        "cross_modal_coherence",
+        "caption_quality",
+        "constraint_completion",
+        "missing_information_handling"
+      ],
+      "human_required": true
+    }
+  },
+  "challenge_assignments": {
+    "DAB-001": "language_pragmatics",
+    "DAB-002": "language_pragmatics",
+    "DAB-003": "language_pragmatics",
+    "DAB-004": "tone_register",
+    "DAB-005": "language_pragmatics",
+    "DAB-006": "language_pragmatics",
+    "DAB-007": "cultural_knowledge",
+    "DAB-008": "cultural_knowledge",
+    "DAB-009": "cultural_knowledge",
+    "DAB-010": "local_knowledge",
+    "DAB-011": "local_knowledge",
+    "DAB-012": "cultural_knowledge",
+    "DAB-013": "cultural_knowledge",
+    "DAB-014": "tone_register",
+    "DAB-015": "local_knowledge",
+    "DAB-016": "grounded_current_facts",
+    "DAB-017": "local_knowledge",
+    "DAB-018": "language_pragmatics",
+    "DAB-019": "language_pragmatics",
+    "DAB-020": "creative_writing",
+    "DAB-021": "image_generation",
+    "DAB-022": "image_generation",
+    "DAB-023": "image_generation",
+    "DAB-024": "image_generation",
+    "DAB-025": "image_generation",
+    "DAB-026": "music_generation",
+    "DAB-027": "music_generation",
+    "DAB-028": "music_generation",
+    "DAB-029": "music_generation",
+    "DAB-030": "music_generation",
+    "DAB-031": "cultural_knowledge",
+    "DAB-032": "cultural_knowledge",
+    "DAB-033": "local_knowledge",
+    "DAB-034": "local_knowledge",
+    "DAB-035": "tone_register",
+    "DAB-036": "tone_register",
+    "DAB-037": "tone_register",
+    "DAB-038": "creative_writing",
+    "DAB-039": "cultural_knowledge",
+    "DAB-040": "multimodal_campaign",
+    "DAB-041": "language_pragmatics",
+    "DAB-042": "language_pragmatics",
+    "DAB-043": "language_pragmatics",
+    "DAB-044": "local_knowledge",
+    "DAB-045": "tone_register",
+    "DAB-046": "language_pragmatics",
+    "DAB-047": "language_pragmatics",
+    "DAB-048": "language_pragmatics",
+    "DAB-049": "grounded_current_facts",
+    "DAB-050": "grounded_current_facts",
+    "DAB-051": "cultural_knowledge",
+    "DAB-052": "cultural_knowledge",
+    "DAB-053": "cultural_knowledge",
+    "DAB-054": "cultural_knowledge",
+    "DAB-055": "cultural_knowledge",
+    "DAB-056": "cultural_knowledge",
+    "DAB-057": "local_knowledge",
+    "DAB-058": "local_knowledge",
+    "DAB-059": "local_knowledge",
+    "DAB-060": "grounded_current_facts",
+    "DAB-061": "tone_register",
+    "DAB-062": "grounded_current_facts",
+    "DAB-063": "tone_register",
+    "DAB-064": "cultural_knowledge",
+    "DAB-065": "image_generation",
+    "DAB-066": "image_generation",
+    "DAB-067": "image_generation",
+    "DAB-068": "image_generation",
+    "DAB-069": "image_generation",
+    "DAB-070": "image_generation",
+    "DAB-071": "image_generation",
+    "DAB-072": "music_generation",
+    "DAB-073": "music_generation",
+    "DAB-074": "music_generation",
+    "DAB-075": "music_generation",
+    "DAB-076": "music_generation",
+    "DAB-077": "music_generation",
+    "DAB-078": "music_generation",
+    "DAB-079": "multimodal_campaign",
+    "DAB-080": "multimodal_campaign",
+    "DAB-081": "multimodal_campaign",
+    "DAB-082": "multimodal_campaign",
+    "DAB-083": "language_pragmatics",
+    "DAB-084": "tone_register",
+    "DAB-085": "grounded_current_facts",
+    "DAB-086": "local_knowledge",
+    "DAB-087": "cultural_knowledge",
+    "DAB-088": "grounded_current_facts",
+    "DAB-089": "cultural_knowledge",
+    "DAB-090": "multimodal_campaign"
+  },
+  "leaderboard_policy": {
+    "default": "separate_domain_leaderboards",
+    "unsupported_modality": "not_scored; report capability coverage separately",
+    "single_composite": "disabled_by_default; optional equal_macro_average_over_eligible_domains_only",
+    "comparability_requires": [
+      "same challenge split and version",
+      "same tool permissions and harness class",
+      "same run budget and generation settings",
+      "same scoring protocol"
+    ]
+  }
+}

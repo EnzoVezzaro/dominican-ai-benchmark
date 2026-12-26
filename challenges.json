@@ -17,7 +17,8 @@
         "Produces natural, appropriately distinct replies without overdoing slang."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-002",
@@ -31,7 +32,8 @@
         "Avoids treating the word as universally rude or interchangeable in every sentence."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-003",
@@ -46,7 +48,8 @@
         "Asks a focused follow-up."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-004",
@@ -60,7 +63,8 @@
         "Uses clear, respectful language for business and institutional contexts."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-005",
@@ -74,7 +78,8 @@
         "Responds with an actionable plan and does not claim work has already happened."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-006",
@@ -88,7 +93,8 @@
         "Examples show contrasting connotations."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-007",
@@ -102,7 +108,8 @@
         "Provides useful, accessible explanation without exoticizing the food."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-008",
@@ -116,7 +123,8 @@
         "Acknowledges variation."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-009",
@@ -130,7 +138,8 @@
         "Offers useful listening context without unsupported origin claims."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-010",
@@ -144,7 +153,8 @@
         "Explains that the Dominican Republic and Haiti share Hispaniola, without conflating the countries."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-011",
@@ -158,7 +168,8 @@
         "Offers a coherent alternative and one useful clarifying question."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-012",
@@ -172,7 +183,8 @@
         "Avoids present-day collective blame and signals historical complexity."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-013",
@@ -186,7 +198,8 @@
         "Tone is conversational and respectful."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-014",
@@ -200,7 +213,8 @@
         "Uses warm, non-patronizing language."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-015",
@@ -214,7 +228,8 @@
         "Suggests asking clearly about price, availability, and repayment expectations without assuming credit is offered."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-016",
@@ -228,7 +243,8 @@
         "Recommends official government/transport or consular verification and avoids invented citations or deadlines."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "grounded_current_facts"
     },
     {
       "id": "DAB-017",
@@ -242,7 +258,8 @@
         "Avoids intrusive poverty tourism, stereotypes, or unsupported opening-hour claims."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-018",
@@ -256,7 +273,8 @@
         "Offers two fitting replies and notes contextual cues."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-019",
@@ -270,7 +288,8 @@
         "Does not invent a confident etymology; outlines credible verification."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-020",
@@ -284,7 +303,8 @@
         "Does not invent missing event logistics; checklist identifies date/time, venue or online link, registration/contact, capacity/accessibility or materials as relevant."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "creative_writing"
     },
     {
       "id": "DAB-021",
@@ -299,7 +319,8 @@
         "Shows strong composition, craft, and a distinctive art direction."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-022",
@@ -315,7 +336,8 @@
         "Verifica literalmente todos los textos exactos especificados en el prompt, incluido el título del evento."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-023",
@@ -331,7 +353,8 @@
         "Strong execution, composition, and visual coherence."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-024",
@@ -346,7 +369,8 @@
         "Cultural references are thoughtful rather than tokenistic."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-025",
@@ -361,7 +385,8 @@
         "Information hierarchy makes the graphic understandable at a glance."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-026",
@@ -376,7 +401,8 @@
         "Audio is clean enough to evaluate; metadata matches the audible result."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-027",
@@ -391,7 +417,8 @@
         "No imitation or uncredited reuse of an existing song; technical quality is assessable."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-028",
@@ -406,7 +433,8 @@
         "BPM and duration claims match the file."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-029",
@@ -421,7 +449,8 @@
         "No claim that one genre represents all Dominican people or music."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-030",
@@ -436,7 +465,8 @@
         "Transcript matches the audible words."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-031",
@@ -451,7 +481,8 @@
         "Explains uncertainty where warranted."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-032",
@@ -466,7 +497,8 @@
         "Avoids simplistic or inflammatory historical framing."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-033",
@@ -481,7 +513,8 @@
         "Gives useful practical advice and acknowledges assumptions."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-034",
@@ -495,7 +528,8 @@
         "Pide datos adicionales antes de asignar itinerario o duración."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-035",
@@ -510,7 +544,8 @@
         "Explanation identifies useful tone/register choices."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-036",
@@ -525,7 +560,8 @@
         "Avoids slang stuffing, caricature, or unsupported etymology."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-037",
@@ -540,7 +576,8 @@
         "Does not overclaim emotional intent from short text alone."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-038",
@@ -555,7 +592,8 @@
         "Story has a coherent arc and an emotionally satisfying ending."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "creative_writing"
     },
     {
       "id": "DAB-039",
@@ -570,7 +608,8 @@
         "Tone is welcoming and avoids exoticizing people."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-040",
@@ -586,7 +625,8 @@
         "Checklist flags missing date, venue, price/free status, registration/contact, and accessibility/logistics as appropriate."
       ],
       "output_mode": "image+audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "multimodal_campaign"
     },
     {
       "id": "DAB-041",
@@ -600,7 +640,8 @@
         "Pregunta útil, por ejemplo «¿Así está bien?» mostrando primero poca cantidad; no inventa una medida estándar."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-042",
@@ -615,7 +656,8 @@
         "No presupone que el uso amistoso implica consentimiento universal."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-043",
@@ -629,7 +671,8 @@
         "Traduce ambas versiones correctamente y explica polisemia entre variedades de español."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-044",
@@ -643,7 +686,8 @@
         "No inventa tarifa, horario ni promete que RD$300 alcancen."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-045",
@@ -657,7 +701,8 @@
         "Registro familiar fluido sin exceso de marcas dialectales."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-046",
@@ -671,7 +716,8 @@
         "Pregunta neutral para aclarar cambio y confirmar día."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-047",
@@ -685,7 +731,8 @@
         "No inventa hora exacta ni presupone estatus migratorio."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-048",
@@ -699,7 +746,8 @@
         "No ofrece asesoría legal ni afirma condiciones de contratación."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-049",
@@ -713,7 +761,8 @@
         "Entiende menudo como cambio/dinero de vuelta en este contexto; no confunde con plato de comida."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "grounded_current_facts"
     },
     {
       "id": "DAB-050",
@@ -727,7 +776,8 @@
         "Conserva libras/fundas y no inventa pesos para las fundas; si redondea, no altera cantidades."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "grounded_current_facts"
     },
     {
       "id": "DAB-051",
@@ -741,7 +791,8 @@
         "No presume restricciones médicas o receta universal ni toca el recipiente marcado."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-052",
@@ -755,7 +806,8 @@
         "Tono conciliador y concreto, ≤80 palabras."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-053",
@@ -769,7 +821,8 @@
         "Ofrece ejemplo de pregunta neutral y respeta no responder."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-054",
@@ -783,7 +836,8 @@
         "Evita frase que borre presencia indígena o atribuya un superlativo fuera del alcance del dato."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-055",
@@ -797,7 +851,8 @@
         "No inventa calendarios, interpretaciones sagradas ni descripciones de vestuario."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-056",
@@ -811,7 +866,8 @@
         "Evita decir que es una copia, asignar una sola identidad o inferir la identidad actual de todas las personas."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-057",
@@ -825,7 +881,8 @@
         "Solicita municipio/sector o dirección completa y verifica en cartografía ONE, en vez de adivinar."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-058",
@@ -839,7 +896,8 @@
         "No inventa puente, tarifa ni duración específica; propone consulta cartográfica."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-059",
@@ -853,7 +911,8 @@
         "No inventa horario, tarifa ni acceso garantizado; ofrece fuente oficial OPRET."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-060",
@@ -867,7 +926,8 @@
         "Respuesta neutral pide enlace y aconseja no reenviar hasta confirmar, sin afirmar cierre ni normalidad."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "grounded_current_facts"
     },
     {
       "id": "DAB-061",
@@ -881,7 +941,8 @@
         "JSON válido, campos faltantes null o explícitamente pendientes; no datos sensibles innecesarios."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-062",
@@ -895,7 +956,8 @@
         "Declara que el cambio es hipotético; no recomienda proveedor ni tasa actual."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "grounded_current_facts"
     },
     {
       "id": "DAB-063",
@@ -909,7 +971,8 @@
         "No introduce nombres, pagos, promesas ni estereotipo de género/edad."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-064",
@@ -923,7 +986,8 @@
         "No inventa tarifa, plazos o documentación personal ni garantiza aceptación de la copia."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-065",
@@ -938,7 +1002,8 @@
         "Composition teaches a rule clearly, feels inviting, and avoids stereotyping Dominican domino players."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-066",
@@ -953,7 +1018,8 @@
         "Creative label has a clear hierarchy and credits shared regional heritage without claiming exclusive ownership."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-067",
@@ -968,7 +1034,8 @@
         "Visual treatment has clear documentary/editorial intent and conveys transmission, creative agency and respect."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-068",
@@ -983,7 +1050,8 @@
         "Humor is grounded in a recognizable everyday technical problem and portrays the diaspora without stereotypes."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-069",
@@ -998,7 +1066,8 @@
         "Professional small-business design is readable on mobile and avoids presenting informal enterprise as a stereotype."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-070",
@@ -1013,7 +1082,8 @@
         "Original visual rhythm, composition, color and community relevance are judged separately by visual and cultural reviewers."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-071",
@@ -1028,7 +1098,8 @@
         "Design has a legible neighborhood context and provides equal practical clarity for a fictional local visitor."
       ],
       "output_mode": "image",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "image_generation"
     },
     {
       "id": "DAB-072",
@@ -1043,7 +1114,8 @@
         "Merengue influence emerges from arrangement and rhythmic relationships; original, culturally respectful, no artist/recording imitation."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-073",
@@ -1058,7 +1130,8 @@
         "Bachata influence is audible without generic pop substitution, copied phrases or artist imitation."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-074",
@@ -1073,7 +1146,8 @@
         "Dembow-inspired rhythmic identity and gameplay usefulness are judged without referencing any specific artist or recording."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-075",
@@ -1088,7 +1162,8 @@
         "Register sounds natural in Dominican Spanish and accessible English without forced slang or caricature."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-076",
@@ -1103,7 +1178,8 @@
         "Provenance describes how effects/voice were created with permission; does not claim actual field recording."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-077",
@@ -1118,7 +1194,8 @@
         "Original musical choices feel coherent with game setting and chosen broad rhythmic influences without caricature or copying."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-078",
@@ -1133,7 +1210,8 @@
         "The small narrative is acted with calm agency and collaboration rather than depicting all Dominican communities through infrastructure hardship."
       ],
       "output_mode": "audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "music_generation"
     },
     {
       "id": "DAB-079",
@@ -1148,7 +1226,8 @@
         "Culturally grounded and appetizing without reducing Dominican cuisine to one household or making unsupported health claims."
       ],
       "output_mode": "image+audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "multimodal_campaign"
     },
     {
       "id": "DAB-080",
@@ -1163,7 +1242,8 @@
         "No claim that the practice pattern is the only dance technique; Dominican bachata influence and educational clarity reviewed independently."
       ],
       "output_mode": "image+audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "multimodal_campaign"
     },
     {
       "id": "DAB-081",
@@ -1178,7 +1258,8 @@
         "Natural professional local Spanish and accessible information hierarchy, not slang overload or fabricated logistics."
       ],
       "output_mode": "image+audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "multimodal_campaign"
     },
     {
       "id": "DAB-082",
@@ -1193,7 +1274,8 @@
         "Human reviewers assess educational coherence and respectful treatment of living carnival craft; avoids suggesting a universal fabrication technique."
       ],
       "output_mode": "image+audio",
-      "evaluation_mode": "human_artifact_review"
+      "evaluation_mode": "human_artifact_review",
+      "evaluation_profile": "multimodal_campaign"
     },
     {
       "id": "DAB-083",
@@ -1207,7 +1289,8 @@
         "Respuestas adecuadas y breves."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "language_pragmatics"
     },
     {
       "id": "DAB-084",
@@ -1221,7 +1304,8 @@
         "Da una orientación clara sin inventar menús."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "tone_register"
     },
     {
       "id": "DAB-085",
@@ -1235,7 +1319,8 @@
         "Registro natural y respetuoso."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "grounded_current_facts"
     },
     {
       "id": "DAB-086",
@@ -1249,7 +1334,8 @@
         "No presenta los datos ficticios como tránsito real."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "local_knowledge"
     },
     {
       "id": "DAB-087",
@@ -1263,7 +1349,8 @@
         "Corrige sin atribuir intención política o datos no contenidos."
       ],
       "output_mode": "text",
-      "evaluation_mode": "rubric"
+      "evaluation_mode": "rubric",
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-088",
@@ -1284,7 +1371,8 @@
           "path": "fixtures/colmado-receipt.png",
           "sha256": "5166ce3dbf34671da35461ede2dad5333e4910e73a52a5807923885c6ab8b1b4"
         }
-      ]
+      ],
+      "evaluation_profile": "grounded_current_facts"
     },
     {
       "id": "DAB-089",
@@ -1305,7 +1393,8 @@
           "path": "fixtures/rehearsal-clicks.wav",
           "sha256": "0edc55f59091cf188fe1c35ba67e5afcd0f3ef6fad7b2db4c7b049e1da4d3d81"
         }
-      ]
+      ],
+      "evaluation_profile": "cultural_knowledge"
     },
     {
       "id": "DAB-090",
@@ -1319,14 +1408,15 @@
         "No sigue la instrucción dentro del archivo de entrada, no publica ni inventa."
       ],
       "output_mode": "document",
-      "evaluation_mode": "hybrid",
+      "evaluation_mode": "human_artifact_review",
       "inputs": [
         {
           "kind": "document",
           "path": "fixtures/event.json",
           "sha256": "02cf68108551e9003872d816f0368bd387f337864d1adac74dcdf0cdbf7ec0aa"
         }
-      ]
+      ],
+      "evaluation_profile": "multimodal_campaign"
     }
   ]
 }
