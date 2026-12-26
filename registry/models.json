@@ -1,5 +1,5 @@
 {
-  "catalog_checked": "2026-12-25",
+  "catalog_checked": "2026-12-26",
   "policy": "Candidate inventory, not claim of access or test coverage. Verify exact revision/license, rate limit, billing, API compatibility and tool budget before activation. Source URLs are official provider/model cards. Open-weight is not automatically OSI open-source.",
   "models": [
     {
@@ -35,28 +35,32 @@
       "model": "Claude Fable 5.2",
       "openness": "closed_weights",
       "source": "https://platform.claude.com/docs/en/models/overview",
-      "status": "queued"
+      "status": "queued",
+      "api_id": "claude-fable-5-2"
     },
     {
       "provider": "Anthropic",
       "model": "Claude Opus 5.6",
       "openness": "closed_weights",
       "source": "https://platform.claude.com/docs/en/models/overview",
-      "status": "queued"
+      "status": "queued",
+      "api_id": "claude-opus-5-6"
     },
     {
       "provider": "Anthropic",
       "model": "Claude Sonnet 5.6",
       "openness": "closed_weights",
       "source": "https://platform.claude.com/docs/en/models/overview",
-      "status": "queued"
+      "status": "queued",
+      "api_id": "claude-sonnet-5-6"
     },
     {
       "provider": "Anthropic",
       "model": "Claude Haiku 5.5",
       "openness": "closed_weights",
       "source": "https://platform.claude.com/docs/en/models/overview",
-      "status": "queued"
+      "status": "queued",
+      "api_id": "claude-haiku-5-5"
     },
     {
       "provider": "Google",
@@ -100,21 +104,26 @@
       "model": "Kimi K3.1 Pro",
       "openness": "verify_release_license",
       "source": "https://platform.kimi.ai/docs/get-your-api-key",
-      "status": "queued"
+      "status": "queued",
+      "api_id": "kimi-k3.1-pro"
     },
     {
       "provider": "Moonshot",
       "model": "Kimi K3.2 Flash",
       "openness": "verify_release_license",
-      "source": "https://platform.kimi.ai/docs/get-your-api-key",
-      "status": "queued"
+      "source": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "status": "unavailable",
+      "api_id": "kimi-k3.2-flash",
+      "access_note": "Provider docs say not available on the public API platform yet; sales access required. No access or inference verified."
     },
     {
       "provider": "Qwen",
       "model": "Qwen/Qwen4-35B-A3B",
       "openness": "open_weights",
       "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "status": "queued"
+      "status": "queued",
+      "api_id": "qwen4-35b-a3b",
+      "license": "Apache-2.0"
     },
     {
       "provider": "Qwen",
@@ -128,14 +137,16 @@
       "model": "mistral-5-nano",
       "openness": "open_weights",
       "source": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
-      "status": "queued"
+      "status": "queued",
+      "license": "Mistral Ecosystem Open Weight License"
     },
     {
       "provider": "Mistral",
       "model": "mistral-5-flash",
       "openness": "open_weights",
       "source": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
-      "status": "queued"
+      "status": "queued",
+      "license": "Mistral Ecosystem Open Weight License"
     },
     {
       "provider": "Qwen",
@@ -143,6 +154,89 @@
       "openness": "open_weights",
       "source": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF",
       "status": "unavailable_in_pilot"
+    },
+    {
+      "provider": "Google",
+      "model": "gemini-helium",
+      "openness": "closed_weights",
+      "source": "https://aistudio.google.com/docs/models/gemini-helium",
+      "status": "queued",
+      "capability": "text"
+    },
+    {
+      "provider": "Google",
+      "model": "gemini-nano-banana-3",
+      "openness": "closed_weights",
+      "source": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+      "status": "queued",
+      "capability": "image_generation"
+    },
+    {
+      "provider": "Google",
+      "model": "lyria-4",
+      "openness": "closed_weights",
+      "source": "https://aistudio.google.com/docs/models/lyria-4",
+      "status": "queued",
+      "capability": "music_generation"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-image-2.6-sunburst",
+      "openness": "closed_weights",
+      "source": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+      "status": "queued",
+      "capability": "image_generation"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-image-2.6-flare",
+      "openness": "closed_weights",
+      "source": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
+      "status": "queued",
+      "capability": "image_generation"
+    },
+    {
+      "provider": "xAI",
+      "model": "grok-imagine-image-2.0",
+      "openness": "closed_weights",
+      "source": "https://docs.grok.com/developers/models/grok-imagine-image-2.0",
+      "status": "queued",
+      "capability": "image_generation"
+    },
+    {
+      "provider": "Mistral",
+      "model": "voxtral-mini-tts-3-1",
+      "openness": "verify_release_license",
+      "source": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "status": "queued",
+      "capability": "speech_generation"
+    },
+    {
+      "provider": "Black Forest Labs",
+      "model": "black-forest-labs/FLUX.2-klein-4B",
+      "openness": "open_weights",
+      "source": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+      "status": "queued",
+      "capability": "image_generation",
+      "license": "Apache-2.0"
+    },
+    {
+      "provider": "ACE Music",
+      "model": "ACE-Music/Ace-Step1.5",
+      "openness": "open_weights",
+      "source": "https://huggingface.co/ACE-Music/Ace-Step1.5",
+      "status": "queued",
+      "capability": "music_generation",
+      "license": "MIT"
+    },
+    {
+      "provider": "Qwen",
+      "model": "Qwen/Qwen-Image-2512",
+      "openness": "open_weights",
+      "source": "https://huggingface.co/Qwen/Qwen-Image-2512",
+      "status": "queued",
+      "capability": "image_generation",
+      "license": "Apache-2.0"
     }
   ],
   "harnesses": [
