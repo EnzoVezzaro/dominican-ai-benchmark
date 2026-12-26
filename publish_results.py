@@ -56,4 +56,6 @@ def build(root=ROOT):
 if __name__=="__main__":
     out=ROOT/"site"/"data"/"results.json";out.parent.mkdir(parents=True,exist_ok=True)
     write_json(out,build())
+    data=read_json(ROOT/"challenges.json")
+    write_json(out.parent/"arena-challenges.json",{"version":data["version"],"challenges":data["challenges"]})
     print(f"Built {out.relative_to(ROOT)}")

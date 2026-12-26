@@ -22,6 +22,7 @@ jobs:
           python discover_models.py --output /tmp/catalog-status.json
           python publish_results.py
           node tests/test_dashboard.mjs
+          node tests/test_arena.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: benchmark-ci-evidence

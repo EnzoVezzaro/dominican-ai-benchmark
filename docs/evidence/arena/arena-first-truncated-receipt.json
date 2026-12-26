@@ -1,0 +1,43 @@
+{
+  "statuses": [
+    "Límite alcanzado",
+    "Límite alcanzado"
+  ],
+  "models": [
+    {
+      "model": "llama3.2:3b",
+      "status": "truncated",
+      "firstMs": 4211.5999999940395,
+      "totalMs": 8333.700000017881,
+      "usage": {
+        "input": 88,
+        "output": 128
+      },
+      "cost": 0
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "status": "truncated",
+      "firstMs": 5713.399999976158,
+      "totalMs": 7561.299999982119,
+      "usage": {
+        "input": 92,
+        "output": 128
+      },
+      "cost": 0
+    }
+  ],
+  "localDiscovery": true,
+  "blindVote": true,
+  "historyReload": true,
+  "spendGuard": true,
+  "mobileNoOverflow": true,
+  "errors": [],
+  "requests": [
+    "http://127.0.0.1:8765/arena/",
+    "http://127.0.0.1:8765/api/local/models",
+    "http://127.0.0.1:8765/api/local/chat",
+    "http://127.0.0.1:8765/api/local/chat",
+    "http://127.0.0.1:8765/arena/"
+  ]
+}

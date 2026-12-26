@@ -108,3 +108,7 @@ We reviewed established high-adoption projects including FastChat, Promptfoo, Op
 MIT — see [`LICENSE`](./LICENSE).
 
 <p align="center"><strong>NO ES SOLO HABLAR DOMINICANO. ES TENER EL PLÁTANO POWER. 🍌🇩🇴</strong></p>
+
+## La Cancha — live web arena
+
+Compare two to six model/provider pairs interactively with the same public challenge or custom prompt, blind identities, streamed text, timing, usage, private history and downloadable evidence. Open [the arena](https://enzovezzaro.github.io/dominican-ai-benchmark/arena/). For installed Ollama models, run `python3 publish_results.py && python3 arena_server.py` and open `http://127.0.0.1:8765/arena/`. Remote provider calls require explicit user consent and user-supplied credentials; none are made automatically. See [architecture and evidence](docs/LIVE-ARENA.md).
