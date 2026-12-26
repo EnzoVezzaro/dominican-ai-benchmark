@@ -40,3 +40,28 @@ For image and audio challenges, specify the artifact the agent must deliver, obj
 ## Pull requests
 
 Keep changes focused. Update challenge IDs and scoring notes when changing the suite. Explain the motivation, evidence, and any known limitations in the PR description.
+
+## Submit a run or challenge
+
+Use the GitHub issue templates and pull request checklist. Read [RUNBOOK.md](docs/RUNBOOK.md) and [REFERENCES.md](docs/REFERENCES.md). Keep original media consent and licenses explicit, public-dev and future held-out splits separate. Use schema validation with stable IDs. No variants designed merely to ridicule a speaker or infer national identity. Any Dominican regional or diaspora variety is welcome. Reviewed report files must match the dataset hash and include exact scope, independent reviewers and evidence; pending outputs go into pilot history, not the ranked leaderboard. Earn contributor credit for adding useful challenges, harness adapters, fixes and reviews; scores are strictly evidence-derived.
+
+## Contribute a local benchmark run (pull requests only)
+
+Run the headless arena on your own installed models or use the web arena and download its evidence JSON:
+
+```bash
+node battle.mjs --contender 'Local|llama3.2:3b|direct' --contender 'Local|qwen2.5:0.5b|direct' --ids DAB-049 --repetitions 3 --max-tokens 512 --out /tmp/local-battle.json
+# Inspect every answer and metric before making anything public.
+python3 contribute.py --report /tmp/local-battle.json --contributor YOUR_GITHUB_HANDLE --confirm-public
+python3 contribute.py --check
+```
+
+Fork this repository, create a branch, commit only the resulting `results/submissions/<sha256>.json` file, and open a PR explaining your model revision, device/runtime and conditions. No direct writes to the public ranking, and no API keys, private prompts, host paths or personal data. The validator requires the exact public challenge/dataset, canonical evidence, bounded metadata, and unique run IDs; it screens common key patterns but cannot guarantee all sensitive information is absent. The CI checks structure, not authenticity or cultural quality. All merged submissions remain **submitted_unverified** and appear only in the community feed. Independent reviewers can promote a qualifying run through the existing reviewed-result process and score-gating rules. Use the artifact runner for image/audio/document tasks, with appropriate rights and actual artifacts.
+
+Dataset maintainers: before changing a challenge release, preserve its complete JSON under `datasets/<canonical-sha256>.json`. Community validation uses the exact archived revision so older accepted runs remain inspectable rather than silently being reinterpreted against new tasks.
+
+## License and main-branch policy
+
+The project's original code and documentation are MIT licensed, with preserved notices for the MIT ABA backend materials in `harnesses/aba/LICENSE`. Do not contribute content or model-generated artifacts that you lack permission to redistribute. No IsBetter.ai FSL UI source is included. By contributing, you affirm that you can distribute your contribution under the project's applicable license; third-party notices and restrictions must be documented.
+
+The repository's `main` branch requires a pull request and the passing `verify` check on an up-to-date branch, including administrators. No forced additional approving reviewer is required for the maintainer, and force pushes/deletion of main are disabled. Community evidence stays unverified until reviewed.

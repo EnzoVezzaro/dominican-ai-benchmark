@@ -1,0 +1,130 @@
+{
+  "protocol": "dab-community/v1",
+  "dataset_sha256": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+  "benchmark_version": "0.3.0",
+  "contributor": "EnzoVezzaro",
+  "review_status": "submitted_unverified",
+  "battles": [
+    {
+      "id": "251dfa95-8c6e-4fc3-9eda-9b328329e691",
+      "date": "2026-12-26T00:17:54.442Z",
+      "challenge_id": "DAB-049",
+      "max_output_tokens": 128,
+      "execution": "sequential",
+      "repetition": 1,
+      "results": [
+        {
+          "provider": "Local",
+          "model": "qwen2.5:0.5b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "¡Hola! Vamos a resolver este pedido ficticio de un negocio dominicano de manera sencilla.\n\n### Enseñanzas para el pedido:\n\n1. **Cada bandeja: $220**\n2. **Transporte: $110**\n3. **Caja al cliente: $1,000**\n4. **Comida: $1,000 (pollo y 2 mixtas)**\n5. **Cambio: $0.00 (No se han dado)**\n6. **Comentarios: \"Déjame una de pollo y dos",
+          "elapsed_ms": 2390.8905,
+          "first_text_ms": 1168.385291,
+          "input_tokens": 108,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": ""
+        },
+        {
+          "provider": "Local",
+          "model": "llama3.2:3b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "¡Claro! Aquí te dejo el resumen del pedido:\n\n**Resumen de pedido**\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixta: RD$220 x 2 = RD$440\n* Total de bandejas: RD$220 + RD$440 = RD$660\n* Menudo: RD$0 (incluso en el precio de la bandeja)\n* Transporte: RD$110\n* Total del pedido: RD$660 + RD$110 = RD$770\n\n**Calculo del cambio**\n\n* Monto total del pedido",
+          "elapsed_ms": 3910.4377919999997,
+          "first_text_ms": 326.2408340000002,
+          "input_tokens": 98,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": ""
+        }
+      ]
+    },
+    {
+      "id": "d690d7ed-0218-4770-a0f1-308cf0729343",
+      "date": "2026-12-26T00:18:00.747Z",
+      "challenge_id": "DAB-049",
+      "max_output_tokens": 128,
+      "execution": "sequential",
+      "repetition": 2,
+      "results": [
+        {
+          "provider": "Local",
+          "model": "qwen2.5:0.5b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "El pedido en RD$220 se divide en tres partes:\n1. 3 bandejas a RD$220 cada una: \n   3 * 220 = $660\n2. Transporte a RD$110:\n   110\n3. Cliente entrega RD$1,000:\n   1,000\n\nTotal de la lista de productos: \n   $660 (3 bandejas) + 110 (transporte) + 1,000 (cliente) = $1,770\n\nTransporte",
+          "elapsed_ms": 955.9685000000009,
+          "first_text_ms": 17.868249999999534,
+          "input_tokens": 108,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": ""
+        },
+        {
+          "provider": "Local",
+          "model": "llama3.2:3b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "¡Claro! Aquí te dejo el resumen del pedido:\n\n**Resumen de Pedido**\n\n* **Bandejas**:\n + 1 bandeja de pollo: RD$220\n + 2 bandejas mixtas: 2 x RD$220 = RD$440\n* **Transporte**: RD$110\n* **Comida**: 1 bandeja de pollo + 2 bandejas mixtas + menudo = RD$220 + RD$440 + RD$220 (menudo) = RD$880\n* **Total**:\n + Bandejas: RD$220 + RD$",
+          "elapsed_ms": 3573.886292,
+          "first_text_ms": 33.20433400000002,
+          "input_tokens": 98,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": ""
+        }
+      ]
+    },
+    {
+      "id": "2aa1df87-601e-4659-b897-40d21968025a",
+      "date": "2026-12-26T00:18:05.277Z",
+      "challenge_id": "DAB-049",
+      "max_output_tokens": 128,
+      "execution": "sequential",
+      "repetition": 3,
+      "results": [
+        {
+          "provider": "Local",
+          "model": "qwen2.5:0.5b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "Aqui tienes el pedido ficticio que describiste:\n\nTotal: $460 (3 bandejas a RD$220 cada una + RD$110 transporte + $1,000 entrega)\nComprador: $1,000\nCambio: $1,000\n\nResumen de pedido listo para WhatsApp:\n\n- Cantidad: 3 bandejas a RD$220 cada una (960 RD$)\n- Envío: RD$110 (transporte)\n- Comprador: $1,000 (entrega)\n-",
+          "elapsed_ms": 959.5362499999992,
+          "first_text_ms": 12.209208000000217,
+          "input_tokens": 108,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": ""
+        },
+        {
+          "provider": "Local",
+          "model": "llama3.2:3b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "¡Claro! A continuación, te presento el resumen de pedido listo para WhatsApp:\n\n**Resumen de Pedido**\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixta: RD$220 x 2 = RD$440\n* Menudo: RD$0 (incluso en el pedido, ya que el cliente lo solicitó)\n* Total: RD$660\n* Transporte: RD$110\n* Entrega: RD$1,000\n* Total con transporte y entrega: RD$770\n\n**Cambio:** RD$230 (RD",
+          "elapsed_ms": 3875.8168750000004,
+          "first_text_ms": 49.96220800000083,
+          "input_tokens": 98,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": ""
+        }
+      ]
+    }
+  ],
+  "submission_sha256": "e8141774376b5b3693403bfe164af829547b7ecf837f6734388c5f4723296547"
+}

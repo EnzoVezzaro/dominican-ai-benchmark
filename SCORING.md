@@ -130,3 +130,9 @@ Every result must include:
 - MT-Bench / Chatbot Arena: LLM judges can scale evaluation but have position, verbosity, and self-preference biases; calibrate against humans.
 
 This protocol borrows methods; it does not claim Plátano Power is a replication of these benchmarks.
+
+## 10. v0.3 automation and leaderboard gate
+
+The command/HTTP execution runner separates model-only, native multimodal, controlled harness, and open-agent tracks. Inputs and per-trial outputs have SHA-256 receipts. Technical artifact checks are not full aesthetic or cultural evaluation. All required hard constraints (real playable/viewable file, requested content/format/duration, provenance) must pass or the trial score is zero; mandatory gate conflicts or a >=2-point dimension discrepancy require third review. Reviewers receive randomized blind packets with provider labels hidden and a separate private coordinator mapping.
+
+The reviewed fixed-scope score aggregates per-challenge means; the implementation uses 10,000 seeded bootstrap resamples of challenges for a descriptive 95% interval. It is not a population-wide guarantee. Three repeats are required for formal submissions; a single batch is explicitly an exploratory pilot. No synthetic fixture enters the ranked leaderboard. Costs must be billed/verified or marked unknown; no automatic paid calls.

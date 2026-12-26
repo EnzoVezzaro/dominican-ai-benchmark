@@ -1,0 +1,50 @@
+[
+  {
+    "name": "landing",
+    "w": 1440,
+    "overflow": false,
+    "errors": [],
+    "background": "rgb(5, 7, 13)",
+    "mark": true
+  },
+  {
+    "name": "arena",
+    "w": 1440,
+    "overflow": false,
+    "errors": [],
+    "background": "rgb(5, 7, 13)",
+    "mark": true
+  },
+  {
+    "name": "community",
+    "w": 1440,
+    "overflow": false,
+    "errors": [],
+    "background": "rgb(5, 7, 13)",
+    "mark": true
+  },
+  {
+    "name": "landing",
+    "w": 390,
+    "overflow": false,
+    "errors": [],
+    "background": "rgb(5, 7, 13)",
+    "mark": true
+  },
+  {
+    "name": "arena",
+    "w": 390,
+    "overflow": false,
+    "errors": [],
+    "background": "rgb(5, 7, 13)",
+    "mark": true
+  },
+  {
+    "name": "community",
+    "w": 390,
+    "overflow": false,
+    "errors": [],
+    "background": "rgb(5, 7, 13)",
+    "mark": true
+  }
+]

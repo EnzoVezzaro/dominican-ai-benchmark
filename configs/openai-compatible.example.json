@@ -1,0 +1,15 @@
+{
+  "name":"replace-with-your-system-name",
+  "provider":"replace-with-provider",
+  "model":"replace-with-exact-model-id",
+  "harness":"direct-http",
+  "harness_version":"1",
+  "track":"model_only",
+  "adapter":"openai",
+  "endpoint":"http://127.0.0.1:11434/v1/chat/completions",
+  "capabilities":["text"],
+  "system_prompt_reference":"provider-default",
+  "tools":[],
+  "settings":{"temperature":0.2,"max_tokens":1024},
+  "timeout_seconds":120
+}

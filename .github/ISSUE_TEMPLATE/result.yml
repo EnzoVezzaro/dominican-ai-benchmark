@@ -1,0 +1,28 @@
+name: 🍌 Submit a benchmark run
+description: Contribute an actual run and independent review evidence.
+title: "[Run] "
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Exact provider and model revision
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Track, harness, tools, settings, dataset hash, scope, repetitions
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Run artifacts and review receipts
+      description: Actual outputs; blind ratings and any limitations. Do not include secrets, copyrighted material or private data.
+    validations:
+      required: true
+  - type: textarea
+    id: cost
+    attributes:
+      label: Costs, timing, failures, access limitations
+      description: Use unknown when not independently measured.

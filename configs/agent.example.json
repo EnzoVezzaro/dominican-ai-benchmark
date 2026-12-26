@@ -1,0 +1,32 @@
+{
+  "name": "replace-with-agent-config",
+  "provider": "replace-with-provider",
+  "model": "replace-with-exact-model-id",
+  "harness": "replace-with-agent-harness",
+  "harness_version": "replace-with-version",
+  "track": "controlled_harness",
+  "adapter": "command",
+  "capabilities": [
+    "text",
+    "image",
+    "audio",
+    "document"
+  ],
+  "command": [
+    "python3",
+    "./your_adapter.py"
+  ],
+  "secret_env": [],
+  "system_prompt_reference": "replace-with-version-or-hash",
+  "network_access": true,
+  "tools": [
+    "replace-with-actual-tools"
+  ],
+  "timeout_seconds": 180,
+  "input_capabilities": [
+    "text",
+    "image",
+    "audio",
+    "document"
+  ]
+}

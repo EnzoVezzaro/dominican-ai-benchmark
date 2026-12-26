@@ -1,16 +1,35 @@
-name: Validate benchmark
+name: Plátano Power CI
 on:
-  push:
   pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 13 * * *'
+permissions:
+  contents: read
 jobs:
-  test:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-      - name: Validate challenge JSON
-        run: python -m json.tool challenges.json > /dev/null
-      - name: Run tests
-        run: python -m unittest discover -s tests -v
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: |
+          python dab.py run --config configs/demo.json --ids DAB-001,DAB-021,DAB-026,DAB-040 --repetitions 1 --output /tmp/dab-smoke
+          python dab.py blind --runs /tmp/dab-smoke --output /tmp/dab-blind
+          python discover_models.py --output /tmp/catalog-status.json
+          python contribute.py --check
+          python publish_results.py
+          node tests/test_dashboard.mjs
+          node tests/test_arena.mjs
+          node tests/test_aba_harness.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-ci-evidence
+          path: |
+            /tmp/dab-smoke/manifest.json
+            /tmp/catalog-status.json
+            site/data/results.json
+          retention-days: 30
