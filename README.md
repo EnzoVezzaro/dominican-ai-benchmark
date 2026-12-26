@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="assets/platano-power-banner.svg" alt="Dominican AI Benchmark — Plátano Power" width="100%">
+  <img src="assets/brand/dominican-ai-benchmark-banner.jpg" alt="Dominican AI Benchmark — Does your AI understand the DR?" width="100%">
 </p>
 
 <h1 align="center">🇩🇴 DOMINICAN AI BENCHMARK</h1>
-<p align="center"><strong>HOW MUCH PLÁTANO POWER DOES YOUR AI REALLY HAVE?</strong></p>
-<p align="center">90 challenges. Language, culture, creativity, local knowledge. Bring the whole agent.</p>
+<p align="center"><strong>DOES YOUR AI UNDERSTAND THE DR?</strong></p>
+<p align="center">Language. Culture. Context. Creativity. 90 challenges for models and agents.</p>
 
 <p align="center">
-  <img alt="90 challenges" src="https://img.shields.io/badge/CHALLENGES-90-FFD43B?style=for-the-badge">
-  <img alt="Multimodal" src="https://img.shields.io/badge/MULTIMODAL-IMAGE%20%2B%20AUDIO-9333EA?style=for-the-badge">
-  <img alt="Open source" src="https://img.shields.io/badge/OPEN-SOURCE-16A34A?style=for-the-badge">
-  <img alt="Provider agnostic" src="https://img.shields.io/badge/AGENT-AGNOSTIC-2563EB?style=for-the-badge">
+  <img alt="90 challenges" src="https://img.shields.io/badge/CHALLENGES-90-086BFF?style=for-the-badge">
+  <img alt="Multimodal" src="https://img.shields.io/badge/MULTIMODAL-IMAGE%20%2B%20AUDIO-F0143D?style=for-the-badge">
+  <img alt="Open source" src="https://img.shields.io/badge/OPEN-SOURCE-07152B?style=for-the-badge">
+  <img alt="Provider agnostic" src="https://img.shields.io/badge/AGENT-AGNOSTIC-086BFF?style=for-the-badge">
 </p>
 
 **Not another leaderboard where the loudest model wins.** Plátano Power tests whether AI assistants and agents can understand Dominican Spanish, read the room, know the culture and places, and create things worth experiencing — without turning Dominican identity into a costume.

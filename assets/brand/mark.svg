@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+<title id="t">Dominican AI Benchmark mark</title><desc id="d">An abstract D-shaped mark formed from blue, white and red flowing geometric segments.</desc>
+<defs>
+ <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087BFF"/><stop offset="1" stop-color="#39B8FF"/></linearGradient>
+ <linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF1744"/><stop offset="1" stop-color="#D90035"/></linearGradient>
+</defs>
+<path fill="url(#b)" d="M18 16h51c24 0 42 18 42 41 0 11-4 21-12 29l-17-18c3-3 5-7 5-11 0-9-7-16-17-16H18z"/>
+<path fill="#F4F6FA" d="M15 70h47L29 112H15c-7 0-11-5-11-12V82c0-7 4-12 11-12z"/>
+<path fill="url(#r)" d="M68 70h22c15 0 27-11 27-26v31c0 21-17 37-38 37H48z"/>
+</svg>
