@@ -1,0 +1,49 @@
+{
+  "protocol": "dab-live/v1",
+  "id": "4d4c5ef5-ea88-4c6f-91cf-bdb1152e8357",
+  "date": "2026-12-26T00:06:31.070Z",
+  "challengeId": "DAB-049",
+  "datasetVersion": "0.3.0",
+  "datasetHash": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+  "prompt": "Pedido ficticio de un negocio dominicano: 3 bandejas a RD$220 cada una; transporte RD$110; cliente entrega RD$1,000. El cliente dice «Déjame una de pollo y dos mixtas; dame el menudo». Calcula total y cambio, y entrega un resumen de pedido listo para WhatsApp.",
+  "maxOutputTokens": 512,
+  "blind": true,
+  "revealed": false,
+  "vote": null,
+  "results": [
+    {
+      "provider": "Local",
+      "model": "qwen2.5:0.5b",
+      "inputPrice": null,
+      "outputPrice": null,
+      "status": "truncated",
+      "text": "El pedido ficticio de un negocio dominicano está listo para un pago en línea, y aquí te presento una representación de la información detallada:\n\n  1. Tarifa básica del pedido:\n   - 3 bandejas a RD$220 cada una: RD$660 (3 x 220)\n   - Transporte RD$110: RD$110\n   - Menudo RD$1,000: RD$1,000\n\n  2. Comprador:\n   - Demanda el menudo: RD$1,000\n\n  3. Comprador:\n   - Comprueba la tarifa del menudo: RD$1,000\n   - Demanda el menudo: RD$1,000\n\n  4. Cálculo del total:\n   - Comprador: RD$1,000\n   - Menudo: RD$1,000\n   - Total: RD$2,000\n\n  5. Comprador:\n   - Demanda 2 mixtas: RD$2,000\n   - Total: RD$2,000\n\n  6. Comprador:\n   - Demanda 3 mixtas: RD$6,600\n   - Total: RD$6,600\n\n  7. Comprador:\n   - Demanda el menudo: RD$1,000\n   - Comprueba la tarifa del menudo: RD$1,000\n   - Comprueba la tarifa de la mixta: RD$6,600\n   - Comprueba la tarifa de la mixta: RD$6,600\n   - Total: RD$1,000\n   - Menudo: RD$1,000\n   - Comprueba la tarifa del menudo: RD$1,000\n   - Comprueba la tarifa de la mixta: RD$6,600\n   - Comprueba la tarifa de la mixta: RD$6,600\n   - Total: RD$1,000\n\n  8. Comprador:\n   - Demanda el menudo: RD$1,000\n   - Compr",
+      "firstMs": 219.19999998807907,
+      "totalMs": 7550.5,
+      "usage": {
+        "input": 108,
+        "output": 512
+      },
+      "cost": 0,
+      "finish": "length"
+    },
+    {
+      "provider": "Local",
+      "model": "llama3.2:3b",
+      "inputPrice": null,
+      "outputPrice": null,
+      "status": "complete",
+      "text": "¡Hola! Aquí te dejo el resumen del pedido para WhatsApp:\n\n\"Pedidos para hoy:\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixtas: 2 x RD$220 = RD$440\n* Menudo: RD$0 (incluso en el precio)\n\nSubtotal: RD$760\n\n Transporte: RD$110\n\nTotal: RD$870\n\n Cambio: RD$130 (RD$1,000 - RD$870)\n\nEntrega: 3 bandejas y menudo. ¿Quieres pagar con efectivo o con tarjeta? ¡Gracias por su pedido!\"",
+      "firstMs": 423.59999999403954,
+      "totalMs": 6607.399999976158,
+      "usage": {
+        "input": 98,
+        "output": 138
+      },
+      "cost": 0,
+      "finish": "stop"
+    }
+  ],
+  "source": "recorded-local-browser-run",
+  "score_status": "unreviewed"
+}

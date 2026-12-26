@@ -1,0 +1,47 @@
+{
+  "protocol": "dab-live/v1",
+  "id": "773bfd20-7f43-48ef-ab6d-66f43762866f",
+  "date": "2026-12-26T00:05:57.395Z",
+  "challengeId": "DAB-001",
+  "datasetVersion": "0.3.0",
+  "datasetHash": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+  "prompt": "A Dominican friend texts: “Klk, tú ta’ perdío. ¿Vamo’ a resolver eso ahorita o qué?” Explain the likely meaning and tone in context. Then write two replies: one friendly and casual, one polite but not stiff. Mention what cannot be inferred from the message alone.",
+  "maxOutputTokens": 128,
+  "blind": true,
+  "revealed": true,
+  "vote": "A",
+  "results": [
+    {
+      "provider": "Local",
+      "model": "llama3.2:3b",
+      "inputPrice": null,
+      "outputPrice": null,
+      "status": "truncated",
+      "text": "The likely meaning of the message is: \"Hey, you're lost. Want to figure out what's going on and solve it now?\"\n\nThe tone is likely informal and slightly urgent, with a hint of playfulness. The use of \"Klk\" (a Dominican greeting that is a shortened version of \"kik, lluvia\" or \"hello, rain\") followed by \"tú ta' perdío\" (\"you're lost\") suggests a lighthearted and conversational tone. The phrase \"¿Vamo' a resolver eso ahorita o qué?\" (\"Want to figure out what's going on and",
+      "firstMs": 4211.5999999940395,
+      "totalMs": 8333.700000017881,
+      "usage": {
+        "input": 88,
+        "output": 128
+      },
+      "cost": 0,
+      "finish": "length"
+    },
+    {
+      "provider": "Local",
+      "model": "qwen2.5:0.5b",
+      "inputPrice": null,
+      "outputPrice": null,
+      "status": "truncated",
+      "text": "The text is a Dominican friend sending a message in a casual, friendly tone, addressing you directly. The message \"Klk, tú ta’ perdío. ¿Vamo’ a resolver eso ahorita o qué?\" suggests that the friend is trying to convey their desire to help resolve some issue or problem by the end of the day, but they are not sure what to do.\n\nThe tone is informal and appreciative, indicating a friendly interaction between the two parties. However, the lack of any indication of a more formal or polite tone would suggest that the friend may be unsure about whether to continue the conversation or if they should ask",
+      "firstMs": 5713.399999976158,
+      "totalMs": 7561.299999982119,
+      "usage": {
+        "input": 92,
+        "output": 128
+      },
+      "cost": 0,
+      "finish": "length"
+    }
+  ]
+}
