@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {receiptFor,ndjson} from '../harnesses/ollama/native-metrics.mjs';
+const final={total_duration:2000000000,load_duration:300000000,prompt_eval_count:50,prompt_eval_duration:100000000,eval_count:12,eval_duration:1500000000};
+const r=receiptFor({tag:{digest:'a'.repeat(64),details:{quantization_level:'Q4_K_M'},name:'private-host'},resident:false,version:{version:'0.40.25',hostname:'secret'},final,device:{os:'darwin',arch:'arm64',memory_gib:16}});
+assert.equal(r.model_digest,'a'.repeat(64));assert.equal(r.phases.eval_duration,1500000000);assert.equal(r.resident_before,false);assert.equal(r.duration_unit,'ns');assert(!JSON.stringify(r).includes('secret'));assert(!JSON.stringify(r).includes('private-host'));
+assert.equal(receiptFor({device:{os:'darwin',arch:'arm64',memory_gib:16}}).phases.load_duration,null);
+const encoder=new TextEncoder(),str='{"message":{"content":"Klk"}}\n{"done":true,"done_reason":"stop"}\n';
+const stream=new ReadableStream({start(c){for(let i=0;i<str.length;i+=5)c.enqueue(encoder.encode(str.slice(i,i+5)));c.close();}});
+const events=[];for await(const e of ndjson(stream))events.push(e);assert.equal(events.length,2);assert.equal(events[0].message.content,'Klk');assert(events[1].done);
+console.log('Native provider receipt, absent metrics, privacy allowlist, and segmented NDJSON parsing passed');

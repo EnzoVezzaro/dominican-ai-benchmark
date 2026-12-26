@@ -1,0 +1,104 @@
+{
+  "protocol": "dab-community/v1",
+  "dataset_sha256": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+  "benchmark_version": "0.3.0",
+  "contributor": "EnzoVezzaro",
+  "review_status": "submitted_unverified",
+  "battles": [
+    {
+      "id": "af1a4454-20fd-4b8e-b1cf-a27c5a06aa3f",
+      "date": "2026-12-26T00:34:27.504Z",
+      "challenge_id": "DAB-049",
+      "max_output_tokens": 512,
+      "execution": "sequential",
+      "repetition": 1,
+      "results": [
+        {
+          "provider": "Local",
+          "model": "qwen2.5:0.5b",
+          "harness": "direct",
+          "status": "complete",
+          "text": "¡Hola! Aquí tienes el pedido ficticio de un negocio dominicano:\n\n1. 3 bandejas a RD$220 cada una: 3 * 220 = RD$660\n2. Transporte RD$110\n3. Cliente entrega RD$1,000\n\nTotal: RD$660 + RD$110 + RD$1,000 = RD$1,770\n\nCambio: RD$1,000 - RD$1,770 = -RD$770\n\nResumen de pedido listo para WhatsApp:\n\n- Total: RD$1,770\n- Cambio: -RD$770\n\nEspero que esto te sea útil. Si tienes alguna otra pregunta o necesitas más detalles, no dudes en preguntar. ¡Buena suerte con tu negocio!",
+          "elapsed_ms": 2630.777042,
+          "first_text_ms": 1267.526792,
+          "input_tokens": 108,
+          "output_tokens": 192,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": "",
+          "performance_receipt": {
+            "protocol": "dab-ollama-perf/v1",
+            "transport": "ollama-native-chat",
+            "runtime": "0.40.25",
+            "model_digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+            "quantization": "Q4_K_M",
+            "device": {
+              "os": "darwin",
+              "arch": "arm64",
+              "memory_gib": 16
+            },
+            "warm_policy": "observe_only_no_forced_unload",
+            "resident_before": false,
+            "options": {
+              "temperature": 0,
+              "seed": 42
+            },
+            "duration_unit": "ns",
+            "phases": {
+              "total_duration": 2627603167,
+              "load_duration": 1068662667,
+              "prompt_eval_duration": 186295000,
+              "eval_duration": 1366865000,
+              "prompt_eval_count": 108,
+              "eval_count": 192
+            }
+          }
+        },
+        {
+          "provider": "Local",
+          "model": "llama3.2:3b",
+          "harness": "direct",
+          "status": "complete",
+          "text": "¡Claro! Aquí te dejo el resumen del pedido:\n\n**Resumen de Pedido**\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixtas: RD$220 x 2 = RD$440\n* Menudo: RD$0 (incluso en el precio de la bandeja de pollo)\n* Transporte: RD$110\n* Total: RD$220 + RD$440 + RD$110 = RD$770\n* Cambio: RD$1,000 - RD$770 = RD$230\n\n**Resumen del Pedido para WhatsApp:**\n\n\"Hola, tu pedido es:\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixtas: RD$440\n* Menudo: incluido en el precio de la bandeja de pollo\n* Transporte: RD$110\n* Total: RD$770\n* Cambio: RD$230\n\nGracias por tu pedido. Estamos trabajando en prepararlo. ¡Pronto estará listo!\"",
+          "elapsed_ms": 10611.988042,
+          "first_text_ms": 4896.868458999999,
+          "input_tokens": 98,
+          "output_tokens": 226,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": "",
+          "performance_receipt": {
+            "protocol": "dab-ollama-perf/v1",
+            "transport": "ollama-native-chat",
+            "runtime": "0.40.25",
+            "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+            "quantization": "Q4_K_M",
+            "device": {
+              "os": "darwin",
+              "arch": "arm64",
+              "memory_gib": 16
+            },
+            "warm_policy": "observe_only_no_forced_unload",
+            "resident_before": false,
+            "options": {
+              "temperature": 0,
+              "seed": 42
+            },
+            "duration_unit": "ns",
+            "phases": {
+              "total_duration": 10609694542,
+              "load_duration": 4578010167,
+              "prompt_eval_duration": 312633000,
+              "eval_duration": 5715480000,
+              "prompt_eval_count": 98,
+              "eval_count": 226
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "submission_sha256": "6534d2bb2c9a03c3be7696ccdc3a015ab85197e2ed8307b23dd27c7c0806de6c"
+}

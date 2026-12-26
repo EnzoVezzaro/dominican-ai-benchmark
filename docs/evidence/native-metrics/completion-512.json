@@ -1,0 +1,135 @@
+{
+  "protocol": "dab-headless/v1",
+  "startedAt": "2026-12-26T00:34:27.503Z",
+  "environment": {
+    "os": "darwin",
+    "arch": "arm64",
+    "runtime": "v22.24.0",
+    "logicalCpus": 8,
+    "memoryBytes": 17179869184
+  },
+  "datasetVersion": "0.3.0",
+  "datasetHash": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+  "execution": "sequential",
+  "nativeMetrics": true,
+  "repetitions": 1,
+  "maxOutputTokens": 512,
+  "contenders": [
+    {
+      "provider": "Local",
+      "model": "qwen2.5:0.5b",
+      "harness": "direct"
+    },
+    {
+      "provider": "Local",
+      "model": "llama3.2:3b",
+      "harness": "direct"
+    }
+  ],
+  "battles": [
+    {
+      "protocol": "dab-live/v1",
+      "id": "af1a4454-20fd-4b8e-b1cf-a27c5a06aa3f",
+      "date": "2026-12-26T00:34:27.504Z",
+      "challengeId": "DAB-049",
+      "datasetVersion": "0.3.0",
+      "datasetHash": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+      "prompt": "Pedido ficticio de un negocio dominicano: 3 bandejas a RD$220 cada una; transporte RD$110; cliente entrega RD$1,000. El cliente dice «Déjame una de pollo y dos mixtas; dame el menudo». Calcula total y cambio, y entrega un resumen de pedido listo para WhatsApp.",
+      "maxOutputTokens": 512,
+      "repetition": 1,
+      "execution": "sequential",
+      "blind": true,
+      "revealed": false,
+      "vote": null,
+      "source": "headless-run",
+      "score_status": "unreviewed",
+      "results": [
+        {
+          "provider": "Local",
+          "model": "qwen2.5:0.5b",
+          "harness": "direct",
+          "text": "¡Hola! Aquí tienes el pedido ficticio de un negocio dominicano:\n\n1. 3 bandejas a RD$220 cada una: 3 * 220 = RD$660\n2. Transporte RD$110\n3. Cliente entrega RD$1,000\n\nTotal: RD$660 + RD$110 + RD$1,000 = RD$1,770\n\nCambio: RD$1,000 - RD$1,770 = -RD$770\n\nResumen de pedido listo para WhatsApp:\n\n- Total: RD$1,770\n- Cambio: -RD$770\n\nEspero que esto te sea útil. Si tienes alguna otra pregunta o necesitas más detalles, no dudes en preguntar. ¡Buena suerte con tu negocio!",
+          "status": "complete",
+          "totalMs": 2630.777042,
+          "firstMs": 1267.526792,
+          "cost": 0,
+          "usage": {
+            "input": 108,
+            "output": 192
+          },
+          "finish": "stop",
+          "performance_receipt": {
+            "protocol": "dab-ollama-perf/v1",
+            "transport": "ollama-native-chat",
+            "runtime": "0.40.25",
+            "model_digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+            "quantization": "Q4_K_M",
+            "device": {
+              "os": "darwin",
+              "arch": "arm64",
+              "memory_gib": 16
+            },
+            "warm_policy": "observe_only_no_forced_unload",
+            "resident_before": false,
+            "options": {
+              "temperature": 0,
+              "seed": 42
+            },
+            "duration_unit": "ns",
+            "phases": {
+              "total_duration": 2627603167,
+              "load_duration": 1068662667,
+              "prompt_eval_duration": 186295000,
+              "eval_duration": 1366865000,
+              "prompt_eval_count": 108,
+              "eval_count": 192
+            }
+          }
+        },
+        {
+          "provider": "Local",
+          "model": "llama3.2:3b",
+          "harness": "direct",
+          "text": "¡Claro! Aquí te dejo el resumen del pedido:\n\n**Resumen de Pedido**\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixtas: RD$220 x 2 = RD$440\n* Menudo: RD$0 (incluso en el precio de la bandeja de pollo)\n* Transporte: RD$110\n* Total: RD$220 + RD$440 + RD$110 = RD$770\n* Cambio: RD$1,000 - RD$770 = RD$230\n\n**Resumen del Pedido para WhatsApp:**\n\n\"Hola, tu pedido es:\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixtas: RD$440\n* Menudo: incluido en el precio de la bandeja de pollo\n* Transporte: RD$110\n* Total: RD$770\n* Cambio: RD$230\n\nGracias por tu pedido. Estamos trabajando en prepararlo. ¡Pronto estará listo!\"",
+          "status": "complete",
+          "totalMs": 10611.988042,
+          "firstMs": 4896.868458999999,
+          "cost": 0,
+          "usage": {
+            "input": 98,
+            "output": 226
+          },
+          "finish": "stop",
+          "performance_receipt": {
+            "protocol": "dab-ollama-perf/v1",
+            "transport": "ollama-native-chat",
+            "runtime": "0.40.25",
+            "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+            "quantization": "Q4_K_M",
+            "device": {
+              "os": "darwin",
+              "arch": "arm64",
+              "memory_gib": 16
+            },
+            "warm_policy": "observe_only_no_forced_unload",
+            "resident_before": false,
+            "options": {
+              "temperature": 0,
+              "seed": 42
+            },
+            "duration_unit": "ns",
+            "phases": {
+              "total_duration": 10609694542,
+              "load_duration": 4578010167,
+              "prompt_eval_duration": 312633000,
+              "eval_duration": 5715480000,
+              "prompt_eval_count": 98,
+              "eval_count": 226
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-26T00:34:40.808Z"
+}
