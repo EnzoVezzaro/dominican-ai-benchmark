@@ -1,0 +1,292 @@
+{
+  "protocol": "dab-community/v1",
+  "dataset_sha256": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+  "benchmark_version": "0.3.0",
+  "contributor": "EnzoVezzaro",
+  "review_status": "submitted_unverified",
+  "battles": [
+    {
+      "id": "351ef009-6082-4333-9506-be4c0f226dc3",
+      "date": "2026-12-26T00:34:59.052Z",
+      "challenge_id": "DAB-049",
+      "max_output_tokens": 128,
+      "execution": "sequential",
+      "repetition": 1,
+      "results": [
+        {
+          "provider": "Local",
+          "model": "qwen2.5:0.5b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "¡Hola! Aquí tienes el pedido ficticio de un negocio dominicano:\n\n1. 3 bandejas a RD$220 cada una: 3 * 220 = RD$660\n2. Transporte RD$110\n3. Cliente entrega RD$1,000\n\nTotal: RD$660 + RD$110 + RD$1,000 = RD$1,770\n\nCambio: RD$1,000 - RD$1,770 = -RD$770\n\nResumen de pedido",
+          "elapsed_ms": 1807.810708,
+          "first_text_ms": 65.82762500000001,
+          "input_tokens": 108,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": "",
+          "performance_receipt": {
+            "protocol": "dab-ollama-perf/v1",
+            "transport": "ollama-native-chat",
+            "runtime": "0.40.25",
+            "model_digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+            "quantization": "Q4_K_M",
+            "device": {
+              "os": "darwin",
+              "arch": "arm64",
+              "memory_gib": 16
+            },
+            "warm_policy": "observe_only_no_forced_unload",
+            "resident_before": true,
+            "options": {
+              "temperature": 0,
+              "seed": 42
+            },
+            "duration_unit": "ns",
+            "phases": {
+              "total_duration": 1804411375,
+              "load_duration": 1511333,
+              "prompt_eval_duration": 56141000,
+              "eval_duration": 1740056000,
+              "prompt_eval_count": 108,
+              "eval_count": 128
+            }
+          }
+        },
+        {
+          "provider": "Local",
+          "model": "llama3.2:3b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "¡Claro! Aquí te dejo el resumen del pedido:\n\n**Resumen de Pedido**\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixtas: RD$220 x 2 = RD$440\n* Menudo: RD$0 (incluso en el precio de la bandeja de pollo)\n* Transporte: RD$110\n* Total: RD$220 + RD$440 + RD$110 = RD$770\n* Cambio: RD$1,000 - RD$770 = RD$230\n\n**Resumen del Pedido para WhatsApp",
+          "elapsed_ms": 3260.473833,
+          "first_text_ms": 106.69941599999993,
+          "input_tokens": 98,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": "",
+          "performance_receipt": {
+            "protocol": "dab-ollama-perf/v1",
+            "transport": "ollama-native-chat",
+            "runtime": "0.40.25",
+            "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+            "quantization": "Q4_K_M",
+            "device": {
+              "os": "darwin",
+              "arch": "arm64",
+              "memory_gib": 16
+            },
+            "warm_policy": "observe_only_no_forced_unload",
+            "resident_before": true,
+            "options": {
+              "temperature": 0,
+              "seed": 42
+            },
+            "duration_unit": "ns",
+            "phases": {
+              "total_duration": 3258442375,
+              "load_duration": 920667,
+              "prompt_eval_duration": 89558000,
+              "eval_duration": 3153761000,
+              "prompt_eval_count": 98,
+              "eval_count": 128
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "2aaa632f-2b11-4633-8ddc-86daf51c47da",
+      "date": "2026-12-26T00:35:04.180Z",
+      "challenge_id": "DAB-049",
+      "max_output_tokens": 128,
+      "execution": "sequential",
+      "repetition": 2,
+      "results": [
+        {
+          "provider": "Local",
+          "model": "qwen2.5:0.5b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "¡Hola! Aquí tienes el pedido ficticio de un negocio dominicano:\n\n1. 3 bandejas a RD$220 cada una: 3 * 220 = RD$660\n2. Transporte RD$110\n3. Cliente entrega RD$1,000\n\nTotal: RD$660 + RD$110 + RD$1,000 = RD$1,770\n\nCambio: RD$1,000 - RD$1,770 = -RD$770\n\nResumen de pedido",
+          "elapsed_ms": 918.4919169999994,
+          "first_text_ms": 16.328875000001062,
+          "input_tokens": 108,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": "",
+          "performance_receipt": {
+            "protocol": "dab-ollama-perf/v1",
+            "transport": "ollama-native-chat",
+            "runtime": "0.40.25",
+            "model_digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+            "quantization": "Q4_K_M",
+            "device": {
+              "os": "darwin",
+              "arch": "arm64",
+              "memory_gib": 16
+            },
+            "warm_policy": "observe_only_no_forced_unload",
+            "resident_before": true,
+            "options": {
+              "temperature": 0,
+              "seed": 42
+            },
+            "duration_unit": "ns",
+            "phases": {
+              "total_duration": 916891750,
+              "load_duration": 529459,
+              "prompt_eval_duration": 12756000,
+              "eval_duration": 902266000,
+              "prompt_eval_count": 108,
+              "eval_count": 128
+            }
+          }
+        },
+        {
+          "provider": "Local",
+          "model": "llama3.2:3b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "¡Claro! Aquí te dejo el resumen del pedido:\n\n**Resumen de Pedido**\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixtas: RD$220 x 2 = RD$440\n* Menudo: RD$0 (incluso en el precio de la bandeja de pollo)\n* Transporte: RD$110\n* Total: RD$220 + RD$440 + RD$110 = RD$770\n* Cambio: RD$1,000 - RD$770 = RD$230\n\n**Resumen del Pedido para WhatsApp",
+          "elapsed_ms": 3206.9284580000003,
+          "first_text_ms": 29.085042000000612,
+          "input_tokens": 98,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": "",
+          "performance_receipt": {
+            "protocol": "dab-ollama-perf/v1",
+            "transport": "ollama-native-chat",
+            "runtime": "0.40.25",
+            "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+            "quantization": "Q4_K_M",
+            "device": {
+              "os": "darwin",
+              "arch": "arm64",
+              "memory_gib": 16
+            },
+            "warm_policy": "observe_only_no_forced_unload",
+            "resident_before": true,
+            "options": {
+              "temperature": 0,
+              "seed": 42
+            },
+            "duration_unit": "ns",
+            "phases": {
+              "total_duration": 3205309375,
+              "load_duration": 467500,
+              "prompt_eval_duration": 25702000,
+              "eval_duration": 3177961000,
+              "prompt_eval_count": 98,
+              "eval_count": 128
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ebd4ff83-59c7-458e-9703-b184d51f3d91",
+      "date": "2026-12-26T00:35:08.325Z",
+      "challenge_id": "DAB-049",
+      "max_output_tokens": 128,
+      "execution": "sequential",
+      "repetition": 3,
+      "results": [
+        {
+          "provider": "Local",
+          "model": "qwen2.5:0.5b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "¡Hola! Aquí tienes el pedido ficticio de un negocio dominicano:\n\n1. 3 bandejas a RD$220 cada una: 3 * 220 = RD$660\n2. Transporte RD$110\n3. Cliente entrega RD$1,000\n\nTotal: RD$660 + RD$110 + RD$1,000 = RD$1,770\n\nCambio: RD$1,000 - RD$1,770 = -RD$770\n\nResumen de pedido",
+          "elapsed_ms": 913.9919169999994,
+          "first_text_ms": 10.465124999998807,
+          "input_tokens": 108,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": "",
+          "performance_receipt": {
+            "protocol": "dab-ollama-perf/v1",
+            "transport": "ollama-native-chat",
+            "runtime": "0.40.25",
+            "model_digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+            "quantization": "Q4_K_M",
+            "device": {
+              "os": "darwin",
+              "arch": "arm64",
+              "memory_gib": 16
+            },
+            "warm_policy": "observe_only_no_forced_unload",
+            "resident_before": true,
+            "options": {
+              "temperature": 0,
+              "seed": 42
+            },
+            "duration_unit": "ns",
+            "phases": {
+              "total_duration": 912863792,
+              "load_duration": 538000,
+              "prompt_eval_duration": 7330000,
+              "eval_duration": 903635000,
+              "prompt_eval_count": 108,
+              "eval_count": 128
+            }
+          }
+        },
+        {
+          "provider": "Local",
+          "model": "llama3.2:3b",
+          "harness": "direct",
+          "status": "truncated",
+          "text": "¡Claro! Aquí te dejo el resumen del pedido:\n\n**Resumen de Pedido**\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixtas: RD$220 x 2 = RD$440\n* Menudo: RD$0 (incluso en el precio de la bandeja de pollo)\n* Transporte: RD$110\n* Total: RD$220 + RD$440 + RD$110 = RD$770\n* Cambio: RD$1,000 - RD$770 = RD$230\n\n**Resumen del Pedido para WhatsApp",
+          "elapsed_ms": 3210.177916999999,
+          "first_text_ms": 32.6495419999992,
+          "input_tokens": 98,
+          "output_tokens": 128,
+          "agent_steps": null,
+          "tool_calls": null,
+          "harness_version": "",
+          "fixture_sha256": "",
+          "performance_receipt": {
+            "protocol": "dab-ollama-perf/v1",
+            "transport": "ollama-native-chat",
+            "runtime": "0.40.25",
+            "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+            "quantization": "Q4_K_M",
+            "device": {
+              "os": "darwin",
+              "arch": "arm64",
+              "memory_gib": 16
+            },
+            "warm_policy": "observe_only_no_forced_unload",
+            "resident_before": true,
+            "options": {
+              "temperature": 0,
+              "seed": 42
+            },
+            "duration_unit": "ns",
+            "phases": {
+              "total_duration": 3208498667,
+              "load_duration": 475917,
+              "prompt_eval_duration": 27543000,
+              "eval_duration": 3179279000,
+              "prompt_eval_count": 98,
+              "eval_count": 128
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "submission_sha256": "764a6d98405ddfd2ef2d3a7d15fd9ab9601f55b1a4c2a13e9cfcddbcbade4d72"
+}
