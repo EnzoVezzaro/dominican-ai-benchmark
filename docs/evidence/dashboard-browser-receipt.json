@@ -1,0 +1,26 @@
+[
+  {
+    "width": 1440,
+    "height": 1000,
+    "challengeCount": 90,
+    "pilots": 4,
+    "models": 20,
+    "openWeightFiltered": 5,
+    "languageSwitch": true,
+    "reset": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "challengeCount": 90,
+    "pilots": 4,
+    "models": 20,
+    "openWeightFiltered": 5,
+    "languageSwitch": true,
+    "reset": true,
+    "overflow": false,
+    "errors": []
+  }
+]
