@@ -25,6 +25,7 @@ jobs:
           node tests/test_dashboard.mjs
           node tests/test_arena.mjs
           node tests/test_aba_harness.cjs
+          node tests/test_native_metrics.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: benchmark-ci-evidence

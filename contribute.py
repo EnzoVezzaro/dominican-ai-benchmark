@@ -30,6 +30,22 @@ def bounded_text(x,limit=12000):
 def number(x):
     require(x is None or isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x) and 0<=x<=1e12,"Invalid metric")
     return x
+
+def clean_receipt(x):
+    require(isinstance(x,dict) and set(x)=={"protocol","transport","runtime","model_digest","quantization","device","warm_policy","resident_before","options","duration_unit","phases"},"Invalid performance receipt")
+    require(x["protocol"]=="dab-ollama-perf/v1" and x["transport"]=="ollama-native-chat" and x["duration_unit"]=="ns" and x["warm_policy"]=="observe_only_no_forced_unload","Invalid receipt protocol")
+    require(x["resident_before"] is None or isinstance(x["resident_before"],bool),"Invalid residency")
+    require(x["model_digest"] is None or isinstance(x["model_digest"],str) and re.fullmatch(r"[a-f0-9]{64}",x["model_digest"]),"Invalid model digest")
+    for k,limit in (("runtime",80),("quantization",32)):
+        if x[k] is not None:bounded_text(x[k],limit)
+    d=x["device"];require(isinstance(d,dict) and set(d)=={"os","arch","memory_gib"},"Invalid coarse device class")
+    require(d["os"] in {"darwin","linux","win32","freebsd","openbsd","aix","sunos","android"} and d["arch"] in {"arm","arm64","ia32","x64","ppc64","s390x","riscv64","loong64","mips","mipsel"},"Invalid OS/architecture")
+    number(d["memory_gib"]);require(d["memory_gib"] is not None and d["memory_gib"]<=4096,"Invalid device memory")
+    require(x["options"]=={"temperature":0,"seed":42},"Unknown native options")
+    require(isinstance(x["phases"],dict) and set(x["phases"])=={"total_duration","load_duration","prompt_eval_duration","eval_duration","prompt_eval_count","eval_count"},"Invalid native phases")
+    for v in x["phases"].values():number(v)
+    return x
+
 def clean_battle(b,digest=HASH,version=DATA["version"]):
     tasks=context_for(digest,version)
     require(b.get("protocol")=="dab-live/v1","Invalid battle protocol")
@@ -58,6 +74,7 @@ def clean_battle(b,digest=HASH,version=DATA["version"]):
             "harness_version":bounded_text(r.get("harnessVersion") or "",80),
             "fixture_sha256":bounded_text(r.get("fixtureHash") or "",64)}
         # Omit raw tool logs, keys, user votes, arbitrary fields, private cost information and local paths.
+        if "performance_receipt" in r:clean["performance_receipt"]=clean_receipt(r["performance_receipt"])
         results.append(clean)
     require(len({(x["provider"],x["model"],x["harness"]) for x in results})==len(results),"Duplicate system")
     return {"id":b["id"],"date":b["date"],"challenge_id":cid,"max_output_tokens":max_tok,
@@ -92,6 +109,8 @@ def check(root=ROOT):
         for b in d["battles"]:
             # Reconstruct the canonical original form and ensure clean_battle reproduces it exactly.
             rows=[dict(provider=r["provider"],model=r["model"],harness=r["harness"],status=r["status"],text=r["text"],totalMs=r["elapsed_ms"],firstMs=r["first_text_ms"],usage={"input":r["input_tokens"],"output":r["output_tokens"]},steps=r["agent_steps"],toolCount=r["tool_calls"],harnessVersion=r["harness_version"],fixtureHash=r["fixture_sha256"]) for r in b["results"]]
+            for original,reconstructed in zip(b["results"],rows):
+                if "performance_receipt" in original:reconstructed["performance_receipt"]=original["performance_receipt"]
             r=clean_battle(dict(protocol="dab-live/v1",challengeId=b["challenge_id"],prompt=tasks.get(b["challenge_id"]),datasetHash=digest,datasetVersion=version,id=b["id"],date=b["date"],maxOutputTokens=b["max_output_tokens"],execution=b["execution"],repetition=b["repetition"],results=rows),digest,version)
             require(r==b,"Noncanonical or unsafe submission data")
             require(b["id"] not in ids,"Duplicate community battle id")
