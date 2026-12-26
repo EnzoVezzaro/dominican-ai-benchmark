@@ -49,3 +49,6 @@ Direct, playful when appropriate, never performative. Dominican Spanish and slan
 - Do not rely on red/blue alone to communicate meaning.
 - Supply SVG for marks and scalable assets; use optimized raster artwork for wide photographic/complex banners.
 - Keep the README hero responsive with a single image at width 100%.
+
+## Approved banner and website
+The README banner is the supplied 2048 × 768 “Dominican AI Benchmark Tech Banner” artwork, converted from PNG to JPEG at high quality without cropping or redrawing. Source SHA-256: `0a29ce647cfde940aa77d66d1bcbd34eec9aec1ccca87d54a35bad68538f7eb7`. The artwork’s “40+” remains accurate as a lower bound; adjacent live copy identifies the current 90 challenges. The website uses the supplied D mark and dark palette, retaining Plátano Power as the score name, not the primary logo.

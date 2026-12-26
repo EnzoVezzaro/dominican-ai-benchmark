@@ -23,7 +23,7 @@ const server=http.createServer((req,res)=>{
      assert.equal(await page.locator('#report-rows tr').count(),0);
      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,'horizontal overflow');
      await page.screenshot({path:path.join(out,'dashboard-'+width+'.png'),fullPage:width===1440});
-     await page.locator('#en').click();assert.match(await page.locator('h1').innerText(),/plátano power/i);
+     await page.locator('#en').click();assert.match(await page.locator('h1').innerText(),/understand the DR/i);
      let sel=page.locator('#model-access');const options=await sel.locator('option').allTextContents();
      let vals=await sel.locator('option').evaluateAll(xs=>xs.map(x=>x.value));
      let weight=vals.find(x=>x.includes('open'));assert.ok(weight,JSON.stringify(vals));

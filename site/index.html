@@ -4,17 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Dominican AI Benchmark: evaluación abierta de modelos y agentes en español dominicano, cultura, razonamiento y generación multimodal.">
-  <meta name="theme-color" content="#f7f1df">
+  <meta name="theme-color" content="#05070D">
   <title>Plátano Power | Dominican AI Benchmark</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="brand.css">
+  <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml">
   <script type="module" src="app.js"></script>
 </head>
 <body>
 <a class="skip" href="#results" data-i18n="skip">Ir a los resultados</a>
 <header class="nav wrap">
   <a class="brand" href="#top" aria-label="Dominican AI Benchmark — Home">
-    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 30 30"><path d="M4 6c10 15 18 16 23 5C24 26 7 28 4 6Z" fill="#ffd54a"/><path d="M6 7 3 3l3-1 3 6" fill="#ffd54a"/></svg></span>
-    <span>PLÁTANO<br><b>POWER.</b></span>
+    <img class="brand-logo" src="assets/brand/mark.svg" alt="" width="40" height="40"><span>DOMINICAN<br><b>AI BENCHMARK.</b></span>
   </a>
   <nav aria-label="Main"><a href="arena/">La cancha ↗</a><a href="#results" data-i18n="navResults">Resultados</a><a href="#catalog" data-i18n="navCatalog">Modelos</a><a href="#history" data-i18n="navHistory">Historial</a><a href="#method" data-i18n="navMethod">Método</a></nav>
   <div class="nav-actions"><div class="language" role="group" aria-label="Language"><button id="es" aria-pressed="true" type="button">ES</button><button id="en" aria-pressed="false" type="button">EN</button></div><a class="repo-link" href="https://github.com/EnzoVezzaro/dominican-ai-benchmark">GitHub <span aria-hidden="true">↗</span></a></div>
@@ -23,16 +24,15 @@
 <section class="hero wrap">
   <div class="hero-copy">
     <div class="eyebrow"><span class="flag-stripe" aria-hidden="true"></span> DOMINICAN AI BENCHMARK <span class="version" id="version">V0.3.0</span></div>
-    <h1 data-i18n="heroTitle">¿Cuánto <em>plátano power</em> tiene tu IA?</h1>
+    <h1 data-i18n="heroTitle">¿Tu IA entiende <em>la RD?</em></h1>
     <p class="lede" data-i18n="heroText">Un benchmark abierto para probar cómo la inteligencia artificial comprende, crea y razona en el contexto dominicano. Con respeto, evidencia y sin poses.</p>
     <div class="hero-links"><a class="button primary" href="arena/">⚡ Batalla en vivo</a><a class="button primary" href="#results" data-i18n="heroCta">Explorar resultados <span aria-hidden="true">↓</span></a><a class="button ghost" href="https://github.com/EnzoVezzaro/dominican-ai-benchmark" data-i18n="heroCode">Ver código y pruebas ↗</a></div>
     <div class="hero-meta"><span><i aria-hidden="true"></i> <span data-i18n="public">Código abierto</span></span><span data-i18n="agnostic">Independiente del proveedor</span></div>
   </div>
-  <div class="hero-art" aria-hidden="true">
-    <div class="art-grid"></div><div class="art-top"><span>REPÚBLICA DOMINICANA</span><span>19° N / 70° W</span></div>
-    <svg viewBox="0 0 460 400" class="plantain" role="presentation"><defs><linearGradient id="gold" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff19b"/><stop offset=".4" stop-color="#ffd54a"/><stop offset="1" stop-color="#e3a900"/></linearGradient><pattern id="texture" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#1c261e" opacity=".2"/></pattern></defs><path d="M69 57c-9 124 69 246 204 267 70 10 116-12 144-57-31 28-83 34-131 11C175 225 132 153 104 66Z" fill="#ffe05a" stroke="#ede4ce" stroke-width="1.5" transform="rotate(-7 230 200)"/><path d="M69 57c-9 124 69 246 204 267 70 10 116-12 144-57-31 28-83 34-131 11C175 225 132 153 104 66Z" fill="url(#gold)"/><path d="M69 57c-9 124 69 246 204 267 70 10 116-12 144-57-31 28-83 34-131 11C175 225 132 153 104 66Z" fill="url(#texture)"/><path d="M100 73c11 112 75 196 168 229 48 17 95 7 126-13" stroke="#6d5e20" stroke-width="3" opacity=".55" fill="none"/><path d="M69 57 62 30 103 17 115 29 106 65Z" fill="#a5bc5e"/><path d="M69 57 104 66" stroke="#14241c" stroke-width="5"/><circle cx="230" cy="200" r="178" fill="none" stroke="#f3f0da" stroke-dasharray="2 12" opacity=".26"/></svg>
-    <div class="art-number">90<span>CHALLENGES</span></div><div class="art-bottom"><span>ES-DO / EN</span><span>01 — BENCHMARK</span></div>
-    <div class="art-sticker">NO<br>SLOP<span>✦</span></div>
+  <div class="hero-art identity-art" aria-hidden="true">
+    <div class="art-grid"></div><div class="art-top"><span>DOMINICAN AI BENCHMARK</span><span>19° N / 70° W</span></div>
+    <div class="brand-orbit"></div><img class="identity-mark" src="assets/brand/mark.svg" alt="">
+    <div class="art-number">90<span>CHALLENGES / 06 ARENAS</span></div><div class="art-bottom"><span>ES-DO / EN</span><span>01 — OPEN BENCHMARK</span></div>
   </div>
 </section>
 <section class="wrap snapshot" aria-labelledby="snapshot-title">
