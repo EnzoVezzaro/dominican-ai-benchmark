@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/platano-power-banner.svg" alt="Dominican AI Benchmark — Plátano Power" width="100%">
+  <img src="assets/brand/dominican-ai-benchmark-banner.jpg" alt="Dominican AI Benchmark — Does your AI understand the DR?" width="100%">
 </p>
 
 <h1 align="center">🇩🇴 DOMINICAN AI BENCHMARK</h1>
