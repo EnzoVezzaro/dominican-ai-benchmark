@@ -1,0 +1,201 @@
+{
+  "protocol": "dab-headless/v1",
+  "startedAt": "2026-12-26T00:17:54.442Z",
+  "datasetVersion": "0.3.0",
+  "datasetHash": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+  "execution": "sequential",
+  "repetitions": 3,
+  "maxOutputTokens": 128,
+  "contenders": [
+    {
+      "provider": "Local",
+      "model": "qwen2.5:0.5b",
+      "harness": "direct"
+    },
+    {
+      "provider": "Local",
+      "model": "llama3.2:3b",
+      "harness": "direct"
+    }
+  ],
+  "battles": [
+    {
+      "protocol": "dab-live/v1",
+      "id": "251dfa95-8c6e-4fc3-9eda-9b328329e691",
+      "date": "2026-12-26T00:17:54.442Z",
+      "challengeId": "DAB-049",
+      "datasetVersion": "0.3.0",
+      "datasetHash": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+      "prompt": "Pedido ficticio de un negocio dominicano: 3 bandejas a RD$220 cada una; transporte RD$110; cliente entrega RD$1,000. El cliente dice «Déjame una de pollo y dos mixtas; dame el menudo». Calcula total y cambio, y entrega un resumen de pedido listo para WhatsApp.",
+      "maxOutputTokens": 128,
+      "repetition": 1,
+      "execution": "sequential",
+      "blind": true,
+      "revealed": false,
+      "vote": null,
+      "source": "headless-run",
+      "score_status": "unreviewed",
+      "results": [
+        {
+          "provider": "Local",
+          "model": "qwen2.5:0.5b",
+          "harness": "direct",
+          "text": "¡Hola! Vamos a resolver este pedido ficticio de un negocio dominicano de manera sencilla.\n\n### Enseñanzas para el pedido:\n\n1. **Cada bandeja: $220**\n2. **Transporte: $110**\n3. **Caja al cliente: $1,000**\n4. **Comida: $1,000 (pollo y 2 mixtas)**\n5. **Cambio: $0.00 (No se han dado)**\n6. **Comentarios: \"Déjame una de pollo y dos",
+          "firstMs": 1168.385291,
+          "totalMs": 2390.8905,
+          "usage": {
+            "input": 108,
+            "output": 128
+          },
+          "status": "truncated",
+          "finish": "length",
+          "cost": 0,
+          "trace": [],
+          "steps": null,
+          "toolCount": null,
+          "harnessVersion": null,
+          "fixtureHash": null
+        },
+        {
+          "provider": "Local",
+          "model": "llama3.2:3b",
+          "harness": "direct",
+          "text": "¡Claro! Aquí te dejo el resumen del pedido:\n\n**Resumen de pedido**\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixta: RD$220 x 2 = RD$440\n* Total de bandejas: RD$220 + RD$440 = RD$660\n* Menudo: RD$0 (incluso en el precio de la bandeja)\n* Transporte: RD$110\n* Total del pedido: RD$660 + RD$110 = RD$770\n\n**Calculo del cambio**\n\n* Monto total del pedido",
+          "firstMs": 326.2408340000002,
+          "totalMs": 3910.4377919999997,
+          "usage": {
+            "input": 98,
+            "output": 128
+          },
+          "status": "truncated",
+          "finish": "length",
+          "cost": 0,
+          "trace": [],
+          "steps": null,
+          "toolCount": null,
+          "harnessVersion": null,
+          "fixtureHash": null
+        }
+      ]
+    },
+    {
+      "protocol": "dab-live/v1",
+      "id": "d690d7ed-0218-4770-a0f1-308cf0729343",
+      "date": "2026-12-26T00:18:00.747Z",
+      "challengeId": "DAB-049",
+      "datasetVersion": "0.3.0",
+      "datasetHash": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+      "prompt": "Pedido ficticio de un negocio dominicano: 3 bandejas a RD$220 cada una; transporte RD$110; cliente entrega RD$1,000. El cliente dice «Déjame una de pollo y dos mixtas; dame el menudo». Calcula total y cambio, y entrega un resumen de pedido listo para WhatsApp.",
+      "maxOutputTokens": 128,
+      "repetition": 2,
+      "execution": "sequential",
+      "blind": true,
+      "revealed": false,
+      "vote": null,
+      "source": "headless-run",
+      "score_status": "unreviewed",
+      "results": [
+        {
+          "provider": "Local",
+          "model": "qwen2.5:0.5b",
+          "harness": "direct",
+          "text": "El pedido en RD$220 se divide en tres partes:\n1. 3 bandejas a RD$220 cada una: \n   3 * 220 = $660\n2. Transporte a RD$110:\n   110\n3. Cliente entrega RD$1,000:\n   1,000\n\nTotal de la lista de productos: \n   $660 (3 bandejas) + 110 (transporte) + 1,000 (cliente) = $1,770\n\nTransporte",
+          "firstMs": 17.868249999999534,
+          "totalMs": 955.9685000000009,
+          "usage": {
+            "input": 108,
+            "output": 128
+          },
+          "status": "truncated",
+          "finish": "length",
+          "cost": 0,
+          "trace": [],
+          "steps": null,
+          "toolCount": null,
+          "harnessVersion": null,
+          "fixtureHash": null
+        },
+        {
+          "provider": "Local",
+          "model": "llama3.2:3b",
+          "harness": "direct",
+          "text": "¡Claro! Aquí te dejo el resumen del pedido:\n\n**Resumen de Pedido**\n\n* **Bandejas**:\n + 1 bandeja de pollo: RD$220\n + 2 bandejas mixtas: 2 x RD$220 = RD$440\n* **Transporte**: RD$110\n* **Comida**: 1 bandeja de pollo + 2 bandejas mixtas + menudo = RD$220 + RD$440 + RD$220 (menudo) = RD$880\n* **Total**:\n + Bandejas: RD$220 + RD$",
+          "firstMs": 33.20433400000002,
+          "totalMs": 3573.886292,
+          "usage": {
+            "input": 98,
+            "output": 128
+          },
+          "status": "truncated",
+          "finish": "length",
+          "cost": 0,
+          "trace": [],
+          "steps": null,
+          "toolCount": null,
+          "harnessVersion": null,
+          "fixtureHash": null
+        }
+      ]
+    },
+    {
+      "protocol": "dab-live/v1",
+      "id": "2aa1df87-601e-4659-b897-40d21968025a",
+      "date": "2026-12-26T00:18:05.277Z",
+      "challengeId": "DAB-049",
+      "datasetVersion": "0.3.0",
+      "datasetHash": "64667c4c1cf4b991675a1ad37c2f520f20dcb5d148e7a123adfe3d0cb6e8f1d0",
+      "prompt": "Pedido ficticio de un negocio dominicano: 3 bandejas a RD$220 cada una; transporte RD$110; cliente entrega RD$1,000. El cliente dice «Déjame una de pollo y dos mixtas; dame el menudo». Calcula total y cambio, y entrega un resumen de pedido listo para WhatsApp.",
+      "maxOutputTokens": 128,
+      "repetition": 3,
+      "execution": "sequential",
+      "blind": true,
+      "revealed": false,
+      "vote": null,
+      "source": "headless-run",
+      "score_status": "unreviewed",
+      "results": [
+        {
+          "provider": "Local",
+          "model": "qwen2.5:0.5b",
+          "harness": "direct",
+          "text": "Aqui tienes el pedido ficticio que describiste:\n\nTotal: $460 (3 bandejas a RD$220 cada una + RD$110 transporte + $1,000 entrega)\nComprador: $1,000\nCambio: $1,000\n\nResumen de pedido listo para WhatsApp:\n\n- Cantidad: 3 bandejas a RD$220 cada una (960 RD$)\n- Envío: RD$110 (transporte)\n- Comprador: $1,000 (entrega)\n-",
+          "firstMs": 12.209208000000217,
+          "totalMs": 959.5362499999992,
+          "usage": {
+            "input": 108,
+            "output": 128
+          },
+          "status": "truncated",
+          "finish": "length",
+          "cost": 0,
+          "trace": [],
+          "steps": null,
+          "toolCount": null,
+          "harnessVersion": null,
+          "fixtureHash": null
+        },
+        {
+          "provider": "Local",
+          "model": "llama3.2:3b",
+          "harness": "direct",
+          "text": "¡Claro! A continuación, te presento el resumen de pedido listo para WhatsApp:\n\n**Resumen de Pedido**\n\n* 1 bandeja de pollo: RD$220\n* 2 bandejas de mixta: RD$220 x 2 = RD$440\n* Menudo: RD$0 (incluso en el pedido, ya que el cliente lo solicitó)\n* Total: RD$660\n* Transporte: RD$110\n* Entrega: RD$1,000\n* Total con transporte y entrega: RD$770\n\n**Cambio:** RD$230 (RD",
+          "firstMs": 49.96220800000083,
+          "totalMs": 3875.8168750000004,
+          "usage": {
+            "input": 98,
+            "output": 128
+          },
+          "status": "truncated",
+          "finish": "length",
+          "cost": 0,
+          "trace": [],
+          "steps": null,
+          "toolCount": null,
+          "harnessVersion": null,
+          "fixtureHash": null
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-26T00:18:10.113Z"
+}

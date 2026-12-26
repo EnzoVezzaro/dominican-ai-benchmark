@@ -20,6 +20,7 @@ jobs:
           python dab.py run --config configs/demo.json --ids DAB-001,DAB-021,DAB-026,DAB-040 --repetitions 1 --output /tmp/dab-smoke
           python dab.py blind --runs /tmp/dab-smoke --output /tmp/dab-blind
           python discover_models.py --output /tmp/catalog-status.json
+          python contribute.py --check
           python publish_results.py
           node tests/test_dashboard.mjs
           node tests/test_arena.mjs
