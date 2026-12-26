@@ -1,0 +1,23 @@
+{
+  "name": "dominican-battle-arena-ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Interfaz web de Dominican AI Battle Arena: comparación lado a lado de modelos con los retos del Dominican AI Benchmark.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@pydantic/genai-prices": "^0.1.3",
+    "@tailwindcss/vite": "^4.3.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  }
+}
