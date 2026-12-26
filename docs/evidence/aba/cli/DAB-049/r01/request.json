@@ -1,0 +1,9 @@
+{
+  "protocol": "dab-agent/v1",
+  "challenge_id": "DAB-049",
+  "prompt": "Pedido ficticio de un negocio dominicano: 3 bandejas a RD$220 cada una; transporte RD$110; cliente entrega RD$1,000. El cliente dice «Déjame una de pollo y dos mixtas; dame el menudo». Calcula total y cambio, y entrega un resumen de pedido listo para WhatsApp.",
+  "output_mode": "text",
+  "repetition": 1,
+  "seed": 42,
+  "inputs": []
+}

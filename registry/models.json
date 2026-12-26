@@ -161,7 +161,8 @@
     "vLLM",
     "llama.cpp",
     "MLX",
-    "MCP tool adapters"
+    "MCP tool adapters",
+    "ABA DAB Readonly"
   ],
   "schedule_policy": {
     "scheduled_inference_enabled": false,

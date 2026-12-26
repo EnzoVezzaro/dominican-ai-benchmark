@@ -1,0 +1,18 @@
+{
+  "name":"llama32-aba-readonly-local",
+  "provider":"Ollama",
+  "model":"llama3.2:3b",
+  "harness":"ABA DAB Readonly",
+  "harness_version":"aba-dab-readonly/1",
+  "track":"controlled_harness",
+  "adapter":"command",
+  "capabilities":["text"],
+  "input_capabilities":["text"],
+  "command":["node","../harnesses/aba/dab-adapter.cjs","llama3.2:3b","512"],
+  "secret_env":[],
+  "system_prompt_reference":"harnesses/aba/harness.cjs@aba-dab-readonly/1",
+  "network_access":true,
+  "tools":["list_files:public fixture","read_file:public fixture"],
+  "settings":{"max_tokens":512,"temperature":0},
+  "timeout_seconds":135
+}

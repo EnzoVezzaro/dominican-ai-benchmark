@@ -58,4 +58,7 @@ if __name__=="__main__":
     write_json(out,build())
     data=read_json(ROOT/"challenges.json")
     write_json(out.parent/"arena-challenges.json",{"version":data["version"],"challenges":data["challenges"]})
+    from contribute import check
+    submissions=check()
+    write_json(out.parent/"community.json",{"protocol":"dab-community-feed/v1","submissions":submissions})
     print(f"Built {out.relative_to(ROOT)}")
